@@ -1,0 +1,54 @@
+@import './index.scss';
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    padding: 1rem 2rem;
+}
+
+.navbar-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+}
+
+.menu-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 0.3rem;
+    cursor: pointer;
+
+    .bar {
+        width: 25px;
+        height: 3px;
+        background-color: #fff;
+        border-radius: 5px;
+    }
+}
+
+
+// responsive design
+@media (max-width: 768px) {
+    .menu-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
