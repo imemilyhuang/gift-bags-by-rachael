@@ -1,18 +1,24 @@
-import React from 'react';
+import React from 'react'
+import "../styles/Home.scss"
 
 const Home = () => {
-    return (
-        <div className="home">
-            {/* Hero Section */}
-            <section className="hero">
-                <div className="hero-content">
-                    <h1>Gift Bags by Rachael</h1>
-                    <p>Giving the greatest brands world-class exposure.</p>
-                </div>
-            </section>
+  return (
+    <div>
+      <div className='hero'>
+        <img src="/hero.jpeg" />
+        {/* <img src="%PUBLIC_URL%/hero.jpeg" /> */}
+        <h1>Gift Bags by</h1>
+        <h1 className='spaced-out'>RACHEL</h1>
+      </div>
+      <div>
+        <h3>Rachel Cosgrove is the...</h3>
+        <h2><span className='quote'>“</span><span className='underline'>Queen</span> of red-carpet</h2>
+        <h2>celebrity gifting.<span className='quote'>”</span></h2>
+        <h3>– The Philadelphia Inquirer, 2018</h3>
+      </div>
+      <button>Read More →</button>
+    </div>
+  )
+}
 
-        </div>
-    );
-};
-
-export default Home;
+export default Home
