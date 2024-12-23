@@ -32,9 +32,13 @@ const Navbar = () => {
     return (
         <nav className="navbar">
             <div className="navbar-container">
-                <div className="navbar-logo">
-                    <img src="/logo.png" alt="Logo" className="logo-img" />
-                    <span className="website-name">GIFT BAGS BY RACHAEL</span>
+                <div className='link'>
+                    <Link to="/">
+                        <div className="navbar-logo">
+                            <img src="/logo.png" alt="Logo" className="logo-img" />
+                            <span className="website-name">GIFT BAGS BY RACHAEL</span>
+                        </div>
+                    </Link>
                 </div>
                 <div className="menu-links link">
                     <Link to="/brands">Brands</Link>

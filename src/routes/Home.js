@@ -8,10 +8,10 @@ const Home = () => {
         <img src="/home/hero.jpeg" />
         {/* <img src="%PUBLIC_URL%/hero.jpeg" /> */}
         <h1>Gift Bags by</h1>
-        <h1 className='spaced-out'>RACHEL</h1>
+        <h1 className='spaced-out'>RACHAEL</h1>
       </div>
       <div className='quote'>
-        <h2>Rachel Cosgrove is the...</h2>
+        <h2>Rachael Cosgrove is the...</h2>
         <h1>“<span className='underline'>Queen</span> of red-carpet</h1>
         <h1>celebrity gifting.”</h1>
         <h3 className='normal'>– The Philadelphia Inquirer, 2018</h3>

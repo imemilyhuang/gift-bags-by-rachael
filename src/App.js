@@ -2,12 +2,22 @@ import React from "react";
 import PageWrapper from './components/PageWrapper';
 import Home from './routes/Home';
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Brands from "./routes/Brands";
+import Events from "./routes/Events";
+import Gallery from "./routes/Gallery";
+import Press from "./routes/Press";
+import About from "./routes/About";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<PageWrapper><Home /></PageWrapper>} />
+        <Route path="/brands" element={<PageWrapper><Brands /></PageWrapper>} />
+        <Route path="/events" element={<PageWrapper><Events /></PageWrapper>} />
+        <Route path="/gallery" element={<PageWrapper><Gallery /></PageWrapper>} />
+        <Route path="/press" element={<PageWrapper><Press /></PageWrapper>} />
+        <Route path="/about" element={<PageWrapper><About /></PageWrapper>} />
       </Routes>
     </BrowserRouter>
   );
