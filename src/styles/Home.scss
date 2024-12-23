@@ -29,3 +29,45 @@
     font-weight: 700;
     font-size: 6rem;
 }
+
+.underline {
+    text-decoration: underline;
+}
+
+.quote {
+    text-transform: uppercase;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote h1 {
+    font-size: 5rem;
+}
+
+.quote h2 {
+    margin: 2rem 0;
+}
+
+.quote .normal {
+    text-transform: capitalize;
+    margin: 2rem 0;
+}
+
+.quote {
+    padding: 4rem 1rem;
+}
+
+.quote button {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+    transition: ease 2s;
+}
+.quote button:hover {
+    scale: 2;
+}
