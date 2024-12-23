@@ -1,4 +1,6 @@
 $yellow-highlight-color: #d4af37;
+$maxWidth: 800px;
+$sectionVerticalPadding: 4rem;
 
 * {
     margin: 0;
@@ -6,6 +8,7 @@ $yellow-highlight-color: #d4af37;
     font-family: "Lexend", serif;
     font-weight: 400;
     font-style: normal;
+    box-sizing: border-box;
 }
 
 body {
@@ -26,12 +29,13 @@ body {
 .link a {
     color: #000;
     text-decoration: none;
-    font-size: 1rem;
+    // font-size: 1rem;
     transition: color 0.3s ease;
 }
 
 .link a:hover {
     color: $yellow-highlight-color;
+    text-decoration: none;
 }
 
 h1 {

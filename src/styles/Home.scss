@@ -1,3 +1,5 @@
+@import './index.scss';
+
 .hero img {
     position: absolute;
     width: 100%;
@@ -27,8 +29,7 @@
     font-weight: 600;
 }
 
-.underline {
-    // text-decoration: underline;
+.bold {
     font-weight: 600;
 }
 
@@ -39,38 +40,30 @@
     justify-content: center;
     display: flex;
     flex-direction: column;
-    padding: 4rem 2rem;
+    padding: $sectionVerticalPadding 0;
 }
 
 .quote h2 {
-    margin: 2rem 0;
+    margin-bottom: 2rem;
     text-transform: none;
 }
 
 .quote .normal {
     text-transform: capitalize;
-    margin: 2rem 0;
+    margin-top: 2rem;
 }
 
-.quote button {
-    cursor: pointer;
-    border: none;
-    background-color: transparent;
-    font-size: 1.5rem;
-    margin-top: 3rem;
-    transition: ease 1s;
-}
-.quote button:hover {
-    scale: 2;
-}
-
-.clients {
+.clientEvents {
     gap: 2rem;
-    padding: 2rem 0;
+    padding: $sectionVerticalPadding 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+.collage {
+    width: calc($maxWidth/2);
 }
 
 $n:8;
@@ -79,11 +72,14 @@ $n:8;
     grid-template-columns: repeat(4,200px);
     overflow: hidden;
     place-items: center;
-    --d: 30s; 
-    -webkit-mask: linear-gradient(90deg,rgba(0, 0, 0, 0),#000000 5% 95%,#ffffff00);
-}
-.gallery:hover img {
-    animation-play-state: paused;
+    --d: 60s; 
+    -webkit-mask: linear-gradient(90deg,rgba(0, 0, 0, 0),#000000 10% 90%,#ffffff00);
+    @media (max-width: 900px) {
+        grid-template-columns: repeat(3,200px);
+    }
+    @media (max-width: 700px) {
+        grid-template-columns: repeat(3,150px);
+    }
 }
 .gallery > img {
     grid-area: 1/1;
@@ -95,6 +91,79 @@ $n:8;
     .gallery > img:nth-child(#{$i}) {animation-delay: calc(#{(1 - $i)/$n}*var(--d))}
 }
 @keyframes r {
-    #{100/$n}% {transform: translate(-100%)}
-    #{100/$n + .01}% {transform: translate(($n - 1)*100%)}
+    #{calc(100/$n)}% {transform: translate(-100%)}
+    #{calc(100/$n) + .01}% {transform: translate(($n - 1)*100%)}
+}
+
+.events {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: $sectionVerticalPadding 0;
+}
+
+.events div {
+    width: $maxWidth;
+    max-width: 100%;
+    background-color: #c7c7c7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+    transition: 1s ease;
+    text-align: center;
+}
+
+.events div:hover {
+    background-color: #eeeeee;
+}
+
+.tiktok {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4rem;
+    justify-content: space-between;
+    width: $maxWidth;
+    justify-self: center;
+    padding: $sectionVerticalPadding 0;
+    @media (max-width: 900px) {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    @media (max-width: 700px) {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+}
+
+.videos {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+
+    @media (max-width: 700px) {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+}
+
+a.placeholder {
+    max-width: 300px;
+    background-color: #c7c7c7;
+    aspect-ratio: 9/16;
+    text-decoration: none;
+    color: black;
+}
+
+.bigger {
+    font-size: 1.5rem;
 }
