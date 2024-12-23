@@ -47,12 +47,26 @@ const Navbar = () => {
                     <Link to="/press">Press</Link>
                     <Link to="/about">About</Link>
                 </div>
-                <div className="hamburger" onClick={isOpen}>
+                <div className="hamburger" onClick={()=>setIsOpen(true)}>
                     <span className="bar"></span>
                     <span className="bar"></span>
                     <span className="bar"></span>
                 </div>
             </div>
+            {
+                isOpen && <div className='sideNavMenu'>
+                    <div className="link sidePage">
+                        <div className="xButton" onClick={()=>setIsOpen(false)}>
+                            x
+                        </div>
+                        <Link to="/brands">Brands</Link>
+                        <Link to="/events">Events</Link>
+                        <Link to="/gallery">Gallery</Link>
+                        <Link to="/press">Press</Link>
+                        <Link to="/about">About</Link>
+                    </div>
+                </div>
+            }
         </nav>
     );
 };

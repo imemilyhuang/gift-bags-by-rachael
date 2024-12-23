@@ -36,14 +36,17 @@
     .bar {
         width: 25px;
         height: 3px;
-        background-color: #fff;
-        border-radius: 5px;
+        background-color: #000;
     }
 }
 
+.xButton {
+    flex-direction: column;
+    cursor: pointer;
+}
 
 // responsive design
-@media (max-width: 768px) {
+@media (max-width: 867px) {
     .menu-links {
         display: none;
     }
@@ -51,4 +54,20 @@
     .hamburger {
         display: flex;
     }
+}
+
+.sideNavMenu {
+    position: absolute;
+    z-index: 2;
+    background-color: #00000050;
+    height: 100vh;
+    width: 100vw;
+    top: 0
+}
+
+.sidePage {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }

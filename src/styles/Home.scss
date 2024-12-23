@@ -1,9 +1,9 @@
 .hero img {
     position: absolute;
     width: 100%;
-    height: 100vh;
     object-fit: cover;
     opacity: 0.4;
+    height: 50vh;
 }
 
 .hero {
@@ -12,26 +12,24 @@
     align-items: center;
     justify-content: center;
     width: 100%;
-    height: 100vh;
+    height: 50vh;
     background-color: black;
-
 }
 
 .hero h1 {
     color: white;
     z-index: 1;
-    font-size: 5rem;
     font-weight: 200;
 }
 
 .hero h1.spaced-out {
     letter-spacing: 0.6rem;
-    font-weight: 700;
-    font-size: 5.7rem;
+    font-weight: 600;
 }
 
 .underline {
-    text-decoration: underline;
+    // text-decoration: underline;
+    font-weight: 600;
 }
 
 .quote {
@@ -41,23 +39,17 @@
     justify-content: center;
     display: flex;
     flex-direction: column;
-}
-
-.quote h1 {
-    font-size: 5rem;
+    padding: 4rem 2rem;
 }
 
 .quote h2 {
     margin: 2rem 0;
+    text-transform: none;
 }
 
 .quote .normal {
     text-transform: capitalize;
     margin: 2rem 0;
-}
-
-.quote {
-    padding: 4rem 1rem;
 }
 
 .quote button {
@@ -70,4 +62,39 @@
 }
 .quote button:hover {
     scale: 2;
+}
+
+.clients {
+    gap: 2rem;
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+$n:8;
+.gallery  {
+    display: grid;
+    grid-template-columns: repeat(4,200px);
+    overflow: hidden;
+    place-items: center;
+    --d: 30s; 
+    -webkit-mask: linear-gradient(90deg,rgba(0, 0, 0, 0),#000000 5% 95%,#ffffff00);
+}
+.gallery:hover img {
+    animation-play-state: paused;
+}
+.gallery > img {
+    grid-area: 1/1;
+    width: 100%;
+    animation: r var(--d) linear infinite;
+    border-right: 40px white solid;
+}
+@for $i from 2 to ($n + 1) {
+    .gallery > img:nth-child(#{$i}) {animation-delay: calc(#{(1 - $i)/$n}*var(--d))}
+}
+@keyframes r {
+    #{100/$n}% {transform: translate(-100%)}
+    #{100/$n + .01}% {transform: translate(($n - 1)*100%)}
 }
