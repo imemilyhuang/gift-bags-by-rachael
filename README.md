@@ -1,1 +1,1 @@
-# Development Repository for Gift Bags by Rachel Website
+# Development Repository for Gift Bags by Rachael Website
