@@ -15,10 +15,10 @@ const Home = () => {
       </div>
 
       <div className='quote'>
-        <h2>Rachael Cosgrove is the...</h2>
+        <h3>Rachael Cosgrove is the...</h3>
         <h1>“<span className='bold'>Queen</span> of red-carpet</h1>
         <h1>celebrity gifting.”</h1>
-        <h3 className='normal'>– The Philadelphia Inquirer, 2018</h3>
+        <h4 className='normal'>– The Philadelphia Inquirer, 2018</h4>
         {/* <button>Read More →</button> */}
       </div>
 

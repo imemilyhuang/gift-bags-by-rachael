@@ -11,6 +11,15 @@ const Brands = () => {
           brandLogos.map(imgName => <img key={imgName} src={`/brandLogos/${imgName}`} />)
         }
       </div>
+      <div className='contact'>
+        <div className='dark'>
+          <h2>Interested in becoming a brand partner?</h2>
+        </div>
+        <div>
+          <h2>CONTACT</h2>
+          <p className='bigger'>email@gmail.com</p>
+        </div>
+      </div>
     </div>
   )
 }
