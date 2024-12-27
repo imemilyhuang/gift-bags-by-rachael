@@ -1,0 +1,41 @@
+@import './index.scss';
+
+.placeHolderImage {
+    background-color: #c7c7c7;
+    min-height: 350px;
+}
+
+.sectionSpacing {
+    margin: calc(1.5 * $sectionVerticalPadding) 0;
+}
+
+.section {
+    max-width: 100%;
+    width: $maxWidth;
+    justify-self: center;
+}
+
+.grid2 {
+    max-width: 100%;
+    width: $maxWidth;
+    align-self: center;
+    justify-self: center;
+    column-gap: 2rem;
+    row-gap: 2rem;
+}
+
+.grid2 h3 {
+    font-weight: 300;
+}
+
+.marginTB3 {
+    margin: 3rem 0;
+}
+
+.placeHolderImage h3 {
+    text-align: center;
+}
+
+h3 b {
+    font-weight: 500;
+}

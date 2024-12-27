@@ -55,3 +55,34 @@ h3 {
 h4 {
     font-size: 1.25rem;
 }
+
+.flexCol {
+    display: flex;
+    flex-direction: column;
+}
+
+.flexRow {
+    display: flex;
+    flex-direction: row;
+}
+
+.alignCenter {
+    align-items: center;
+}
+
+.justifyCenter {
+    justify-content: center;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.marginBottom2 {
+    margin-bottom: 2rem;
+}
+
+.margin1 {
+    margin: 1rem;
+}
