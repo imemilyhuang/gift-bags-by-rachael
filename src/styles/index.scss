@@ -79,10 +79,27 @@ h4 {
     grid-template-columns: repeat(2, 1fr);
 }
 
+.marginBottom1 {
+    margin-bottom: 1rem;
+}
 .marginBottom2 {
     margin-bottom: 2rem;
 }
 
 .margin1 {
     margin: 1rem;
+}
+
+.sectionSpacing {
+    margin: $sectionVerticalPadding 0;
+}
+
+.sectionSpacingBig {
+    margin: calc(1.5 * $sectionVerticalPadding) 0;
+}
+
+.section {
+    max-width: 100%;
+    width: $maxWidth;
+    justify-self: center;
 }

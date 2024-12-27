@@ -5,16 +5,6 @@
     min-height: 350px;
 }
 
-.sectionSpacing {
-    margin: calc(1.5 * $sectionVerticalPadding) 0;
-}
-
-.section {
-    max-width: 100%;
-    width: $maxWidth;
-    justify-self: center;
-}
-
 .grid2 {
     max-width: 100%;
     width: $maxWidth;
@@ -38,4 +28,8 @@
 
 h3 b {
     font-weight: 500;
+}
+
+.gap2 {
+    gap: 2rem;
 }
