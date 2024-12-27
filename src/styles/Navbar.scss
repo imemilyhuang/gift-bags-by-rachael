@@ -44,6 +44,8 @@
 .xButton {
     flex-direction: column;
     cursor: pointer;
+    align-self: flex-end;
+    justify-self: flex-end;
 }
 
 // responsive design
@@ -60,15 +62,12 @@
 .sideNavMenu {
     position: absolute;
     z-index: 2;
-    background-color: #00000050;
+    background-color: white;
     height: 100vh;
     width: 100vw;
-    top: 0
+    top: 0;
 }
 
-.sidePage {
-    background-color: white;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.sideNavMenu links {
+    height: 100%;
 }

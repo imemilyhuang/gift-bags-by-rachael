@@ -54,16 +54,16 @@ const Navbar = () => {
                 </div>
             </div>
             {
-                isOpen && <div className='sideNavMenu'>
-                    <div className="link sidePage">
-                        <div className="xButton" onClick={()=>setIsOpen(false)}>
-                            x
-                        </div>
-                        <Link to="/brands">Brands</Link>
-                        <Link to="/events">Events</Link>
-                        <Link to="/gallery">Gallery</Link>
-                        <Link to="/press">Press</Link>
-                        <Link to="/about">About</Link>
+                isOpen && <div className='sideNavMenu link'>
+                    <div className="xButton" onClick={()=>setIsOpen(false)}>
+                        <h2>x</h2>
+                    </div>
+                    <div className='links link flexCol alignCenter justifyCenter'>
+                        <Link onClick={()=>setIsOpen(false)} to="/brands"><h3>Brands</h3></Link>
+                        <Link onClick={()=>setIsOpen(false)} to="/events"><h3>Events</h3></Link>
+                        <Link onClick={()=>setIsOpen(false)} to="/gallery"><h3>Gallery</h3></Link>
+                        <Link onClick={()=>setIsOpen(false)} to="/press"><h3>Press</h3></Link>
+                        <Link onClick={()=>setIsOpen(false)} to="/about"><h3>About</h3></Link>
                     </div>
                 </div>
             }
