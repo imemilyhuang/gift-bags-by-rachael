@@ -41,14 +41,17 @@ const Home = () => {
       </div>
 
       <div className='events'>
-        <div>
-          <h1>EVENT 1</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>EVENT 1</h1>
         </div>
-        <div>
-          <h1>EVENT 2</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/exampleEvent2.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>EVENT 2</h1>
         </div>
-        <div>
-          <h1>2025 GRAMMYS</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/grammysBillieEilish.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>2025 Grammys</h1>
         </div>
       </div>
 
