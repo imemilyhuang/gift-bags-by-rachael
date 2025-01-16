@@ -18,7 +18,14 @@
 }
 
 .grayBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #c7c7c7;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
     aspect-ratio: 1/1;
 }
 
