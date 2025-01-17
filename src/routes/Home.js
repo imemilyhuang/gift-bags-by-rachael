@@ -1,6 +1,7 @@
 import React from 'react'
 import "../styles/Home.scss"
 import { Link } from 'react-router-dom'
+import ViralTikToks from '../components/GrammyTikTok.js'
 
 const Home = () => {
   const eventImages = ['grammys.png', 'makers.png', 'people.png', 'vox.png', 'time.png', 'essence.png', 'sagawards.jpg', 'thisisus.png']
@@ -41,14 +42,17 @@ const Home = () => {
       </div>
 
       <div className='events'>
-        <div>
-          <h1>EVENT 1</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>EVENT 1</h1>
         </div>
-        <div>
-          <h1>EVENT 2</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/exampleEvent2.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>EVENT 2</h1>
         </div>
-        <div>
-          <h1>2025 GRAMMYS</h1>
+        <div className='event'>
+          <img src="/home/featuredEventsImages/grammysBillieEilish.jpg" alt="Event 1" className='eventImage' />
+          <h1 className='eventText'>2025 Grammys</h1>
         </div>
       </div>
 
@@ -57,17 +61,13 @@ const Home = () => {
           <h1 style={{marginBottom: '1rem'}} className='bold'>TIKTOK</h1>
           <a className='bigger' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>Follow Me →</a>
         </div>
-        <div className='videos'>
-          <a className='videoBox' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7194497308183088427'>
-            <h1>Viral TikTok Video 1</h1>
-          </a>
-          <a className='videoBox' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7079113621690731819'>
-            <h1>Viral TikTok Video 2</h1>
-          </a>
-        </div>
+      </div>
+      {/* TODO: space the tiktoks out more & move them up a bit */}
+      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh' }}>
+            <ViralTikToks />
       </div>
     </div>
-  )
+  );
 }
 
 export default Home
