@@ -1,6 +1,7 @@
 import React from 'react'
 import '../styles/Press.scss'
 import Carousel from 'react-bootstrap/Carousel';
+import InstagramWidget from '../components/InstagramWidget';
 
 const Press = () => {
   return (
@@ -78,11 +79,16 @@ const Press = () => {
 
       <div className='sectionSpacing flexCol alignCenter'>
         <h2 className='bold margin1'>SOCIAL MEDIA</h2>
-        <p>Example feed below, refreshes every day. If we want it refreshed every 30 minutes, must upgrade with $15</p>
+        <p>LightWidget feed below, must upgrade one-time $15 to run on actual website, unlimited views and refreshes every 30 minutes</p>
         {/* LightWidget WIDGET */}
         <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script>
-        <iframe src="//lightwidget.com/widgets/c787dc18c739560eaac4a41c37b42952.html"
+        <iframe src="//lightwidget.com/widgets/bdfd9bc1bf3e5671ab80d8297cbc9132.html" 
           allowtransparency="true" className='lightwidget-widget widgetBox'></iframe>
+
+        <p>EmbedSocial feed below, refreshes every day, 5000 views/month</p>
+        <p>Free plan doesn't have custom CSS (but can remove most text elements to keep style as consistent as possible)</p>
+        <p>upgrade is $29/month for unlimited views & custom CSS</p>
+        <InstagramWidget />
       </div>
 
       <div className='sectionSpacing grid2'>
