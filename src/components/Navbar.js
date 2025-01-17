@@ -30,7 +30,7 @@ const Navbar = () => {
     }
 
     return (
-        <nav className="navbar">
+        <div className="barfornav">
             <div className="navbar-container">
                 <div className='link'>
                     <Link to="/">
@@ -67,7 +67,7 @@ const Navbar = () => {
                     </div>
                 </div>
             }
-        </nav>
+        </div>
     );
 };
 

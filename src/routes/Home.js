@@ -58,12 +58,12 @@ const Home = () => {
           <a className='bigger' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>Follow Me →</a>
         </div>
         <div className='videos'>
-          <a className='placeholder' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7194497308183088427'>
+          <a className='videoBox' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7194497308183088427'>
             <h1>Viral TikTok Video 1</h1>
           </a>
-          <a className='placeholder' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7079113621690731819'>
+          <a className='videoBox' target="_blank" rel="noopener noreferrer" href='https://www.tiktok.com/@giftbagsbyrachael/video/7079113621690731819'>
             <h1>Viral TikTok Video 2</h1>
-        </a>
+          </a>
         </div>
       </div>
     </div>

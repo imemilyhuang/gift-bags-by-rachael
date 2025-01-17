@@ -1,0 +1,63 @@
+@import './index.scss';
+.textBox {
+    margin-right: 3rem;
+    align-self: center;
+}
+
+.caroselHolder {
+    width: 100%;
+}
+
+.imgPlacehold {
+    width: 100%;
+    aspect-ratio: 1/1;
+    margin-bottom: 6rem;
+}
+.red {
+    background-color: rgb(246, 178, 238);
+}
+.blue {
+    background-color: rgb(152, 235, 235);
+}
+.green {
+    background-color: rgb(142, 240, 142);
+}
+
+.imgCaption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 0 2rem 1rem 2rem;
+    height: 6rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c4c4c4;
+}
+
+.smallerImg {
+    aspect-ratio: 1/1;
+    width: 100%;
+    background-color: #dcdcdc;
+}
+
+.widgetBox {
+    aspect-ratio: 1/1;
+    width: $maxWidth;
+    max-width: 100%;
+}
+
+.smallerImgCaption {
+    background-color: #e9e9e9;
+    padding: 1rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.marginTop3 {
+    margin-top: 3rem;
+}
