@@ -9,8 +9,7 @@ const Home = () => {
   return (
     <div>
       <div className='hero'>
-        <img src="/home/hero.jpeg" />
-        {/* <img src="%PUBLIC_URL%/hero.jpeg" /> */}
+        <img src="/home/hero.jpg" />
         <h1>Gift Bags by</h1>
         <h1 className='spaced-out'>RACHAEL</h1>
       </div>

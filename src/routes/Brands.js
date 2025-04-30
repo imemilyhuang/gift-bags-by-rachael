@@ -6,7 +6,7 @@ const Brands = () => {
 
   return (
     <div>
-      <h1 className='heading bold'>BRANDS</h1>
+      <h2 className='heading bold marginBottom2'>BRANDS</h2>
       <BrandGrid />
       <div className='contact'>
         <div className='dark'>

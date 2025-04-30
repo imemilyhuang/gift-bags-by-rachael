@@ -3,10 +3,10 @@ import '../styles/Events.scss'
 
 const Events = () => {
   const eventData = [
-    {month: 'NOV', logo: 'logos go here', title: ["DANCING WITH THE STARS"]},
-    {month: "FEB", logo: 'logos go here', title: ["GRAMMY'S", "SUPER BOWL GIFT LOUNGE"]},
-    {month: "MAR", logo: 'logos go here', title: ["GIFT BAGS FOR TOP OSCAR NOMINEES", ""]},
-    {month: "MAY", logo: 'logos go here', title: ["MOTHER'S DAY IN HOLLYWOOD", ""]},
+    {month: 'MAY', logo: 'logos go here', title: ["DANCING WITH THE STARS"]},
+    {month: "JUL", logo: 'logos go here', title: ["GRAMMY'S", "SUPER BOWL GIFT LOUNGE"]},
+    {month: "SEP", logo: 'logos go here', title: ["GIFT BAGS FOR TOP OSCAR NOMINEES", ""]},
+    {month: "DEC", logo: 'logos go here', title: ["MOTHER'S DAY IN HOLLYWOOD", ""]},
     {month: "JUL", logo: 'logos go here', title: ["ESPY'S ATHLETE LOUNGE", ""]},
   ]
 
@@ -25,6 +25,7 @@ const Events = () => {
     <div>
       <div className='section sectionSpacing'>
         <h2 className='bold marginBottom2'>CALENDAR OF EVENTS</h2>
+        <h2>2025</h2>
         <div className='eventGrid'>
           {
             eventData.map(item => <>
