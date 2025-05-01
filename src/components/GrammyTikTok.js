@@ -12,7 +12,6 @@ const ViralTikToks = () => {
                     height: '780px',
                     border: 'none',
                 }}
-                scrolling="no"
                 allow="encrypted-media"
             ></iframe>
             <iframe
@@ -24,7 +23,6 @@ const ViralTikToks = () => {
                     height: '780px',
                     border: 'none',
                 }}
-                scrolling="no"
                 allow="encrypted-media"
             ></iframe>
         </div>

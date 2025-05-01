@@ -90,18 +90,25 @@ const Press = () => {
         <p>upgrade is $29/month for unlimited views & custom CSS</p>
         <InstagramWidget />
       </div>
-
       <div className='sectionSpacing grid2'>
         <div className='flexCol alignCenter' style={{alignSelf: 'center'}}>
-          <h1 className='bold'>XXK</h1>
+          <h1 className='bold'>34K</h1>
           <h3>FOLLOWERS</h3>
 
-          <h1 className='bold marginTop3'>XXK</h1>
+          <h1 className='bold marginTop3'>911K</h1>
           <h3>LIKES</h3>
         </div>
-        <div className='videoBox'>
-          tiktok carousel
-        </div>
+        <iframe
+          src="https://www.tiktok.com/embed/7475867194690194718"
+          style={{
+            maxWidth: '605px',
+            minWidth: '325px',
+            width: '100%',
+            height: '780px',
+            border: 'none',
+          }}
+          allow="encrypted-media"
+        ></iframe>
       </div>
     </div>
   )
