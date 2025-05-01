@@ -12,11 +12,13 @@
     width: 100%;
     aspect-ratio: 1/1;
     margin-bottom: 6rem;
+    object-fit: cover;
 }
-.wideImgPlacehold {
+.wideImg {
     width: 100%;
     aspect-ratio: 6/4;
     margin-bottom: 6rem;
+    object-fit: cover;
 }
 .red {
     background-color: rgb(246, 178, 238);
@@ -46,6 +48,7 @@
     aspect-ratio: 1/1;
     width: 100%;
     background-color: #dcdcdc;
+    object-fit: cover;
 }
 
 .widgetBox {
@@ -61,6 +64,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center;
 }
 
 .marginTop3 {
