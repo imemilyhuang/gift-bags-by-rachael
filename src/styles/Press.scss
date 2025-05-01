@@ -50,6 +50,12 @@
     background-color: #dcdcdc;
     object-fit: cover;
 }
+.longerImg {
+    aspect-ratio: 2/3;
+    width: 100%;
+    background-color: #dcdcdc;
+    object-fit: cover;
+}
 
 .smallerImgPress {
     object-fit: contain;
@@ -79,7 +85,6 @@
 
 .press-card {
     transition: transform 0.3s ease;
-    margin: 10px;
     overflow: hidden;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 1rem;
@@ -87,4 +92,16 @@
 
 .press-card:hover {
     transform: scale(1.05);
+}
+
+.no-pad {
+    padding: 0;
+}
+
+.card-desc-text {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }

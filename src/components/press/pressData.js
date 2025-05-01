@@ -4,7 +4,8 @@ const pressData = [
     title: "See What It Looked Like Behind The Scenes At The 2018 ESSENCE Black Women In Hollywood Awards",
     date: "3/27/2018",
     source: "ESSENCE",
-    logo: "/pressLogos/essence.png",
+    type: 'long',
+    img: "/pressImgs/essence.png",
     summary: "There's nothing quite like a cute, candid photo-op and the 2018 Black Women In Hollywood crowd gave us plenty of swoon-worthy moments.",
     fullText: `
     <div>
@@ -51,7 +52,8 @@ const pressData = [
     title: "Montgomery County Native Talks Putting Together Hollywood Gift Bags",
     date: "3/1/2018",
     source: "CBS News",
-    logo: "/pressLogos/cbsnews.png",
+    type: 'long',
+    img: "/pressImgs/cbsnews.png",
     summary: "A Montgomery County native whose job it is to assemble Hollywood gift bags spoke about what goes into building the extravagant party favors.",
     fullText: `
       <div>
@@ -67,6 +69,14 @@ const pressData = [
           <p>"They'll either tweet about it or they'll post a picture of themselves wearing it, and that's priceless for brands," Cosgrove said.</p>
       </div>`,
     originalUrl: "https://www.cbsnews.com/philadelphia/news/montgomery-county-native-talks-putting-together-hollywood-gift-bags/"
+  },
+  {
+    id: 3,
+    title: "American Music Awards 2016",
+    date: 'November 2016',
+    type: 'short',
+    img: "/pressImgs/aaawards16.jpeg",
+    summary: "The biggest names in music from the American Music Awards (nominees, presenters and performers) took home these gift bags with them backstage."
   }
   // add more here, get from https://giftbagsbyrachael.com/press or https://linktr.ee/giftbagsbyrachael
 ];

@@ -5,14 +5,17 @@ const About = () => {
   return (
     <div>
       <div className='grid2 sectionSpacing'>
-        <div className='placeHolderImage'>placeholder image</div>
+        <img src='/headshot.jpg' className='placeHolderImage' />
         <div>
           <h2 className='bold marginBottom2'>ABOUT</h2>
-          <p>Lorem ipsum odor amet, consectetuer adipiscing elit. Semper nisl suspendisse accumsan ridiculus lectus cubilia justo ac. Nam justo amet sodales nullam augue sit. Aenean et quis conubia viverra nunc posuere.
-          <br /><br />Enim himenaeos tincidunt sit metus arcu morbi. Mollis cursus laoreet nascetur class condimentum tortor augue nisl. Nec dignissim cubilia nullam praesent rhoncus efficitur. Sociosqu litora odio lobortis volutpat vel fermentum ipsum ante ligula.
-          <br /><br />Mi tortor pulvinar dictum cras neque tempus. Pellentesque penatibus aenean risus dis pretium. Tempor adipiscing tristique vehicula nibh commodo massa. 
-          <br /><br />Est nulla ligula dis porttitor aliquet laoreet. Vestibulum libero finibus phasellus etiam faucibus malesuada; duis proin. Purus magnis imperdiet ligula vel etiam. 
-          <br /></p>
+          <p>
+          Gift Bags by Rachael is a premier "brand connector" with 15+ years in marketing, events, and celebrity product placement. After launching her career at PEOPLE Magazine working major events like the Grammys and SAG Awards, Rachael built unparalleled access to tastemakers across film, music, TV, health/wellness, and the entertainment industry.
+
+<br/>
+<br/>
+Through strategic relationships with celebrities, agents, and VIPs, she creates powerful brand impressions that have been featured in CNN, Fortune, ESSENCE, and more. Whether placing products at awards shows or securing media coverage, Rachael delivers exceptional visibility. Contact her to get your brand in front of Hollywood's elite!
+
+          </p>
         </div>
       </div>
       <div className='grid2 sectionSpacingBig'>

@@ -19,8 +19,12 @@ const Press = () => {
       <div className='grid2 sectionSpacing'>
         <div className='textBox'>
           <h2 className='bold marginBottom2'>PRESS</h2>
-          <p className='lighter marginBottom1'>Lorem ipsum odor amet, consectetuer adipiscing elit. Semper nisl suspendisse accumsan ridiculus lectus cubilia justo ac. Nam justo amet sodales nullam augue sit. Aenean et quis conubia viverra nunc posuere.</p>
-          <p className='lighter'>Enim himenaeos tincidunt sit metus arcu morbi. Mollis cursus laoreet nascetur class condimentum tortor augue nisl. Nec dignissim cubilia nullam praesent rhoncus efficitur. Sociosqu litora odio lobortis volutpat vel fermentum ipsum ante ligula.</p>
+          <p className='lighter marginBottom1'>
+            Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential. Her work connects A-list talent with premium brands at Sundance, the White House Correspondents' Dinner, and beyond, creating memorable branded moments.
+          </p>
+          <p className='lighter'>
+          From Oscar Week at the Four Seasons to the TIME 100 Gala, her #giftbagsbyRachael deliver curated luxury. Whether partnering with Tinder or highlighting hometown pride at the Philadelphia Film Festival, Rachael blends high-profile gifting with strategic brand exposure.
+          </p>
         </div>
         <Carousel className='caroselHolder' fade={true} wrap={true}>
           <Carousel.Item>
@@ -50,14 +54,25 @@ const Press = () => {
       <div className='grid3 sectionSpacing'>
         {
           pressData.map(data =>
+            data.type==="long" ?
             <button className='no-style-button press-card' onClick={() => navToPage(data)}>
-              <img className='smallerImgPress' src={data.logo}/>
+              <img className='smallerImgPress' src={data.img}/>
               <div className='smallerImgCaption'>
                 <h4>{data.title}</h4>
-                <p style={{fontSize: '0.8rem'}}>{data.date}</p>
-                <p style={{fontSize: '0.8rem'}}>{data.summary}</p>
+                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.date}</p>
+                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.summary}</p>
               </div>
-            </button>
+              <p style={{fontSize: '0.8rem'}}>Read More</p>
+            </button> :
+
+            <div className='press-card no-pad'>
+              <img className='longerImg' src={data.img}/>
+              <div className='smallerImgCaption card-desc-text'>
+                <h4>{data.title}</h4>
+                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.date}</p>
+                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.summary}</p>
+              </div>
+            </div>
           )
         }
       </div>
