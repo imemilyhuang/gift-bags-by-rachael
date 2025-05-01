@@ -62,8 +62,8 @@ const Home = () => {
         </div>
       </div>
       {/* TODO: space the tiktoks out more & move them up a bit */}
-      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh' }}>
-            <ViralTikToks />
+      <div className='section'>
+        <ViralTikToks />
       </div>
     </div>
   );

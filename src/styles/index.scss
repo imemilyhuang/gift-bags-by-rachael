@@ -109,3 +109,12 @@ h4 {
     width: $maxWidth;
     justify-self: center;
 }
+
+.no-style-button {
+    background-color: transparent;
+    border: none;
+}
+
+.no-style-button:hover {
+    cursor: pointer;
+}

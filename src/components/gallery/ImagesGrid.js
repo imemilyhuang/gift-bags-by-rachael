@@ -1,4 +1,5 @@
 import React from 'react'
+import ImageCard from './ImageCard';
 
 const ImagesGrid = () => {
 
@@ -13,12 +14,7 @@ const ImagesGrid = () => {
   return (
     <div className='grid3 sectionSpacing'>
       {Object.keys(images).map((imageName, index) => (
-        <div key={index}>
-          <img className='smallerImg' src={images[imageName]} alt={imageName} />
-          <div className='smallerImgCaption'>
-            {imageName.split(".")[0]}
-          </div>
-        </div>
+        <ImageCard key={index} imageName={imageName.split(".")[0]} source={images[imageName]} />
       ))}
     </div>
   )

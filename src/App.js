@@ -7,6 +7,7 @@ import Events from "./routes/Events";
 import Gallery from "./routes/Gallery";
 import Press from "./routes/Press";
 import About from "./routes/About";
+import ViewPress from "./routes/ViewPress";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Route path="/gallery" element={<PageWrapper><Gallery /></PageWrapper>} />
         <Route path="/press" element={<PageWrapper><Press /></PageWrapper>} />
         <Route path="/about" element={<PageWrapper><About /></PageWrapper>} />
+        <Route path="/press/view" element={<PageWrapper><ViewPress /></PageWrapper>} />
       </Routes>
     </BrowserRouter>
   );

@@ -2,8 +2,18 @@ import React from 'react'
 import '../styles/Press.scss'
 import Carousel from 'react-bootstrap/Carousel';
 import InstagramWidget from '../components/InstagramWidget';
+import PressArticle from '../components/press/PressArticle';
+import pressData from '../components/press/pressData';
+import { useNavigate, useNavigation } from 'react-router-dom';
 
 const Press = () => {
+
+  const navigate = useNavigate()
+
+  const navToPage = data => {
+    navigate('view', {state: {data:data}})
+  }
+
   return (
     <div>
       <div className='grid2 sectionSpacing'>
@@ -38,43 +48,18 @@ const Press = () => {
       </div>
 
       <div className='grid3 sectionSpacing'>
-        <div>
-          <div className='smallerImg'>img 1</div>
-          <div className='smallerImgCaption'>
-            title 1
-          </div>
-        </div>
-        
-        <div>
-          <div className='smallerImg'>img 2</div>
-          <div className='smallerImgCaption'>
-            title 2
-          </div>
-        </div>
-        <div>
-          <div className='smallerImg'>img 3</div>
-          <div className='smallerImgCaption'>
-            title 3
-          </div>
-        </div>
-        <div>
-          <div className='smallerImg'>img 4</div>
-          <div className='smallerImgCaption'>
-            title 4
-          </div>
-        </div>
-        <div>
-          <div className='smallerImg'>img 5</div>
-          <div className='smallerImgCaption'>
-            title 5
-          </div>
-        </div>
-        <div>
-          <div className='smallerImg'>img 6</div>
-          <div className='smallerImgCaption'>
-            title 6
-          </div>
-        </div>
+        {
+          pressData.map(data =>
+            <button className='no-style-button press-card' onClick={() => navToPage(data)}>
+              <img className='smallerImgPress' src={data.logo}/>
+              <div className='smallerImgCaption'>
+                <h4>{data.title}</h4>
+                <p style={{fontSize: '0.8rem'}}>{data.date}</p>
+                <p style={{fontSize: '0.8rem'}}>{data.summary}</p>
+              </div>
+            </button>
+          )
+        }
       </div>
 
       <div className='sectionSpacing flexCol alignCenter'>
