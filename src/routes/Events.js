@@ -1,5 +1,5 @@
 import React from 'react'
-import '../styles/Events.scss'
+import '../styles/Events.css'
 
 const Events = () => {
   const eventData = [

@@ -21,7 +21,7 @@ const pressData = [
         <br>
         <p>
           There's nothing quite like a cute, candid photo-op and the
-          <a href="https://www.essence.com/awards-events/red-carpet/black-women-hollywood/essence-black-women-hollywood-red-carpet-video">2018 Black Women In Hollywood</a> 
+          <a target="_blank" rel="noopener noreferrer" href="https://www.essence.com/awards-events/red-carpet/black-women-hollywood/essence-black-women-hollywood-red-carpet-video">2018 Black Women In Hollywood</a> 
           crowd gave us plenty of swoon-worthy moments.
         </p>
         <p>

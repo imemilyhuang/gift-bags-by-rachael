@@ -1,11 +1,9 @@
-@import './index.scss';
-
 .heading {
     max-width: 100%;
-    width: $maxWidth;
+    width: var(--maxWidth);
     justify-self: center;
     text-align: center;
-    margin: $sectionVerticalPadding;
+    margin: var(--sectionVerticalPadding);
 }
 
 .brandGrid {
@@ -14,10 +12,10 @@
     gap: 4rem;
     padding: 1rem;
     max-width: 100%;
-    width: $maxWidth;
+    width: var(--maxWidth);
     justify-self: center;
     place-items: center;
-    margin-bottom: $sectionVerticalPadding;
+    margin-bottom: var(--sectionVerticalPadding);
 }
 
 .brandGrid img {
@@ -31,10 +29,10 @@
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
     max-width: 100%;
-    width: $maxWidth;
+    width: var(--maxWidth);
     justify-self: center;
     place-items: center;
-    padding: $sectionVerticalPadding 0;
+    padding: var(--sectionVerticalPadding) 0;
     text-align: center;
 }
 

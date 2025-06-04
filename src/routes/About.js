@@ -1,5 +1,5 @@
 import React from 'react'
-import '../styles/About.scss'
+import '../styles/About.css'
 
 const About = () => {
   return (
@@ -14,7 +14,6 @@ const About = () => {
 <br/>
 <br/>
 Through strategic relationships with celebrities, agents, and VIPs, she creates powerful brand impressions that have been featured in CNN, Fortune, ESSENCE, and more. Whether placing products at awards shows or securing media coverage, Rachael delivers exceptional visibility. Contact her to get your brand in front of Hollywood's elite!
-
           </p>
         </div>
       </div>

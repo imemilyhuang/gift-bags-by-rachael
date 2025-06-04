@@ -1,5 +1,5 @@
 import React from 'react'
-import '../styles/Brands.scss'
+import '../styles/Brands.css'
 import BrandGrid from '../components/brandLogos/BrandGrid'
 
 const Brands = () => {

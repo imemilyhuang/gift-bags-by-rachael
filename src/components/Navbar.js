@@ -2,11 +2,13 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { clearAllBodyScrollLocks, disableBodyScroll, enableBodyScroll } from "body-scroll-lock"
 import useWindowDimensions from "../useWindowDimensions"
-import '../styles/Navbar.scss';
-import "../styles/index.scss";
+import '../styles/Navbar.css';
+import "../styles/index.css";
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
+    const [hasBackdropFilter, setHasBackdropFilter] = useState(false);
+    const [hasBackgroundColor, setHasBackgroundColor] = useState(false);
     const targetElement = document.querySelector("#root");
 
     useEffect(() => {
@@ -21,6 +23,19 @@ const Navbar = () => {
         }
     }, [isOpen])
 
+    useEffect(() => {
+        const handleScroll = () => {
+            const scrollY = window.scrollY;
+            const windowHeight = window.innerHeight;
+            
+            setHasBackdropFilter(scrollY > 100);
+            // setHasBackgroundColor(scrollY > windowHeight);
+        };
+    
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
     const { height, width } = useWindowDimensions()
 
     if (width > 1100) {
@@ -31,7 +46,7 @@ const Navbar = () => {
 
     return (
         <div className="barfornav">
-            <div className="navbar-container">
+            <div className={`navbar-container ${hasBackdropFilter ? 'blur' : ''} ${hasBackgroundColor ? 'colored' : ''}`}>
                 <div className='link'>
                     <Link to="/">
                         <div className="navbar-logo">
@@ -40,7 +55,7 @@ const Navbar = () => {
                         </div>
                     </Link>
                 </div>
-                <div className="menu-links link">
+                <div className={`menu-links link ${!hasBackgroundColor && 'white-text'}`}>
                     <Link to="/brands">Brands</Link>
                     <Link to="/events">Events</Link>
                     <Link to="/gallery">Gallery</Link>

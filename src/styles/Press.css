@@ -1,4 +1,3 @@
-@import './index.scss';
 .textBox {
     margin-right: 3rem;
     align-self: center;
@@ -65,7 +64,7 @@
 
 .widgetBox {
     aspect-ratio: 1/1;
-    width: $maxWidth;
+    width: var(--maxWidth);
     max-width: 100%;
 }
 

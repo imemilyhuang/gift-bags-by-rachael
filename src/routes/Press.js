@@ -1,5 +1,5 @@
 import React from 'react'
-import '../styles/Press.scss'
+import '../styles/Press.css'
 import Carousel from 'react-bootstrap/Carousel';
 import InstagramWidget from '../components/InstagramWidget';
 import PressArticle from '../components/press/PressArticle';
