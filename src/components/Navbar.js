@@ -1,27 +1,29 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { clearAllBodyScrollLocks, disableBodyScroll, enableBodyScroll } from "body-scroll-lock"
 import useWindowDimensions from "../useWindowDimensions"
 import '../styles/Navbar.css';
 import "../styles/index.css";
+import { HiOutlineX } from "react-icons/hi";
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [hasBackdropFilter, setHasBackdropFilter] = useState(false);
     const [hasBackgroundColor, setHasBackgroundColor] = useState(false);
+    const location = useLocation();
     const targetElement = document.querySelector("#root");
 
-    useEffect(() => {
-        if(isOpen) {
-            disableBodyScroll(targetElement)
-        } else {
-            enableBodyScroll(targetElement)
-        }
+    // useEffect(() => {
+    //     if(isOpen) {
+    //         disableBodyScroll(targetElement)
+    //     } else {
+    //         enableBodyScroll(targetElement)
+    //     }
 
-        return () => {
-            clearAllBodyScrollLocks()
-        }
-    }, [isOpen])
+    //     return () => {
+    //         clearAllBodyScrollLocks()
+    //     }
+    // }, [isOpen])
 
     useEffect(() => {
         const handleScroll = () => {
@@ -38,11 +40,14 @@ const Navbar = () => {
 
     const { height, width } = useWindowDimensions()
 
-    if (width > 1100) {
-        document.body.style.overflowY = "scroll"
-    } else if (isOpen) {
-        document.body.style.overflowY = "hidden"
-    }
+    // Always show scrollbar to prevent layout shift
+    document.body.style.overflowY = "scroll"
+
+    const isActiveLink = (path) => {
+        if (path === '/' && location.pathname === '/') return true;
+        if (path !== '/' && location.pathname.startsWith(path)) return true;
+        return false;
+    };
 
     return (
         <div className="barfornav">
@@ -56,11 +61,36 @@ const Navbar = () => {
                     </Link>
                 </div>
                 <div className={`menu-links link ${!hasBackgroundColor && 'white-text'}`}>
-                    <Link to="/brands">Brands</Link>
-                    <Link to="/events">Events</Link>
-                    <Link to="/gallery">Gallery</Link>
-                    <Link to="/press">Press</Link>
-                    <Link to="/about">About</Link>
+                    <Link 
+                        to="/brands" 
+                        className={isActiveLink('/brands') ? 'active-link' : ''}
+                    >
+                        Brands
+                    </Link>
+                    <Link 
+                        to="/events" 
+                        className={isActiveLink('/events') ? 'active-link' : ''}
+                    >
+                        Events
+                    </Link>
+                    <Link 
+                        to="/gallery" 
+                        className={isActiveLink('/gallery') ? 'active-link' : ''}
+                    >
+                        Gallery
+                    </Link>
+                    <Link 
+                        to="/press" 
+                        className={isActiveLink('/press') ? 'active-link' : ''}
+                    >
+                        Press
+                    </Link>
+                    <Link 
+                        to="/about" 
+                        className={isActiveLink('/about') ? 'active-link' : ''}
+                    >
+                        About
+                    </Link>
                 </div>
                 <div className="hamburger" onClick={()=>setIsOpen(true)}>
                     <span className="bar"></span>
@@ -71,14 +101,44 @@ const Navbar = () => {
             {
                 isOpen && <div className='sideNavMenu link'>
                     <div className="xButton" onClick={()=>setIsOpen(false)}>
-                        <h2>x</h2>
+                        <HiOutlineX size={35} className='xIcon' />
                     </div>
                     <div className='links link flexCol alignCenter justifyCenter'>
-                        <Link onClick={()=>setIsOpen(false)} to="/brands"><h3>Brands</h3></Link>
-                        <Link onClick={()=>setIsOpen(false)} to="/events"><h3>Events</h3></Link>
-                        <Link onClick={()=>setIsOpen(false)} to="/gallery"><h3>Gallery</h3></Link>
-                        <Link onClick={()=>setIsOpen(false)} to="/press"><h3>Press</h3></Link>
-                        <Link onClick={()=>setIsOpen(false)} to="/about"><h3>About</h3></Link>
+                        <Link 
+                            onClick={()=>setIsOpen(false)} 
+                            to="/brands"
+                            className={isActiveLink('/brands') ? 'active-link' : ''}
+                        >
+                            <h3>Brands</h3>
+                        </Link>
+                        <Link 
+                            onClick={()=>setIsOpen(false)} 
+                            to="/events"
+                            className={isActiveLink('/events') ? 'active-link' : ''}
+                        >
+                            <h3>Events</h3>
+                        </Link>
+                        <Link 
+                            onClick={()=>setIsOpen(false)} 
+                            to="/gallery"
+                            className={isActiveLink('/gallery') ? 'active-link' : ''}
+                        >
+                            <h3>Gallery</h3>
+                        </Link>
+                        <Link 
+                            onClick={()=>setIsOpen(false)} 
+                            to="/press"
+                            className={isActiveLink('/press') ? 'active-link' : ''}
+                        >
+                            <h3>Press</h3>
+                        </Link>
+                        <Link 
+                            onClick={()=>setIsOpen(false)} 
+                            to="/about"
+                            className={isActiveLink('/about') ? 'active-link' : ''}
+                        >
+                            <h3>About</h3>
+                        </Link>
                     </div>
                 </div>
             }

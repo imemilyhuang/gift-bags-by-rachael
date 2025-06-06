@@ -9,14 +9,14 @@ const Home = () => {
   const eventImages = ['grammys.png', 'makers.png', 'people.png', 'vox.png', 'time.png', 'essence.png', 'sagawards.jpg', 'thisisus.png']
 
   return (
-    <div>
+    <div className='home-page'>
       <div className='hero'>
         <div className='hero-text'>
           <h3>
-            <span className='bold-uppercase'>Gift Bags</span>
+            <span>Gift Bags</span>
             <span> by Rachael</span>
           </h3>
-          <p>Giving the Greatest Brands World Class Exposure</p>
+          <p>Giving the greatest brands world-class exposure.</p>
         </div>
         <div className='hero-images'>
           <img src="/home/hero/smiling-with-product.png" alt="hero" className='hero-image landscape' />
@@ -35,7 +35,14 @@ const Home = () => {
           <h2 style={{color: 'gray'}}>Rachael Cosgrove is the</h2>
           <FaQuoteLeft size={50} color='gray' />
           <h2><span className='bold'>Queen</span> of red-carpet celebrity gifting.</h2>
-          <button>Read More →</button>
+          <a 
+            href="https://www.inquirer.com/philly/columnists/elizabeth_wellington/oscar-gift-bags-rachael-honowitz-cosgrove-academy-awards-lafayette-hill-20180228.html" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="read-more-button"
+          >
+            Read More →
+          </a>
         </div>
       </div>
 
@@ -60,30 +67,107 @@ const Home = () => {
         </div>
       </div>
 
-      <div className='events'>
-        <div className='event'>
-          <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Event 1" className='eventImage' />
-          <h1 className='eventText'>EVENT 1</h1>
-        </div>
-        <div className='event'>
-          <img src="/home/featuredEventsImages/exampleEvent2.jpg" alt="Event 1" className='eventImage' />
-          <h1 className='eventText'>EVENT 2</h1>
-        </div>
-        <div className='event'>
-          <img src="/home/featuredEventsImages/grammysBillieEilish.jpg" alt="Event 1" className='eventImage' />
-          <h1 className='eventText'>2025 Grammys</h1>
+      <div className='featured-events-section'>
+        <div className='section-container'>
+          <h2 className='section-title'>FEATURED EVENTS</h2>
+          <div className='events-intro'>
+            <p className='intro-text'>
+              Exclusive behind-the-scenes moments from our most prestigious celebrity gifting events and red carpet experiences
+            </p>
+          </div>
+          <div className='events-grid'>
+            <div className='event-card'>
+              <div className='event-image-container'>
+                <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Featured Event 1" className='event-image' />
+                <div className='event-overlay'>
+                  <h3 className='event-title'>EXCLUSIVE EVENT</h3>
+                  <p className='event-description'>Behind-the-scenes celebrity gifting experience</p>
+                </div>
+              </div>
+            </div>
+            <div className='event-card'>
+              <div className='event-image-container'>
+                <img src="/home/featuredEventsImages/exampleEvent2.jpg" alt="Featured Event 2" className='event-image' />
+                <div className='event-overlay'>
+                  <h3 className='event-title'>VIP EXPERIENCE</h3>
+                  <p className='event-description'>Premium brand partnerships and celebrity connections</p>
+                </div>
+              </div>
+            </div>
+            <div className='event-card'>
+              <div className='event-image-container'>
+                <img src="/home/featuredEventsImages/grammysBillieEilish.jpg" alt="2025 Grammys" className='event-image' />
+                <div className='event-overlay'>
+                  <h3 className='event-title'>2025 GRAMMYS</h3>
+                  <p className='event-description'>Music's biggest night featuring A-list talent</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className='events-cta'>
+            <Link className='btn-primary' to="/events">View All Events →</Link>
+          </div>
         </div>
       </div>
 
-      <div className='tiktok'>
-        <div className='link'>
-          <h1 style={{marginBottom: '1rem'}} className='bold'>TIKTOK</h1>
-          <a rel="noopener noreferrer" className='buttonlink' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>Follow Me →</a>
+      <div className='social-media-section'>
+        <div className='section-container'>
+          <div className='tiktok-header'>
+            <div className='tiktok-info'>
+              <h2 className='section-title'>TIKTOK</h2>
+              <div className='tiktok-description'>
+                <p className='intro-text'>
+                  Follow Gift Bags by Rachael on TikTok for exclusive behind-the-scenes content, 
+                  celebrity interactions, and the latest from Hollywood's most prestigious events.
+                </p>
+                <a rel="noopener noreferrer" className='btn-secondary' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>
+                  Follow Me →
+                </a>
+              </div>
+            </div>
+          </div>
+          <div className='tiktok-content-wrapper'>
+            <ViralTikToks />
+          </div>
         </div>
       </div>
-      {/* TODO: space the tiktoks out more & move them up a bit */}
-      <div className='section'>
-        <ViralTikToks />
+
+      <div className='social-links-section'>
+        <div className='section-container'>
+          <h2 className='section-title'>CONNECT WITH US</h2>
+          <div className='social-links-grid'>
+            <a 
+              href="https://www.tiktok.com/@giftbagsbyrachael" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className='social-link'
+            >
+              <div className='social-icon'>📱</div>
+              <span>@GiftBagsByRachael</span>
+              <small>TikTok</small>
+            </a>
+            <a 
+              href="https://www.instagram.com/giftbagsbyrachael" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className='social-link'
+            >
+              <div className='social-icon'>📷</div>
+              <span>@GiftBagsByRachael</span>
+              <small>Instagram</small>
+            </a>
+            <a 
+              href="https://www.linkedin.com/in/rachaelhonowitz/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className='social-link'
+            >
+              <div className='social-icon'>💼</div>
+              <span>Rachael Honowitz</span>
+              <small>LinkedIn</small>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   );

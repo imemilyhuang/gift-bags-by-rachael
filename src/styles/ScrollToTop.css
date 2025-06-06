@@ -1,0 +1,67 @@
+/* Scroll to Top Button Styles */
+.scroll-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+}
+
+.scroll-button {
+    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.scroll-button:hover {
+    background: linear-gradient(135deg, #b8941f 0%, var(--yellow-highlight-color) 100%);
+    transform: translateY(-3px);
+}
+
+.scroll-button:active {
+    transform: translateY(-1px);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .scroll-to-top {
+        bottom: 1.5rem;
+        right: 1.5rem;
+    }
+    
+    .scroll-button {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .scroll-to-top {
+        bottom: 1rem;
+        right: 1rem;
+    }
+    
+    .scroll-button {
+        width: 40px;
+        height: 40px;
+    }
+} 

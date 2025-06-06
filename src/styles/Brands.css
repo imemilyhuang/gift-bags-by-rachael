@@ -1,49 +1,401 @@
-.heading {
-    max-width: 100%;
-    width: var(--maxWidth);
-    justify-self: center;
-    text-align: center;
-    margin: var(--sectionVerticalPadding);
+/* Brands Page Styles */
+.brands-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
 }
 
+/* Brands-specific styles */
+
+.stats-highlight {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* Brands Section */
+.brands-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.brands-intro {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+/* Brand Grid with centered leftover items */
 .brandGrid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 4rem;
-    padding: 1rem;
+    grid-template-columns: repeat(8, 1fr); /* Double the desired 4 columns */
+    gap: 2rem;
+    padding: 2rem 0;
     max-width: 100%;
-    width: var(--maxWidth);
-    justify-self: center;
+    margin-bottom: 2rem;
     place-items: center;
-    margin-bottom: var(--sectionVerticalPadding);
 }
 
 .brandGrid img {
+    grid-column: span 2; /* Each item spans 2 columns to create 4 visual columns */
     width: 100%;
     height: auto;
     object-fit: contain;
+    max-height: 120px;
+    padding: 1rem;
+    transition: all 0.3s ease;
+    filter: grayscale(20%);
 }
 
-.contact {
+.brandGrid img:hover {
+    transform: translateY(-5px);
+    filter: grayscale(0%);
+}
+
+/* Center leftover items using nth-child selectors */
+/* When there are 2 leftover items (2nd and 3rd item on last row) */
+.brandGrid img:last-child:nth-child(4n - 1) {
+    grid-column-end: -2;
+}
+
+.brandGrid img:nth-last-child(2):nth-child(4n - 2) {
+    grid-column-end: 4;
+}
+
+/* When there is 1 leftover item (1st item on last row) */
+.brandGrid img:last-child:nth-child(4n - 2) {
+    grid-column-end: 5;
+    background: green;
+}
+
+/* When there are 3 leftover items */
+.brandGrid img:last-child:nth-child(4n) {
+    grid-column-end: -1;
+}
+
+.brandGrid img:nth-last-child(2):nth-child(4n - 1) {
+    grid-column-end: 6;
+}
+
+.brandGrid img:nth-last-child(3):nth-child(4n - 2) {
+    grid-column-end: 4;
+}
+
+/* Partnership Section */
+.partnership-section {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.partnership-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    max-width: 100%;
-    width: var(--maxWidth);
-    justify-self: center;
-    place-items: center;
-    padding: var(--sectionVerticalPadding) 0;
-    text-align: center;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
 }
 
-.contact .dark {
-    background-color: #c7c7c7;
-    aspect-ratio: 1/1;
+.partnership-card {
+    background: white;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card-icon {
+    margin-bottom: 1.5rem;
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    margin: 0 auto;
+    font-size: 2rem;
+    color: white;
+
 }
 
-.contact .bigger {
-    margin-top: 2rem;
+.card-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin: 0;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    padding: 3rem;
+}
+
+.cta-card {
+    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    color: white;
+    text-align: center;
+}
+
+.cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.cta-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+/* Brands-specific CTA button styling */
+.brands-cta-button {
+    background: white;
+    color: var(--yellow-highlight-color);
+}
+
+.brands-cta-button:hover {
+    background: #f8f9fa;
+}
+
+.info-card {
+    background: white;
+}
+
+.info-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-details {
+    margin-bottom: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.contact-label {
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.contact-value {
+    font-size: 1.1rem;
+    color: var(--yellow-highlight-color);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-value:hover {
+    color: #b8941f;
+    text-decoration: none;
+}
+
+.contact-note {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .pagetitle {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        padding: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.4rem;
+    }
+    
+    .stats-highlight {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .stat-item {
+        flex-direction: row;
+        gap: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .partnership-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .partnership-card {
+        padding: 2rem;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .brandGrid {
+        grid-template-columns: repeat(6, 1fr); /* 3 visual columns on tablets */
+        gap: 1.5rem;
+    }
+    
+    .brandGrid img {
+        grid-column: span 2; /* Each item spans 2 columns */
+    }
+    
+    /* Reset nth-child rules for tablet layout (3 columns) */
+    .brandGrid img:last-child:nth-child(4n - 1),
+    .brandGrid img:nth-last-child(2):nth-child(4n - 2),
+    .brandGrid img:last-child:nth-child(4n - 2),
+    .brandGrid img:last-child:nth-child(4n),
+    .brandGrid img:nth-last-child(2):nth-child(4n - 1),
+    .brandGrid img:nth-last-child(3):nth-child(4n - 2) {
+        grid-column-end: auto;
+    }
+    
+    /* Apply 3-column centering rules */
+    .brandGrid img:last-child:nth-child(3n - 1) {
+        grid-column-end: -2;
+    }
+    
+    .brandGrid img:nth-last-child(2):nth-child(3n + 1) {
+        grid-column-end: 4;
+    }
+    
+    .brandGrid img:last-child:nth-child(3n - 2) {
+        grid-column-end: 5;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section, .brands-section, .partnership-section, .contact-section {
+        padding: 2rem 1rem;
+    }
+    
+    .pagetitle {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        padding: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .stats-highlight {
+        gap: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .partnership-card {
+        padding: 1.5rem;
+    }
+    
+    .contact-card {
+        padding: 2rem;
+    }
+    
+    .cta-title {
+        font-size: 1.5rem;
+    }
+    
+    .brandGrid {
+        grid-template-columns: repeat(4, 1fr); /* 2 visual columns on mobile */
+        gap: 1rem;
+    }
+    
+    .brandGrid img {
+        grid-column: span 2; /* Each item spans 2 columns */
+    }
+    
+    /* Reset all nth-child rules for mobile */
+    .brandGrid img:last-child:nth-child(4n - 1),
+    .brandGrid img:nth-last-child(2):nth-child(4n - 2),
+    .brandGrid img:last-child:nth-child(4n - 2),
+    .brandGrid img:last-child:nth-child(4n),
+    .brandGrid img:nth-last-child(2):nth-child(4n - 1),
+    .brandGrid img:nth-last-child(3):nth-child(4n - 2),
+    .brandGrid img:last-child:nth-child(3n - 1),
+    .brandGrid img:nth-last-child(2):nth-child(3n + 1),
+    .brandGrid img:last-child:nth-child(3n - 2) {
+        grid-column-end: auto;
+    }
+    
+    /* Apply 2-column centering rules */
+    .brandGrid img:last-child:nth-child(2n - 1) {
+        grid-column-end: 4;
+    }
 }

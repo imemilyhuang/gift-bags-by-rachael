@@ -1,12 +1,12 @@
-import React from 'react'
+import React, { useState } from 'react'
 import '../styles/Press.css'
-import Carousel from 'react-bootstrap/Carousel';
 import InstagramWidget from '../components/InstagramWidget';
 import PressArticle from '../components/press/PressArticle';
 import pressData from '../components/press/pressData';
-import { useNavigate, useNavigation } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 const Press = () => {
+  const [fullscreenImage, setFullscreenImage] = useState(null)
 
   const navigate = useNavigate()
 
@@ -14,101 +14,190 @@ const Press = () => {
     navigate('view', {state: {data:data}})
   }
 
+  const openFullscreen = (data) => {
+    setFullscreenImage(data)
+  }
+
+  const closeFullscreen = () => {
+    setFullscreenImage(null)
+  }
+
   return (
-    <div>
-      <div className='grid2 sectionSpacing'>
-        <div className='textBox'>
-          <h2 className='bold marginBottom2'>PRESS</h2>
-          <p className='lighter marginBottom1'>
-            Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential. Her work connects A-list talent with premium brands at Sundance, the White House Correspondents' Dinner, and beyond, creating memorable branded moments.
-          </p>
-          <p className='lighter'>
-          From Oscar Week at the Four Seasons to the TIME 100 Gala, her #giftbagsbyRachael deliver curated luxury. Whether partnering with Tinder or highlighting hometown pride at the Philadelphia Film Festival, Rachael blends high-profile gifting with strategic brand exposure.
-          </p>
-        </div>
-        <Carousel className='caroselHolder' fade={true} wrap={true}>
-          <Carousel.Item>
-            <div className='imgPlacehold red'>this is image 1</div>
-            <Carousel.Caption className='imgCaption' bsPrefix='blub'>
-              <p>an image caption for #1 goes here</p>
-            </Carousel.Caption>
-          </Carousel.Item>
-
-          <Carousel.Item>
-            <div className='imgPlacehold blue'>this is image 2</div>
-            <Carousel.Caption className='imgCaption' bsPrefix='blub'>
-              <p>an image caption for #2 goes here</p>
-            </Carousel.Caption>
-          </Carousel.Item>
-
-          <Carousel.Item>
-            <div className='imgPlacehold green'>this is image 3</div>
-            <Carousel.Caption className='imgCaption' bsPrefix='blub'>
-              <p>an image caption for #3 goes here</p>
-            </Carousel.Caption>
-          </Carousel.Item>
-
-        </Carousel>
+    <div className='press-page'>
+      <div className='hero-section'>
+        <h2 className='pagetitle'>PRESS</h2>
       </div>
 
-      <div className='grid3 sectionSpacing'>
-        {
-          pressData.map(data =>
-            data.type==="long" ?
-            <button className='no-style-button press-card' onClick={() => navToPage(data)}>
-              <img className='smallerImgPress' src={data.img}/>
-              <div className='smallerImgCaption'>
-                <h4>{data.title}</h4>
-                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.date}</p>
-                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.summary}</p>
+      <div className='featured-coverage-section'>
+        <div className='section-container'>
+          <h2 className='section-title'>FEATURED COVERAGE</h2>
+          <div className='coverage-intro'>
+            <p className='intro-text'>
+              Highlights from major media outlets covering Gift Bags by Rachael's prestigious events and celebrity gifting experiences
+            </p>
+          </div>
+          <div className='coverage-content'>
+            <div className='coverage-description'>
+              <div className='description-card'>
+                <h4 className='description-title'>Industry Recognition</h4>
+                <p className='description-text'>
+                  Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, 
+                  SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential.
+                </p>
               </div>
-              <p style={{fontSize: '0.8rem'}}>Read More</p>
-            </button> :
-
-            <div className='press-card no-pad'>
-              <img className='longerImg' src={data.img}/>
-              <div className='smallerImgCaption card-desc-text'>
-                <h4>{data.title}</h4>
-                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.date}</p>
-                <p className='lighter' style={{fontSize: '0.8rem'}}>{data.summary}</p>
+              <div className='description-card'>
+                <h4 className='description-title'>Celebrity Connections</h4>
+                <p className='description-text'>
+                  From Oscar Week at the Four Seasons to the TIME 100 Gala, her #giftbagsbyRachael deliver curated luxury, 
+                  connecting A-list talent with premium brands at entertainment's most prestigious events.
+                </p>
               </div>
             </div>
-          )
-        }
-      </div>
-
-      <div className='sectionSpacing flexCol alignCenter'>
-        <h2 className='bold margin1'>SOCIAL MEDIA</h2>
-        <p>LightWidget feed below, must upgrade one-time $15 to run on actual website, unlimited views and refreshes every 30 minutes</p>
-        {/* LightWidget WIDGET */}
-        <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script>
-        <iframe src="//lightwidget.com/widgets/bdfd9bc1bf3e5671ab80d8297cbc9132.html" 
-          allowtransparency="true" className='lightwidget-widget widgetBox'></iframe>
-
-        <p>EmbedSocial feed below, refreshes every day, 5000 views/month</p>
-        <p>Free plan doesn't have custom CSS (but can remove most text elements to keep style as consistent as possible)</p>
-        <p>upgrade is $29/month for unlimited views & custom CSS</p>
-        <InstagramWidget />
-      </div>
-      <div className='sectionSpacing grid2'>
-        <div className='flexCol alignCenter' style={{alignSelf: 'center'}}>
-          <h1 className='bold'>34K</h1>
-          <h3>FOLLOWERS</h3>
-
-          <h1 className='bold marginTop3'>911K</h1>
-          <h3>LIKES</h3>
+            <div className='video-container'>
+              <div className='video-wrapper'>
+                <h4 className='video-title'>Featured Interview</h4>
+                <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
+                </p>
+                <iframe 
+                  src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true&width=500" 
+                  width="500" 
+                  height="281" 
+                  style={{border:'none', overflow:'hidden'}} 
+                  scrolling="no" 
+                  frameBorder="0" 
+                  allowFullScreen={true} 
+                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                  className='facebook-video'
+                ></iframe>
+              </div>
+            </div>
+          </div>
         </div>
-        <iframe
-          src="https://www.tiktok.com/embed/7475867194690194718"
-          style={{
-            maxWidth: '605px',
-            minWidth: '325px',
-            width: '100%',
-            height: '780px',
-            border: 'none',
-          }}
-          allow="encrypted-media"
-        ></iframe>
+      </div>
+
+      <div className='press-articles-section'>
+        <div className='section-container'>
+          <h2 className='section-title'>PRESS ARTICLES</h2>
+          <div className='articles-intro'>
+            <p className='intro-text'>
+              Comprehensive coverage from leading media outlets showcasing Gift Bags by Rachael's impact 
+              on Hollywood's entertainment industry and celebrity culture
+            </p>
+          </div>
+          <div className='articles-grid'>
+            {
+              pressData.map(data =>
+                data.type==="long" ?
+                <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
+                  <div className='article-image-container'>
+                    <img className='article-image' src={data.img} alt={data.title}/>
+                    <div className='article-overlay'>
+                      <span className='read-more-text'>Read Full Article</span>
+                    </div>
+                  </div>
+                  <div className='article-content'>
+                    <div className='article-source'>{data.source}</div>
+                    <h4 className='article-title'>{data.title}</h4>
+                    <p className='article-date'>{data.date}</p>
+                    <p className='article-summary'>{data.summary}</p>
+                  </div>
+                </button> :
+
+                <div key={data.id} className='article-card article-card-short' onClick={() => openFullscreen(data)}>
+                  <div className='article-image-container'>
+                    <img className='article-image article-image-short' src={data.img} alt={data.title}/>
+                    <div className='article-overlay'>
+                      <span className='view-image-text'>View Image</span>
+                    </div>
+                  </div>
+                  <div className='article-content'>
+                    <h4 className='article-title'>{data.title}</h4>
+                    <p className='article-date'>{data.date}</p>
+                    <p className='article-summary'>{data.summary}</p>
+                  </div>
+                </div>
+              )
+            }
+          </div>
+        </div>
+      </div>
+
+      {/* Fullscreen overlay for short press cards */}
+      {fullscreenImage && (
+        <div className="fullscreen-overlay" onClick={closeFullscreen}>
+          <div className="fullscreen-content">
+            <img 
+              src={fullscreenImage.img} 
+              alt={fullscreenImage.title} 
+              className="fullscreen-image"
+            />
+            <div className="fullscreen-caption">
+              <h4>{fullscreenImage.title}</h4>
+              <p>{fullscreenImage.date}</p>
+              <p>{fullscreenImage.summary}</p>
+            </div>
+            <button className="fullscreen-close" onClick={closeFullscreen}>×</button>
+          </div>
+        </div>
+      )}
+
+      <div className='social-media-section'>
+        <div className='section-container'>
+          <h2 className='section-title'>SOCIAL MEDIA</h2>
+          <div className='social-intro'>
+            <p className='intro-text'>
+              Follow Gift Bags by Rachael's journey through social media, featuring behind-the-scenes moments, 
+              celebrity interactions, and exclusive event coverage
+            </p>
+          </div>
+          
+          <div className='social-widgets'>
+            <div className='widget-card'>
+              <h4 className='widget-title'>Instagram Feed</h4>
+              <p className='widget-description'>Latest posts and behind-the-scenes content</p>
+              <div className='widget-container'>
+                <InstagramWidget />
+              </div>
+            </div>
+            
+            {/* <div className='widget-card'>
+              <h4 className='widget-title'>Alternative Instagram Feed</h4>
+              <p className='widget-description'>Premium feed option with enhanced features</p>
+              <div className='widget-container'>
+                <iframe src="//lightwidget.com/widgets/bdfd9bc1bf3e5671ab80d8297cbc9132.html" 
+                  allowtransparency="true" className='lightwidget-widget'></iframe>
+              </div>
+            </div> */}
+          </div>
+
+          <div className='tiktok-section'>
+            <div className='tiktok-content'>
+              <div className='tiktok-stats'>
+                <h3 className='tiktok-title'>TikTok Highlights</h3>
+                <div className='stats-row'>
+                  <div className='stat-box'>
+                    <h1 className='stat-big-number'>34K</h1>
+                    <h4 className='stat-big-label'>FOLLOWERS</h4>
+                  </div>
+                  <div className='stat-box'>
+                    <h1 className='stat-big-number'>911K</h1>
+                    <h4 className='stat-big-label'>LIKES</h4>
+                  </div>
+                </div>
+                <p className='tiktok-description'>
+                  Behind-the-scenes content showcasing celebrity gifting experiences and exclusive event access
+                </p>
+              </div>
+              <div className='tiktok-embed'>
+                <iframe
+                  src="https://www.tiktok.com/embed/7475867194690194718"
+                  className='tiktok-iframe'
+                  allow="encrypted-media"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   )

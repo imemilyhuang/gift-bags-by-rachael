@@ -1,40 +1,20 @@
 :root {
     --yellow-highlight-color: #d4af37;
     --maxWidth: 800px;
-    --sectionVerticalPadding: 4rem;
+    --sectionVerticalPadding: 6rem;
+    --light-gray: #f8f8f8;
 }
 
 * {
     margin: 0;
     padding: 0;
-    font-family: 'Inter', sans-serif;
     font-style: normal;
     box-sizing: border-box;
 }
 
-/* .line {
-    -webkit-user-select: none;
-    height: 1px;
-    overflow: hidden;
-    position: relative;
-    user-select: none;
-    width: 100%;
-    background-color: #ffffff;
-}
-
-.top-box {
-    height: 21px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    opacity: .4;
-    overflow: visible;
-    z-index: 10;
-    width: 100%;
-} */
-
 body {
     flex: 1;
+    background-color: white;
 }
 
 .logo-img {
@@ -45,8 +25,8 @@ body {
 
 .website-name {
     font-size: 1.5rem;
-    font-weight: 200;
-    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-family: 'Fraunces', sans-serif;
 }
 
 .link a {
@@ -138,4 +118,288 @@ h4 {
 
 .no-style-button:hover {
     cursor: pointer;
+}
+
+/* ===== CONSOLIDATED COMMON STYLES ===== */
+
+/* Page Layout */
+.page-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Hero Sections */
+.hero-section {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pagetitle {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 300;
+    color: #333;
+    margin-bottom: 3rem;
+    letter-spacing: 2px;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-text {
+    background: white;
+    padding: 3rem;
+}
+
+.hero-subtitle {
+    font-size: 1.8rem;
+    color: var(--yellow-highlight-color);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+}
+
+/* Section Containers */
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #333;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* Statistics */
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #b8941f 0%, var(--yellow-highlight-color) 100%);
+    transform: translateY(-2px);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #333 0%, #555 100%);
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    color: white;
+    text-decoration: none;
+}
+
+/* Cards */
+.card {
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-with-shadow {
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.card-with-shadow:hover {
+    transform: translateY(-5px);
+}
+
+/* Grid Layouts */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+/* Background Sections */
+.bg-white {
+    background: white;
+}
+
+.bg-light {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.bg-gradient {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Common Spacing */
+.section-padding {
+    padding: 4rem 2rem;
+}
+
+.section-padding-sm {
+    padding: 2rem 1rem;
+}
+
+/* Responsive Design for Common Elements */
+@media (max-width: 768px) {
+    .pagetitle {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        padding: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.4rem;
+    }
+    
+    .stats-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .stat-item {
+        flex-direction: row;
+        gap: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .pagetitle {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        padding: 1.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .stats-container {
+        gap: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .section-padding {
+        padding: 2rem 1rem;
+    }
 }
