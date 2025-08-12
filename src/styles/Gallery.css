@@ -16,7 +16,7 @@
 /* Featured Section */
 .featured-section {
     padding: 4rem 2rem;
-    background: white;
+    background: #f8f9fa;
 }
 
 .featured-intro, .gallery-intro {
@@ -73,11 +73,6 @@
 /* Gallery Grid Section */
 .gallery-grid-section {
     padding: 4rem 2rem;
-}
-
-.images-grid-wrapper {
-    background: white;
-    padding: 2rem;
 }
 
 .images-grid-wrapper .grid3 {

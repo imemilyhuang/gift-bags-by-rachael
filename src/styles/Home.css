@@ -319,7 +319,7 @@
     transform: scale(1.05);
 }
 
-.event-overlay {
+.event-overlay-home {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -327,12 +327,13 @@
     background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
     color: white;
     padding: 2rem;
-    transform: translateY(20px);
+    transform: translateY(10px);
     transition: transform 0.3s ease;
+    z-index: 10;
 }
 
-.event-card:hover .event-overlay {
-    transform: translateY(0);
+.event-card:hover .event-overlay-home {
+    transform: translateY(0px);
 }
 
 .event-title-home {
@@ -344,6 +345,21 @@
 }
 
 .event-description-home {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.event-title-home {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.event-description {
     font-size: 1rem;
     line-height: 1.5;
     margin: 0;
@@ -518,7 +534,7 @@
         font-size: 1rem;
     }
     
-    .event-overlay {
+    .event-overlay-home {
         padding: 1.5rem;
     }
     

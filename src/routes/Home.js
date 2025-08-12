@@ -79,28 +79,28 @@ const Home = () => {
           <div className='events-grid'>
             <div className='event-card'>
               <div className='event-image-container'>
-                <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Featured Event 1" className='event-image' />
-                <div className='event-overlay'>
-                  <h3 className='event-title-home'>EXCLUSIVE EVENT</h3>
-                  <p className='event-description-home'>Behind-the-scenes celebrity gifting experience</p>
+                <img src="/home/featuredEventsImages/grammys.webp" alt="Grammys" className='event-image' />
+                <div className='event-overlay-home'>
+                  <h3 className='event-title-home'>GRAMMYs</h3>
+                  <p className='event-description-home'>Music's biggest night featuring A-list talent</p>
                 </div>
               </div>
             </div>
             <div className='event-card'>
               <div className='event-image-container'>
-                <img src="/home/featuredEventsImages/exampleEvent2.jpg" alt="Featured Event 2" className='event-image' />
-                <div className='event-overlay'>
-                  <h3 className='event-title'>VIP EXPERIENCE</h3>
-                  <p className='event-description'>Premium brand partnerships and celebrity connections</p>
+                <img src="/home/featuredEventsImages/dwts.jpg" alt="DWTS" className='event-image' />
+                <div className='event-overlay-home'>
+                  <h3 className='event-title-home'>DWTS</h3>
+                  <p className='event-description-home'>Celebrity ballroom competition</p>
                 </div>
               </div>
             </div>
             <div className='event-card'>
               <div className='event-image-container'>
-                <img src="/home/featuredEventsImages/grammysBillieEilish.jpg" alt="2025 Grammys" className='event-image' />
-                <div className='event-overlay'>
-                  <h3 className='event-title'>2025 GRAMMYS</h3>
-                  <p className='event-description'>Music's biggest night featuring A-list talent</p>
+                <img src="/home/featuredEventsImages/superbowl.jpg" alt="The Super Bowl" className='event-image' />
+                <div className='event-overlay-home'>
+                  <h3 className='event-title-home'>The Super Bowl</h3>
+                  <p className='event-description-home'>One of the biggest sporting events in the USA</p>
                 </div>
               </div>
             </div>
