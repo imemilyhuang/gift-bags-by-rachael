@@ -14,7 +14,7 @@
     overflow: hidden;
 }
 
-.hero-image {
+.hero-image-about {
     width: 100%;
     height: 500px;
     object-fit: cover;
@@ -304,7 +304,7 @@
         text-align: center;
     }
     
-    .hero-image {
+    .hero-image-about {
         height: 400px;
     }
     

@@ -50,7 +50,7 @@
 @media (max-width: 768px) {
     .hero-images {
         grid-template-columns: 1fr 1fr;
-        grid-template-rows: 250px 200px;
+        /* grid-template-rows: 250px 200px; */
         max-width: 100%;
         gap: 0.75rem;
     }
@@ -74,8 +74,12 @@
 @media (max-width: 480px) {
     .hero-images {
         grid-template-columns: 1fr;
-        grid-template-rows: 200px 150px;
+        grid-template-rows: 1fr;
         gap: 0.5rem;
+    }
+
+    .hero-image {
+        height: 300px;
     }
     
     .portrait-1,

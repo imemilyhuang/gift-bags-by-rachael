@@ -8,7 +8,7 @@ const About = () => {
         <h2 className='pagetitle'>ABOUT</h2>
         <div className='hero-content'>
           <div className='hero-image-container'>
-            <img src='/headshot.jpg' className='hero-image' alt="Rachael Honowitz" />
+            <img src='/headshot.jpg' className='hero-image-about' alt="Rachael Honowitz" />
             <div className='hero-overlay'></div>
           </div>
           <div className='about-hero-text'>

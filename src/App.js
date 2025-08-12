@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import PageWrapper from './components/PageWrapper';
 import Home from './routes/Home';
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -9,9 +10,21 @@ import Press from "./routes/Press";
 import About from "./routes/About";
 import ViewPress from "./routes/ViewPress";
 
+// Custom hook to scroll to top on route changes
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
+
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<PageWrapper><Home /></PageWrapper>} />
         <Route path="/brands" element={<PageWrapper><Brands /></PageWrapper>} />
