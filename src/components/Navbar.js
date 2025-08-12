@@ -4,7 +4,6 @@ import { clearAllBodyScrollLocks, disableBodyScroll, enableBodyScroll } from "bo
 import useWindowDimensions from "../useWindowDimensions"
 import '../styles/Navbar.css';
 import "../styles/index.css";
-import { HiOutlineX } from "react-icons/hi";
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -47,6 +46,10 @@ const Navbar = () => {
         if (path === '/' && location.pathname === '/') return true;
         if (path !== '/' && location.pathname.startsWith(path)) return true;
         return false;
+    };
+
+    const toggleMenu = () => {
+        setIsOpen(!isOpen);
     };
 
     return (
@@ -92,56 +95,54 @@ const Navbar = () => {
                         About
                     </Link>
                 </div>
-                <div className="hamburger" onClick={()=>setIsOpen(true)}>
+                <div className={`hamburger ${isOpen ? 'open' : ''} ${(!hasBackdropFilter && !hasBackgroundColor) ? 'light' : ''}`} onClick={toggleMenu}>
                     <span className="bar"></span>
                     <span className="bar"></span>
                     <span className="bar"></span>
                 </div>
             </div>
-            {
-                isOpen && <div className='sideNavMenu link'>
-                    <div className="xButton" onClick={()=>setIsOpen(false)}>
-                        <HiOutlineX size={35} className='xIcon' />
-                    </div>
-                    <div className='links link flexCol alignCenter justifyCenter'>
-                        <Link 
-                            onClick={()=>setIsOpen(false)} 
-                            to="/brands"
-                            className={isActiveLink('/brands') ? 'active-link' : ''}
-                        >
-                            <h3>Brands</h3>
-                        </Link>
-                        <Link 
-                            onClick={()=>setIsOpen(false)} 
-                            to="/events"
-                            className={isActiveLink('/events') ? 'active-link' : ''}
-                        >
-                            <h3>Events</h3>
-                        </Link>
-                        <Link 
-                            onClick={()=>setIsOpen(false)} 
-                            to="/gallery"
-                            className={isActiveLink('/gallery') ? 'active-link' : ''}
-                        >
-                            <h3>Gallery</h3>
-                        </Link>
-                        <Link 
-                            onClick={()=>setIsOpen(false)} 
-                            to="/press"
-                            className={isActiveLink('/press') ? 'active-link' : ''}
-                        >
-                            <h3>Press</h3>
-                        </Link>
-                        <Link 
-                            onClick={()=>setIsOpen(false)} 
-                            to="/about"
-                            className={isActiveLink('/about') ? 'active-link' : ''}
-                        >
-                            <h3>About</h3>
-                        </Link>
-                    </div>
+
+            <div className={`nav-backdrop ${isOpen ? 'open' : ''}`} onClick={toggleMenu} />
+
+            <div className={`sideNavMenu ${isOpen ? 'open' : ''}`}>
+                <div className='links link flexCol alignCenter justifyCenter'>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/brands"
+                        className={isActiveLink('/brands') ? 'active-link' : ''}
+                    >
+                        <h3>Brands</h3>
+                    </Link>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/events"
+                        className={isActiveLink('/events') ? 'active-link' : ''}
+                    >
+                        <h3>Events</h3>
+                    </Link>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/gallery"
+                        className={isActiveLink('/gallery') ? 'active-link' : ''}
+                    >
+                        <h3>Gallery</h3>
+                    </Link>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/press"
+                        className={isActiveLink('/press') ? 'active-link' : ''}
+                    >
+                        <h3>Press</h3>
+                    </Link>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/about"
+                        className={isActiveLink('/about') ? 'active-link' : ''}
+                    >
+                        <h3>About</h3>
+                    </Link>
                 </div>
-            }
+            </div>
         </div>
     );
 };

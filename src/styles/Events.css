@@ -125,7 +125,7 @@
     gap: 1.5rem;
 }
 
-.event-card {
+.calendar-event-card {
     position: relative;
     background: white;
     overflow: hidden;
@@ -134,19 +134,19 @@
     margin-left: 1rem;
 }
 
-.event-card:hover {
+.calendar-event-card:hover {
     transform: translateX(10px);
     border-left-color: #b8941f;
 }
 
-.event-content {
+.calendar-event-content {
     display: flex;
     align-items: center;
     padding: 2rem;
     gap: 1.5rem;
 }
 
-.event-logo {
+.calendar-event-logo {
     width: 80px;
     height: 80px;
     display: flex;
@@ -156,34 +156,34 @@
     transition: transform 0.3s ease;
 }
 
-.event-card:hover .event-logo {
+.calendar-event-card:hover .calendar-event-logo {
     transform: scale(1.1);
 }
 
-.event-logo img {
+.calendar-event-logo img {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
 }
 
-.event-details {
+.calendar-event-details {
     flex: 1;
 }
 
-.event-title {
+.calendar-event-title {
     color: #333;
     margin-bottom: 0.5rem;
     letter-spacing: 0.5px;
 }
 
-.event-description {
+.calendar-event-description {
     font-size: 0.95rem;
     color: #666;
     line-height: 1.5;
     margin: 0;
 }
 
-.event-overlay {
+.calendar-event-overlay {
     position: absolute;
     top: 0;
     left: 0;
@@ -195,7 +195,7 @@
     pointer-events: none;
 }
 
-.event-card:hover .event-overlay {
+.calendar-event-card:hover .calendar-event-overlay {
     opacity: 1;
 }
 

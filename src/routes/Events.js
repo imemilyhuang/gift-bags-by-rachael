@@ -77,7 +77,7 @@ const Events = () => {
 
   return (
     <div className='events-page'>
-              <div className='events-hero-section hero-section'>
+      <div className='events-hero-section hero-section'>
         <h2 className='pagetitle'>CALENDAR OF EVENTS</h2>
       </div>
 
@@ -99,17 +99,17 @@ const Events = () => {
                   </div>
                   <div className='month-events'>
                     {monthEvents.map((event, index) => (
-                      <div key={index} className='event-card'>
-                        <div className='event-content'>
-                          <div className='event-logo'>
+                      <div key={index} className='calendar-event-card'>
+                        <div className='calendar-event-content'>
+                          <div className='calendar-event-logo'>
                             <img src={event.logo} alt={event.title} />
                           </div>
-                          <div className='event-details'>
-                            <h4 className='event-title'>{event.title}</h4>
-                            <p className='event-description'>{event.description}</p>
+                          <div className='calendar-event-details'>
+                            <h4 className='calendar-event-title'>{event.title}</h4>
+                            <p className='calendar-event-description'>{event.description}</p>
                           </div>
                         </div>
-                        <div className='event-overlay'></div>
+                        <div className='calendar-event-overlay'></div>
                       </div>
                     ))}
                   </div>
@@ -131,17 +131,17 @@ const Events = () => {
                   </div>
                   <div className='month-events'>
                     {monthEvents.map((event, index) => (
-                      <div key={index} className='event-card'>
-                        <div className='event-content'>
-                          <div className='event-logo'>
+                      <div key={index} className='calendar-event-card'>
+                        <div className='calendar-event-content'>
+                          <div className='calendar-event-logo'>
                             <img src={event.logo} alt={event.title} />
                           </div>
-                          <div className='event-details'>
-                            <h4 className='event-title'>{event.title}</h4>
-                            <p className='event-description'>{event.description}</p>
+                          <div className='calendar-event-details'>
+                            <h4 className='calendar-event-title'>{event.title}</h4>
+                            <p className='calendar-event-description'>{event.description}</p>
                           </div>
                         </div>
-                        <div className='event-overlay'></div>
+                        <div className='calendar-event-overlay'></div>
                       </div>
                     ))}
                   </div>

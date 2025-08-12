@@ -8,13 +8,11 @@ const Brands = () => {
     <div className='brands-page'>
       <div className='hero-section'>
         <h2 className='pagetitle'>BRAND PARTNERS</h2>
-        <div className='brands-intro'>
-          <p className='intro-text'>
-            From luxury fashion to cutting-edge technology, wellness products to gourmet foods, 
-            our diverse portfolio represents the best brands across every industry seeking authentic celebrity endorsement.
-            I've had the pleasure of working with these amazing brands below — and I'm always excited to connect with new ones!
-          </p>
-        </div>
+        <p className='intro-text'>
+          From luxury fashion to cutting-edge technology, wellness products to gourmet foods, 
+          our diverse portfolio represents the best brands across every industry seeking authentic celebrity endorsement.
+          I've had the pleasure of working with these amazing brands below — and I'm always excited to connect with new ones!
+        </p>
       </div>
 
       <div className='brands-section'>

@@ -255,7 +255,7 @@
 
 .clientEvents {
     gap: 2rem;
-    padding: var(--sectionVerticalPadding) 0;
+    padding: var(--sectionVerticalPadding) 2rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -290,8 +290,10 @@
 }
 
 .events-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 2rem;
     margin-bottom: 3rem;
 }
@@ -300,6 +302,9 @@
     background: white;
     overflow: hidden;
     position: relative;
+    flex: 0 1 350px;
+    min-width: 300px;
+    max-width: 400px;
 }
 
 .event-image-container {
@@ -397,11 +402,23 @@
     margin-bottom: 1.5rem;
 }
 
-/* Home uses common btn-secondary from index.css */
-
 .tiktok-content-wrapper {
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-    padding: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: var(--maxWidth);
+    max-width: 100%;
+    padding: 0 2rem;
+}
+
+.social-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
 }
 
 /* Legacy styles to preserve - keeping these for any remaining elements */
@@ -504,8 +521,13 @@
     }
     
     .events-grid {
-        grid-template-columns: 1fr;
         gap: 1.5rem;
+    }
+    
+    .event-card {
+        flex: 0 1 100%;
+        min-width: 100%;
+        max-width: 100%;
     }
     
     .event-image-container {
@@ -514,10 +536,6 @@
     
     .tiktok-description {
         padding: 1.5rem;
-    }
-    
-    .tiktok-content-wrapper {
-        padding: 2rem;
     }
 }
 
@@ -549,9 +567,14 @@
     .tiktok-description {
         padding: 1rem;
     }
-    
-    .tiktok-content-wrapper {
-        padding: 1.5rem;
+}
+
+/* Ensure single column layout with 100% width for very narrow screens */
+@media (max-width: 600px) {
+    .event-card {
+        flex: 0 1 100%;
+        min-width: 100%;
+        max-width: 100%;
     }
 }
 

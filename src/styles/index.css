@@ -28,6 +28,25 @@ body {
     font-size: 1.5rem;
 }
 
+/* Responsive font sizes for website name */
+@media (max-width: 768px) {
+    .website-name {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .website-name {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .website-name {
+        font-size: 0.9rem;
+    }
+}
+
 .link a {
     color: #000;
     text-decoration: none;

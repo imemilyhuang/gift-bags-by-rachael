@@ -1,31 +1,30 @@
-.container {
+.scroll-container {
     overflow: hidden;
     max-width: var(--maxWidth);
     position: relative;
     -webkit-mask: linear-gradient(90deg, rgba(0, 0, 0, 0), #000000 10% 90%, rgba(255, 255, 255, 0));
 }
 
-.gallery {
+.scroll-gallery {
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 0;
-    animation: scroll-left 20s linear infinite;
-    width: 100%;
-    max-width: max-content;
+    animation: scroll-left 50s linear infinite;
+    width: max-content;
 }
 
 @keyframes scroll-left {
     0% { 
-        transform: translateX(0%); 
+        transform: translateX(0); 
     }
     100% { 
-        transform: translateX(-50%);
+        transform: translateX(-33.333%);
     }
 }
 
-.gallery > img {
-    height: 30px;
-    border-right: 40px white solid;
-    flex-shrink: 0; /* Prevent images from shrinking */
+.scroll-gallery > img {
+    height: 50px;
+    border-right: 30px white solid;
+    flex-shrink: 0;
 }

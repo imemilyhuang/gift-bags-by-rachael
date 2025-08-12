@@ -5,10 +5,9 @@ import { Link } from 'react-router-dom'
 import ViralTikToks from '../components/GrammyTikTok.js'
 import { FaQuoteLeft, FaLinkedin, FaInstagram, FaTiktok } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import ClientsSilder from '../components/clientsHome/ClientsSlider.js'
 
 const Home = () => {
-  const eventImages = ['grammys.png', 'makers.png', 'people.png', 'vox.png', 'time.png', 'essence.png', 'sagawards.jpg', 'thisisus.png']
-
   return (
     <div className='home-page'>
       <div className='hero'>
@@ -56,12 +55,8 @@ const Home = () => {
         {/* <img src='/home/eventLogos/collage.png' className='collage' /> */}
         <h1 className='bold'>CLIENTS</h1>
         <p>Gift Bags By Rachael is a trusted industry leader specializing in events, marketing, consulting, high profile brand and product placement, sponsorship opportunities, entertainment marketing, strategic partnerships, media exposure and more.</p>
-        <div className='container'>
-          <div className='gallery'>
-            {
-              [...eventImages, ...eventImages].map(imgName => <img alt="clients" key={imgName} src={`/home/eventLogos/${imgName}`} />)
-            }
-          </div>
+        <div className='scroll-container'>
+          <ClientsSilder/>
         </div>
         <div className='link'>
           <Link className='buttonlink' to="/events">Learn More →</Link>
@@ -115,21 +110,24 @@ const Home = () => {
         <div className='section-container'>
           <div className='tiktok-header'>
             <div className='tiktok-info'>
-              <h2 className='section-title'>TIKTOK</h2>
+              <h2 className='section-title'>SOCIAL MEDIA</h2>
               <div className='tiktok-description'>
                 <p className='intro-text'>
-                  Follow Gift Bags by Rachael on TikTok for exclusive behind-the-scenes content, 
+                  Follow Gift Bags by Rachael on TikTok and Instagram for exclusive behind-the-scenes content, 
                   celebrity interactions, and the latest from Hollywood's most prestigious events.
                 </p>
-                <a rel="noopener noreferrer" className='btn-secondary' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>
-                  Follow Me →
-                </a>
+                <div className='social-buttons'>
+                  <a rel="noopener noreferrer" className='btn-secondary' target="_blank" href='https://www.tiktok.com/@giftbagsbyrachael'>
+                    Follow on TikTok →
+                  </a>
+                  <a rel="noopener noreferrer" className='btn-secondary' target="_blank" href='https://www.instagram.com/giftbagsbyrachael'>
+                    Follow on Instagram →
+                  </a>
+                </div>
               </div>
             </div>
           </div>
-          <div className='tiktok-content-wrapper'>
-            <ViralTikToks />
-          </div>
+          <ViralTikToks />
         </div>
       </div>
 
