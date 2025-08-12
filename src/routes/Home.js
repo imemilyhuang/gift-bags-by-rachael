@@ -131,7 +131,7 @@ const Home = () => {
         </div>
       </div>
 
-      <div className='social-links-section'>
+      {/* <div className='social-links-section'>
         <div className='section-container'>
           <h2 className='section-title'>CONNECT WITH US</h2>
           <div className='social-links-grid'>
@@ -177,7 +177,7 @@ const Home = () => {
             </a>
           </div>
         </div>
-      </div>
+      </div> */}
     </div>
   );
 }
