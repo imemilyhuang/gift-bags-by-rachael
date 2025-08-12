@@ -1,7 +1,7 @@
 :root {
     --yellow-highlight-color: #d4af37;
-    --maxWidth: 800px;
-    --sectionVerticalPadding: 6rem;
+    --maxWidth: 1200px;
+    --sectionVerticalPadding: 4rem;
     --light-gray: #f8f8f8;
 }
 
@@ -10,6 +10,7 @@
     padding: 0;
     font-style: normal;
     box-sizing: border-box;
+    font-family: Futura, Poppins, Helvetica, Arial, sans-serif;
 }
 
 body {
@@ -25,8 +26,6 @@ body {
 
 .website-name {
     font-size: 1.5rem;
-    font-weight: 400;
-    font-family: 'Fraunces', sans-serif;
 }
 
 .link a {
@@ -47,20 +46,31 @@ a:hover {
 
 h1 {
     font-size: 4rem;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 h2 {
     font-size: 2.75rem;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 h3 {
     font-size: 1.5rem;
+    font-weight: 400;
 }
 
 h4 {
     font-size: 1.25rem;
+    font-weight: 300;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 200;
+}
+
+p.small {
+    font-size: 0.9rem;
 }
 
 .flexCol {
@@ -125,23 +135,19 @@ h4 {
 /* Page Layout */
 .page-container {
     min-height: 100vh;
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
 }
 
 /* Hero Sections */
 .hero-section {
     padding: 4rem 2rem;
     text-align: center;
-    max-width: 1200px;
-    margin: 0 auto;
 }
 
 .pagetitle {
     text-align: center;
     font-size: 3rem;
-    font-weight: 300;
     color: #333;
-    margin-bottom: 3rem;
+    margin: 4rem 0;
     letter-spacing: 2px;
 }
 
@@ -181,14 +187,12 @@ h4 {
 .section-title {
     text-align: center;
     font-size: 2.5rem;
-    font-weight: 300;
     color: #333;
     margin-bottom: 2rem;
     letter-spacing: 2px;
 }
 
 .intro-text {
-    font-size: 1.1rem;
     line-height: 1.7;
     color: #555;
     max-width: 800px;
@@ -203,7 +207,6 @@ h4 {
     align-items: center;
     margin-top: 2rem;
     padding-top: 2rem;
-    border-top: 1px solid #e0e0e0;
 }
 
 .stat-item {
@@ -214,7 +217,6 @@ h4 {
 }
 
 .stat-number {
-    font-size: 2.2rem;
     font-weight: 700;
     background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
     -webkit-background-clip: text;
@@ -223,7 +225,6 @@ h4 {
 }
 
 .stat-label {
-    font-size: 0.9rem;
     color: #666;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -236,7 +237,6 @@ h4 {
     color: white;
     border: none;
     padding: 1rem 2rem;
-    font-size: 1.1rem;
     font-weight: 500;
     cursor: pointer;
     transition: all 0.3s ease;

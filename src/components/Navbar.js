@@ -51,7 +51,7 @@ const Navbar = () => {
 
     return (
         <div className="barfornav">
-            <div className={`navbar-container ${hasBackdropFilter ? 'blur' : ''} ${hasBackgroundColor ? 'colored' : ''}`}>
+            <div className={`navbar-container ${hasBackdropFilter ? 'colored' : ''} ${hasBackgroundColor ? 'colored' : ''}`}>
                 <div className='link'>
                     <Link to="/">
                         <div className="navbar-logo">

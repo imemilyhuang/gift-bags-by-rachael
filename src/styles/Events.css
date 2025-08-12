@@ -1,7 +1,6 @@
 /* Events Page Styles */
 .events-page {
     min-height: 100vh;
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
 }
 
 /* Events-specific hero with different padding */
@@ -116,12 +115,8 @@
 }
 
 .month-title {
-    font-size: 1.8rem;
-    font-weight: 600;
     color: #333;
     text-transform: uppercase;
-    letter-spacing: 1px;
-    margin: 0;
 }
 
 .month-events {
@@ -157,7 +152,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f8f9fa;
     flex-shrink: 0;
     transition: transform 0.3s ease;
 }
@@ -177,11 +171,8 @@
 }
 
 .event-title {
-    font-size: 1.2rem;
-    font-weight: 600;
     color: #333;
     margin-bottom: 0.5rem;
-    text-transform: uppercase;
     letter-spacing: 0.5px;
 }
 
@@ -220,19 +211,24 @@
 }
 
 .intro-content {
-    max-width: 800px;
+    max-width: var(--maxWidth);
     margin: 0 auto;
     background: white;
     padding: 2rem;
 }
 
 .clients-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
 }
 
 .client-card {
+    width: clamp(100px, 40vw, calc(var(--maxWidth)/4 - 1.125rem));
+
     background: white;
     padding: 1.5rem;
     text-align: center;
@@ -335,10 +331,6 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-    .pagetitle {
-        font-size: 2.5rem;
-    }
-    
     .section-title {
         font-size: 2rem;
     }
@@ -406,10 +398,6 @@
 @media (max-width: 480px) {
     .hero-section, .events-section, .clients-section {
         padding: 2rem 1rem;
-    }
-    
-    .pagetitle {
-        font-size: 2rem;
     }
     
     .year-badge {

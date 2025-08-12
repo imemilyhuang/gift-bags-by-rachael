@@ -18,7 +18,7 @@ const About = () => {
             </p>
             <div className='cta-section'>
               <button className='about-cta-button btn-primary'>Contact Rachael</button>
-              <p className='cta-text'>Get your brand in front of the elite!</p>
+              <p className='cta-text small'>Get your brand in front of the elite!</p>
             </div>
           </div>
         </div>
@@ -33,24 +33,24 @@ const About = () => {
       </div>
 
       <div className='stats-section'>
+        <div className='tagline-section'>
+          <h3>
+            Giving the greatest brands world-class exposure.
+          </h3>
+        </div>
         <div className='stats-container'>
           <div className='stat-card'>
-            <div className='about-stat-number stat-number'>500+</div>
-            <div className='about-stat-label stat-label'>Brand Partners</div>
+            <h1 className='stat-number'>50+</h1>
+            <div className='stat-label'>Brand Partners</div>
           </div>
           <div className='stat-card'>
-            <div className='about-stat-number stat-number'>20+</div>
-            <div className='about-stat-label stat-label'>Years Experience</div>
+            <h1 className='stat-number'>20+</h1>
+            <div className='stat-label'>Years Experience</div>
           </div>
           <div className='stat-card'>
-            <div className='about-stat-number stat-number'>1000+</div>
-            <div className='about-stat-label stat-label'>Events Served</div>
+            <h1 className='stat-number'>100+</h1>
+            <div className='stat-label'>Events Served</div>
           </div>
-        </div>
-        <div className='tagline-section'>
-          <h3 className='tagline'>
-            Giving the Greatest <span className='highlight'>BRANDS</span> World Class <span className='highlight'>EXPOSURE</span>
-          </h3>
         </div>
       </div>
 

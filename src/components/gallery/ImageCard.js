@@ -28,9 +28,7 @@ const ImageCard = ({ imageName, source }) => {
         />
         {
           isHover &&
-          <div className='galleryImgCaption'>
-            {imageName.split(".")[0]}
-          </div>
+          <p className='galleryImgCaption'>{imageName.split(".")[0]}</p>
         }
       </div>
 

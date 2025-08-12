@@ -5,39 +5,27 @@ const Events = () => {
   const events2025 = {
     'MAY': [
       {
-        logo: '/eventLogos/amas.png', 
-        title: "AMERICAN MUSIC AWARDS GIFT BAG",
+        logo: '/events/amas.jpg', 
+        title: "American Music Awards Gift Bag",
         description: "Exclusive gift bags for music's biggest stars"
       },
       {
-        logo: '/eventLogos/mothers-day.png', 
-        title: "MOTHER'S DAY IN HOLLYWOOD GIFT BAG",
+        logo: '/events/mothers-day.jpg', 
+        title: "Mother's Day In Hollywood Gift Bag",
         description: "Celebrity gifting and brand partnerships for Mother's Day events"
-      },
-      {
-        logo: '/eventLogos/thewrap.png', 
-        title: "THE WRAP HONORS HOLLYWOOD'S TOP 25 SHOWRUNNERS",
-        description: "Gift bags for Emmy Season's top showrunners celebration"
-      }
-    ],
-    'JULY': [
-      {
-        logo: '/eventLogos/espys.png', 
-        title: "ESPYS ATHLETE LOUNGE",
-        description: "Exclusive gifting lounge for top athletes and sports personalities"
       }
     ],
     'SEPTEMBER': [
       {
-        logo: '/eventLogos/emmys.png', 
-        title: "OFFICIAL EMMY AWARDS GIFT BAG",
+        logo: '/events/emmys.webp', 
+        title: "Official Emmy Awards Gift Bag",
         description: "Television industry's premier awards show gift experiences"
       }
     ],
     'DECEMBER': [
       {
-        logo: '/eventLogos/dwts.png', 
-        title: "DANCING WITH THE STARS FINALISTS",
+        logo: '/events/dwts.jpg', 
+        title: "Dancing with the Stars Finalists",
         description: "Gift bags going to the finalists on Dancing with the Stars"
       }
     ]
@@ -46,42 +34,36 @@ const Events = () => {
   const events2026 = {
     'FEBRUARY': [
       {
-        logo: '/eventLogos/grammys.png', 
-        title: "OFFICIAL GRAMMY AWARDS GIFT BAG",
+        logo: '/events/grammys.webp', 
+        title: "Official Grammy Awards Gift Bag",
         description: "Gift bag and lounge for music's biggest night"
       },
       {
-        logo: '/eventLogos/superbowl.png', 
-        title: "ON LOCATION'S SUPER BOWL GIFT LOUNGE",
+        logo: '/events/ole.png', 
+        title: "On Location's Super Bowl Gift Lounge",
         description: "Official hospitality partner of the NFL gift experience"
       }
     ],
     'MARCH': [
       {
-        logo: '/eventLogos/oscars.png', 
-        title: "OSCAR NOMINEES GIFT BAG",
+        logo: '/events/oscars.png', 
+        title: "Oscar Nominees Gift Bag",
         description: "Gift bags going to the top Oscar nominees"
       }
     ]
   }
 
   const clients = [
-    {name: 'THE GRAMMYS', logo: '/eventLogos/grammys.png'},
-    {name: 'SAG AWARDS', logo: '/eventLogos/sagawards.jpg'},
-    {name: 'PEOPLE MAGAZINE', logo: '/eventLogos/people.png'},
-    {name: 'FORTUNE 40 UNDER 40', logo: '/eventLogos/fortune.png'},
-    {name: 'TIME 100', logo: '/eventLogos/time.png'},
-    {name: 'ESPN', logo: '/eventLogos/espys.png'},
-    {name: 'IMDB', logo: '/eventLogos/imdb.png'},
-    {name: 'WALL STREET JOURNAL', logo: '/eventLogos/wsj.png'},
-    {name: 'INTERNATIONAL EMMYS', logo: '/eventLogos/emmys.png'},
-    {name: 'RFK HUMAN RIGHTS FOUNDATION', logo: '/eventLogos/rfk.png'},
-    {name: 'WESTWOOD ONE', logo: '/eventLogos/westwood.png'},
-    {name: 'ESSENCE', logo: '/eventLogos/essence.png'},
-    {name: 'MAKERS', logo: '/eventLogos/makers.png'},
-    {name: 'VOX MEDIA', logo: '/eventLogos/vox.png'},
-    {name: 'SUNDANCE FILM FESTIVAL', logo: '/eventLogos/sundance.png'},
-    {name: 'THIS IS US', logo: '/eventLogos/thisisus.png'}
+    {name: 'THE GRAMMYS', logo: '/home/eventLogos/grammys.png'},
+    {name: 'SAG AWARDS', logo: '/home/eventLogos/sagawards.jpg'},
+    {name: 'PEOPLE MAGAZINE', logo: '/home/eventLogos/people.png'},
+    {name: 'ESPN', logo: '/events/espys.svg'},
+    {name: 'INTERNATIONAL EMMYS', logo: '/home/eventLogos/emmys.png'},
+    {name: 'ESSENCE', logo: '/home/eventLogos/essence.png'},
+    {name: 'MAKERS', logo: '/home/eventLogos/makers.png'},
+    {name: 'VOX MEDIA', logo: '/home/eventLogos/vox.png'},
+    {name: 'THIS IS US', logo: '/home/eventLogos/thisisus.png'},
+    {name: 'SUPER BOWL LVIII', logo: '/home/eventLogos/superbowl_LVIII.png'}
   ]
 
   const talent = [
@@ -171,7 +153,7 @@ const Events = () => {
         </div>
       </div>
 
-      <div className='clients-section'>
+      {/* <div className='clients-section'>
         <div className='section-container'>
           <h2 className='section-title'>CLIENTS WE SERVE</h2>
           <div className='clients-intro'>
@@ -196,9 +178,9 @@ const Events = () => {
             ))}
           </div>
         </div>
-      </div>
+      </div> */}
 
-      <div className='talent-section'>
+      {/* <div className='talent-section'>
         <div className='section-container'>
           <h2 className='section-title'>FEATURED TALENT</h2>
           <div className='talent-intro'>
@@ -221,7 +203,7 @@ const Events = () => {
             ))}
           </div>
         </div>
-      </div>
+      </div> */}
     </div>
   )
 }

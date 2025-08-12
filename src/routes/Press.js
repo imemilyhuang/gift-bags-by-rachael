@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import '../styles/Press.css'
 import InstagramWidget from '../components/InstagramWidget';
 import PressArticle from '../components/press/PressArticle';
@@ -7,6 +7,7 @@ import { useNavigate } from 'react-router-dom';
 
 const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
+  const [currentImageIndex, setCurrentImageIndex] = useState(0)
 
   const navigate = useNavigate()
 
@@ -16,17 +17,80 @@ const Press = () => {
 
   const openFullscreen = (data) => {
     setFullscreenImage(data)
+    setCurrentImageIndex(0)
   }
 
   const closeFullscreen = () => {
     setFullscreenImage(null)
+    setCurrentImageIndex(0)
   }
+
+  const nextImage = (e) => {
+    e.stopPropagation()
+    if (fullscreenImage && Array.isArray(fullscreenImage.img) && currentImageIndex < fullscreenImage.img.length - 1) {
+      setCurrentImageIndex((prev) => prev + 1)
+    }
+  }
+
+  const prevImage = (e) => {
+    e.stopPropagation()
+    if (fullscreenImage && Array.isArray(fullscreenImage.img) && currentImageIndex > 0) {
+      setCurrentImageIndex((prev) => prev - 1)
+    }
+  }
+
+  const getCurrentImage = () => {
+    if (!fullscreenImage) return null
+    if (Array.isArray(fullscreenImage.img)) {
+      return fullscreenImage.img[currentImageIndex]
+    }
+    return fullscreenImage.img
+  }
+
+  const hasMultipleImages = () => {
+    return fullscreenImage && Array.isArray(fullscreenImage.img) && fullscreenImage.img.length > 1
+  }
+
+  // Keyboard navigation for fullscreen images
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (!fullscreenImage || !hasMultipleImages()) return
+
+      switch (e.key) {
+        case 'ArrowLeft':
+          e.preventDefault()
+          if (currentImageIndex > 0) {
+            setCurrentImageIndex(prev => prev - 1)
+          }
+          break
+        case 'ArrowRight':
+          e.preventDefault()
+          if (currentImageIndex < fullscreenImage.img.length - 1) {
+            setCurrentImageIndex(prev => prev + 1)
+          }
+          break
+        case 'Escape':
+          closeFullscreen()
+          break
+        default:
+          break
+      }
+    }
+
+    if (fullscreenImage) {
+      document.addEventListener('keydown', handleKeyDown)
+    }
+
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [fullscreenImage, currentImageIndex, hasMultipleImages])
 
   return (
     <div className='press-page'>
-      <div className='hero-section'>
-        <h2 className='pagetitle'>PRESS</h2>
-      </div>
+    <div className='hero-section'>
+      <h2 className='pagetitle'>PRESS</h2>
+    </div>
 
       <div className='featured-coverage-section'>
         <div className='section-container'>
@@ -60,11 +124,8 @@ const Press = () => {
                 </p>
                 <iframe 
                   src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true&width=500" 
-                  width="500" 
-                  height="281" 
+                  width="500" height="281" 
                   style={{border:'none', overflow:'hidden'}} 
-                  scrolling="no" 
-                  frameBorder="0" 
                   allowFullScreen={true} 
                   allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                   className='facebook-video'
@@ -105,7 +166,7 @@ const Press = () => {
 
                 <div key={data.id} className='article-card article-card-short' onClick={() => openFullscreen(data)}>
                   <div className='article-image-container'>
-                    <img className='article-image article-image-short' src={data.img} alt={data.title}/>
+                    <img className='article-image article-image-short' src={Array.isArray(data.img) ? data.img[0] : data.img} alt={data.title}/>
                     <div className='article-overlay'>
                       <span className='view-image-text'>View Image</span>
                     </div>
@@ -126,17 +187,49 @@ const Press = () => {
       {fullscreenImage && (
         <div className="fullscreen-overlay" onClick={closeFullscreen}>
           <div className="fullscreen-content">
+            <button className="fullscreen-close" onClick={closeFullscreen}>×</button>
+            
+            {/* Navigation arrows for multiple images */}
+            {hasMultipleImages() && (
+              <>
+                {currentImageIndex > 0 && (
+                  <button className="fullscreen-nav fullscreen-nav-prev" onClick={prevImage}>
+                    ‹
+                  </button>
+                )}
+                {currentImageIndex < fullscreenImage.img.length - 1 && (
+                  <button className="fullscreen-nav fullscreen-nav-next" onClick={nextImage}>
+                    ›
+                  </button>
+                )}
+              </>
+            )}
+            
             <img 
-              src={fullscreenImage.img} 
+              src={getCurrentImage()} 
               alt={fullscreenImage.title} 
               className="fullscreen-image"
             />
+            
+            {/* Image counter for multiple images */}
+            {hasMultipleImages() && (
+              <div className="fullscreen-counter">
+                {currentImageIndex + 1} / {fullscreenImage.img.length}
+              </div>
+            )}
+            
             <div className="fullscreen-caption">
               <h4>{fullscreenImage.title}</h4>
               <p>{fullscreenImage.date}</p>
               <p>{fullscreenImage.summary}</p>
             </div>
-            <button className="fullscreen-close" onClick={closeFullscreen}>×</button>
+            
+            {/* Keyboard navigation hint for multiple images */}
+            {hasMultipleImages() && (
+              <div className="fullscreen-keyboard-hint">
+                Use ← → arrow keys or click arrows to navigate
+              </div>
+            )}
           </div>
         </div>
       )}

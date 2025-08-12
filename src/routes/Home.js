@@ -3,7 +3,8 @@ import "../styles/Home.css"
 import "../styles/ScrollGallery.scss"
 import { Link } from 'react-router-dom'
 import ViralTikToks from '../components/GrammyTikTok.js'
-import { FaQuoteLeft } from "react-icons/fa";
+import { FaQuoteLeft, FaLinkedin, FaInstagram, FaTiktok } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
 
 const Home = () => {
   const eventImages = ['grammys.png', 'makers.png', 'people.png', 'vox.png', 'time.png', 'essence.png', 'sagawards.jpg', 'thisisus.png']
@@ -80,8 +81,8 @@ const Home = () => {
               <div className='event-image-container'>
                 <img src="/home/featuredEventsImages/exampleEvent1.jpg" alt="Featured Event 1" className='event-image' />
                 <div className='event-overlay'>
-                  <h3 className='event-title'>EXCLUSIVE EVENT</h3>
-                  <p className='event-description'>Behind-the-scenes celebrity gifting experience</p>
+                  <h3 className='event-title-home'>EXCLUSIVE EVENT</h3>
+                  <p className='event-description-home'>Behind-the-scenes celebrity gifting experience</p>
                 </div>
               </div>
             </div>
@@ -142,7 +143,7 @@ const Home = () => {
               rel="noopener noreferrer"
               className='social-link'
             >
-              <div className='social-icon'>📱</div>
+              <div className='social-icon'><FaTiktok /></div>
               <span>@GiftBagsByRachael</span>
               <small>TikTok</small>
             </a>
@@ -152,7 +153,7 @@ const Home = () => {
               rel="noopener noreferrer"
               className='social-link'
             >
-              <div className='social-icon'>📷</div>
+              <div className='social-icon'><FaInstagram /></div>
               <span>@GiftBagsByRachael</span>
               <small>Instagram</small>
             </a>
@@ -162,9 +163,19 @@ const Home = () => {
               rel="noopener noreferrer"
               className='social-link'
             >
-              <div className='social-icon'>💼</div>
+              <div className='social-icon'><FaLinkedin /></div>
               <span>Rachael Honowitz</span>
               <small>LinkedIn</small>
+            </a>
+            <a 
+              href="mailto:info@giftbagsbyrachael.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className='social-link'
+            >
+              <div className='social-icon'><MdEmail /></div>
+              <span>info@giftbagsbyrachael.com</span>
+              <small>Email</small>
             </a>
           </div>
         </div>

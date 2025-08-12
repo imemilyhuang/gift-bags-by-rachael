@@ -29,7 +29,6 @@
 .wideImg {
     width: 100%;
     aspect-ratio: 6/4;
-    margin-bottom: 6rem;
     object-fit: cover;
 }
 .red {
@@ -43,19 +42,16 @@
 }
 
 .imgCaption {
-    position: absolute;
     left: 0;
     bottom: 0;
     width: 100%;
-    padding: 1rem 2rem;
     height: auto;
     min-height: 4rem;
 
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0) 100%);
-    color: white;
+    color: black;
     text-align: center;
 }
 
@@ -156,7 +152,6 @@
     max-height: 80vh;
     display: block;
     margin: 0 auto;
-
     object-fit: contain;
 }
 
@@ -165,17 +160,105 @@
     text-align: center;
     background: rgba(0, 0, 0, 0.5);
     padding: 1rem;
-    margin-top: 1rem;
 }
 
 .fullscreen-caption h4 {
     margin: 0 0 0.5rem 0;
-    font-size: 1.5rem;
 }
 
 .fullscreen-caption p {
     margin: 0.25rem 0;
     opacity: 0.9;
+}
+
+.fullscreen-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 1001;
+    transition: all 0.3s ease;
+}
+
+.fullscreen-close:hover {
+    background-color: rgba(0, 0, 0, 1);
+    transform: scale(1.1);
+}
+
+/* Navigation arrows for multiple images */
+.fullscreen-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: none;
+    color: white;
+    font-size: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 1001;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fullscreen-nav:hover {
+    background-color: rgba(0, 0, 0, 0.9);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.fullscreen-nav-prev {
+    left: 2rem;
+}
+
+.fullscreen-nav-next {
+    right: 2rem;
+}
+
+/* Image counter */
+.fullscreen-counter {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 500;
+    z-index: 1001;
+}
+
+/* Keyboard navigation hint */
+.fullscreen-keyboard-hint {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    z-index: 1001;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.fullscreen-keyboard-hint:hover {
+    opacity: 1;
 }
 
 /* Press Page Styles */
@@ -232,7 +315,6 @@
 }
 
 .description-title {
-    font-size: 1.3rem;
     font-weight: 600;
     color: var(--yellow-highlight-color);
     margin-bottom: 1rem;
@@ -241,7 +323,6 @@
 }
 
 .description-text {
-    font-size: 1rem;
     line-height: 1.6;
     color: #666;
     margin: 0;
@@ -278,12 +359,8 @@
 }
 
 .carousel-caption p {
-    font-size: 1rem;
     font-weight: 500;
-    margin: 0;
     color: white;
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-    line-height: 1.4;
 }
 
 .featured-carousel .carousel-control-prev,
@@ -337,7 +414,6 @@
 }
 
 .video-title {
-    font-size: 1.2rem;
     font-weight: 600;
     color: var(--yellow-highlight-color);
     margin-bottom: 0.5rem;
@@ -346,7 +422,6 @@
 }
 
 .video-description {
-    font-size: 0.9rem;
     color: #666;
     margin-bottom: 1.5rem;
     line-height: 1.5;
@@ -372,6 +447,62 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 2rem;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(350px, 1fr);
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.3) transparent;
+}
+
+/* Custom scrollbar styling for webkit browsers */
+.articles-grid::-webkit-scrollbar {
+    height: 8px;
+}
+
+.articles-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.articles-grid::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+}
+
+.articles-grid::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.article-card {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 1200px) {
+    .articles-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        grid-auto-columns: minmax(300px, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .articles-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-auto-columns: minmax(280px, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .articles-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-auto-columns: minmax(250px, 1fr);
+        gap: 1rem;
+    }
 }
 
 /* Article Cards */
@@ -432,7 +563,6 @@
 
 .read-more-text, .view-image-text {
     color: white;
-    font-size: 1.1rem;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -454,7 +584,6 @@
 }
 
 .article-source {
-    font-size: 0.8rem;
     color: var(--yellow-highlight-color);
     font-weight: 600;
     text-transform: uppercase;
@@ -463,7 +592,6 @@
 }
 
 .article-title {
-    font-size: 1.2rem;
     font-weight: 600;
     color: #333;
     margin-bottom: 0.8rem;
@@ -472,14 +600,12 @@
 }
 
 .article-date {
-    font-size: 0.9rem;
     color: #888;
     font-weight: 500;
     margin-bottom: 0.8rem;
 }
 
 .article-summary {
-    font-size: 0.95rem;
     line-height: 1.5;
     color: #666;
     margin: 0;
@@ -510,7 +636,6 @@
 }
 
 .widget-title {
-    font-size: 1.3rem;
     font-weight: 600;
     color: #333;
     margin-bottom: 0.5rem;
@@ -519,7 +644,6 @@
 }
 
 .widget-description {
-    font-size: 1rem;
     color: #666;
     margin-bottom: 1.5rem;
     line-height: 1.5;
@@ -556,7 +680,6 @@
 }
 
 .tiktok-title {
-    font-size: 1.8rem;
     font-weight: 600;
     color: #333;
     margin-bottom: 2rem;
@@ -575,7 +698,6 @@
 }
 
 .stat-big-number {
-    font-size: 2.5rem;
     font-weight: 700;
     background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
     -webkit-background-clip: text;
@@ -585,7 +707,6 @@
 }
 
 .stat-big-label {
-    font-size: 1rem;
     color: #666;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -594,7 +715,6 @@
 }
 
 .tiktok-description {
-    font-size: 1rem;
     line-height: 1.6;
     color: #666;
     margin: 0;
@@ -614,107 +734,10 @@
     border: none;
 }
 
-/* Fullscreen Overlay */
-.fullscreen-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background: rgba(0, 0, 0, 0.95);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 9999;
-    padding: 2rem;
-    opacity: 0;
-    animation: fadeIn 0.3s ease forwards;
-}
-
-@keyframes fadeIn {
-    to {
-        opacity: 1;
-    }
-}
-
-.fullscreen-content {
-    max-width: 90%;
-    max-height: 90%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    position: relative;
-}
-
-.fullscreen-image {
-    max-width: 100%;
-    max-height: 85vh;
-    object-fit: contain;
-}
-
-.fullscreen-caption {
-    color: white;
-    text-align: center;
-    background: rgba(0, 0, 0, 0.5);
-    padding: 1.5rem;
-    backdrop-filter: blur(10px);
-}
-
-.fullscreen-caption h4 {
-    font-size: 1.4rem;
-    font-weight: 500;
-    margin: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.fullscreen-caption p {
-    margin: 0.5rem 0;
-    opacity: 0.9;
-    line-height: 1.5;
-}
-
-.fullscreen-close {
-    position: absolute;
-    top: -3rem;
-    right: -3rem;
-    background: rgba(255, 255, 255, 0.2);
-    color: white;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 1.8rem;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(10px);
-}
-
-.fullscreen-close:hover {
-    background: rgba(255, 255, 255, 0.3);
-    border-color: rgba(255, 255, 255, 0.5);
-    transform: scale(1.1);
-}
-
 /* Responsive Design */
 @media (max-width: 768px) {
-    .pagetitle {
-        font-size: 2.5rem;
-    }
-    
-    .section-title {
-        font-size: 2rem;
-    }
-    
     .hero-text {
         padding: 2rem;
-    }
-    
-    .hero-subtitle {
-        font-size: 1.4rem;
     }
     
     .press-stats {
@@ -725,10 +748,6 @@
     .stat-item {
         flex-direction: row;
         gap: 1rem;
-    }
-    
-    .stat-number {
-        font-size: 1.8rem;
     }
     
     .coverage-content {
@@ -745,7 +764,8 @@
     }
     
     .articles-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-auto-columns: minmax(280px, 1fr);
         gap: 1.5rem;
     }
     
@@ -767,6 +787,33 @@
     .tiktok-iframe {
         height: 500px;
     }
+    
+    .fullscreen-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+    }
+    
+    .fullscreen-nav-prev {
+        left: 1rem;
+    }
+    
+    .fullscreen-nav-next {
+        right: 1rem;
+    }
+    
+    .fullscreen-counter {
+        top: 0.5rem;
+        left: 0.5rem;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.9rem;
+    }
+    
+    .fullscreen-keyboard-hint {
+        bottom: 0.5rem;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.8rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -774,28 +821,12 @@
         padding: 2rem 1rem;
     }
     
-    .pagetitle {
-        font-size: 2rem;
-    }
-    
     .hero-text {
         padding: 1.5rem;
     }
     
-    .hero-subtitle {
-        font-size: 1.2rem;
-    }
-    
-    .hero-description {
-        font-size: 1rem;
-    }
-    
     .press-stats {
         gap: 1rem;
-    }
-    
-    .stat-number {
-        font-size: 1.5rem;
     }
     
     .description-card, .video-container {
@@ -814,12 +845,9 @@
         padding: 1rem;
     }
     
-    .carousel-caption p {
-        font-size: 1rem;
-    }
-    
     .articles-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-auto-columns: minmax(250px, 1fr);
         gap: 1rem;
     }
     
@@ -839,19 +867,34 @@
         padding: 2rem;
     }
     
-    .stat-big-number {
-        font-size: 2rem;
-    }
-    
     .tiktok-iframe {
         height: 400px;
     }
     
-    .fullscreen-close {
-        top: 1rem;
-        right: 1rem;
-        width: 40px;
-        height: 40px;
-        font-size: 1.2rem;
+    .fullscreen-nav {
+        width: 35px;
+        height: 35px;
+        font-size: 1.25rem;
+    }
+    
+    .fullscreen-nav-prev {
+        left: 0.5rem;
+    }
+    
+    .fullscreen-nav-next {
+        right: 0.5rem;
+    }
+    
+    .fullscreen-counter {
+        top: 0.25rem;
+        left: 0.25rem;
+        padding: 0.2rem 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    .fullscreen-keyboard-hint {
+        bottom: 0.25rem;
+        padding: 0.2rem 0.6rem;
+        font-size: 0.75rem;
     }
 }

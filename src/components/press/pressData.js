@@ -133,14 +133,14 @@ const pressData = [
         <p>From her hometown beginnings to curating gift bags for Hollywood's biggest stars, the story showcases Rachael's journey and the behind-the-scenes work that goes into creating memorable celebrity gifting experiences.</p>
         <p>The Philadelphia Inquirer coverage highlights how Gift Bags by Rachael has become an integral part of major entertainment industry events, from the Oscars to the Grammy Awards.</p>
       </div>`,
-    originalUrl: "https://giftbagsbyrachael.com/press"
+    originalUrl: "https://www.inquirer.com/philly/columnists/elizabeth_wellington/oscar-gift-bags-rachael-honowitz-cosgrove-academy-awards-lafayette-hill-20180228.html"
   },
   {
     id: 7,
     title: "American Music Awards 2016",
     date: 'November 2016',
     type: 'short',
-    img: "/pressImgs/aaawards16.jpeg",
+    img: "/pressImgs/aaawards16.webp",
     summary: "The biggest names in music from the American Music Awards (nominees, presenters and performers) took home these gift bags with them backstage."
   },
   {
@@ -172,7 +172,11 @@ const pressData = [
     title: "Official Screen Actors Guild Awards Gift Bag Press",
     date: "2017",
     type: 'short',
-    img: "/pressImgs/sag-awards-2017.jpg",
+    img: ["/pressImgs/sag-awards-2017.jpg",
+      "/pressImgs/sag-awards-2017-2.webp",
+      "/pressImgs/sag-awards-2017-3.webp",
+      "/pressImgs/sag-awards-2017-4.webp",
+    ],
     summary: "Mario Lopez and Patrick Gomez on the set of Extra! speaking about the official SAG Awards gift bag, featuring Ed O'Neil leaving with his gift bag."
   },
   {
@@ -220,7 +224,12 @@ const pressData = [
     title: "Latin Grammy Awards Gift Bag",
     date: "November 2015",
     type: 'short',
-    img: "/pressImgs/latin-grammys.jpg",
+    img: ["/pressImgs/latin-grammys.jpg",
+      "/pressImgs/latin-grammys-2.webp",
+      "/pressImgs/latin-grammys-3.webp",
+      "/pressImgs/latin-grammys-4.webp",
+      "/pressImgs/latin-grammys-5.webp"
+    ],
     summary: "Official Latin Grammy gift bag created in partnership with Distinctive Assets, featuring luxury items for Latin music's biggest night."
   },
   {
@@ -284,7 +293,7 @@ const pressData = [
     title: "PEOPLE Style Watch SAG Awards 2015 Gift Bag Feature",
     date: "January 2015",
     type: 'short',
-    img: "/pressImgs/people-style-watch-sag.png",
+    img: "/pressImgs/people-style-watch-sag.webp",
     summary: "PEOPLE and PEOPLE Style Watch features the 2015 SAG Awards Gala Gift Bag in print, online and on Extra TV!"
   },
   {
@@ -292,7 +301,9 @@ const pressData = [
     title: "Cocktails with Caravents - Darling Magazine",
     date: "December 2014",
     type: 'short',
-    img: "/pressImgs/darling-magazine-caravents.png",
+    img: ["/pressImgs/darling-magazine-caravents.webp",
+      "/pressImgs/darling-magazine-caravents-2.webp"
+    ],
     summary: "Cocktails with Caravents featured on Darling Magazine with beautiful gift bags by Rachael at Mr. C Beverly Hills."
   },
   {
@@ -300,15 +311,18 @@ const pressData = [
     title: "Washingtonian Features Mandy Ingber's Yogalosophy Book Tour",
     date: "2014",
     type: 'short',
-    img: "/pressImgs/washingtonian-yogalosophy.png",
+    img: ["/pressImgs/washingtonian-yogalosophy.webp",
+      "/pressImgs/washingtonian-yogalosophy.webp-2",
+      "/pressImgs/washingtonian-yogalosophy.webp-3",
+    ],
     summary: "Washingtonian magazine features Mandy Ingber's Yogalosophy book tour with custom gift bags by Rachael."
   },
   {
     id: 28,
     title: "LA Confidential April Cover Party - Jessica Pare",
-    date: "April 2014",
+    date: "",
     type: 'short',
-    img: "/pressImgs/la-confidential-april-cover.png",
+    img: "/pressImgs/la-confidential-april-cover.webp",
     summary: "LA Confidential's April Cover party featured Jessica Pare from Mad Men in LA, sponsored by Samsung with gift bags by Rachael."
   },
   {
@@ -316,7 +330,7 @@ const pressData = [
     title: "Jason Mraz - The Today Show in Third Eye Threads",
     date: "Summer 2014",
     type: 'short',
-    img: "/pressImgs/jason-mraz-today-show.png",
+    img: "/pressImgs/jason-mraz-today-show.webp",
     summary: "Jason Mraz performing on The Today Show wearing a Third Eye Threads t-shirt from his gift bag."
   },
   {
@@ -338,9 +352,9 @@ const pressData = [
   {
     id: 32,
     title: "Sara Bareilles Custom Rife Paper Co. Stationary",
-    date: "Holiday 2014",
+    date: "January 2016",
     type: 'short',
-    img: "/pressImgs/sara-bareilles-rife-paper.png",
+    img: ["/pressImgs/sara-bareilles-rife-paper.webp", "/pressImgs/sara-bareilles-rife-paper-2.webp"],
     summary: "Sara Bareilles loved her new personalized and customized Rife Paper Co. stationary, compliments of #giftbagsbyRachael."
   },
   {
@@ -348,48 +362,43 @@ const pressData = [
     title: "Delta Airlines VIP Shuttle Flight Gift Bags",
     date: "May 2016",
     type: 'short',
-    img: "/pressImgs/delta-airlines-upfronts.png",
+    img: "/pressImgs/delta-airlines-upfronts.webp",
     summary: "Delta Airlines VIP Shuttle Flight Gift Bags from LAX to NYC for the TV Upfronts, featuring premium brand collaborations."
   },
   {
     id: 34,
     title: "Oscar Weekend Four Seasons VIP Gift Bags",
-    date: "February 2016",
+    date: "",
     type: 'short',
-    img: "/pressImgs/oscar-weekend-four-seasons.png",
+    img: "/pressImgs/oscar-weekend-four-seasons.webp",
     summary: "VIP Gift Bags for the top rooms at the Four Seasons during Oscar weekend, with Dean McDermott featured loving his new gift bag."
   },
   {
     id: 35,
     title: "Extra TV Four Seasons Oscar Gift Bag Giveaway",
-    date: "February 2016",
+    date: "",
     type: 'short',
-    img: "/pressImgs/extra-tv-oscar-giveaway.png",
+    img: "/pressImgs/extra-tv-oscar-giveaway.webp",
     summary: "Four Seasons Oscar weekend gift bag featured in a giveaway on Extra TV, showcasing luxury brand partnerships."
   },
   {
     id: 36,
     title: "Tieks Shoes Partnership with Distinctive Assets",
-    date: "2016",
+    date: "",
     type: 'short',
-    img: "/pressImgs/tieks-distinctive-assets.png",
+    img: "/pressImgs/tieks-distinctive-assets.webp",
     summary: "Tieks shoes featured in exclusive gift bag partnership with Distinctive Assets and Gift Bags by Rachael."
   },
   {
     id: 37,
-    title: "BizBash SAG Awards Coverage",
+    title: "SAG Awards Weekend",
     date: "January 2016",
     type: 'short',
-    img: "/pressImgs/bizbash-sag-coverage.png",
-    summary: "BizBash covers what the SAG Awards bash did differently, highlighting the signature overstuffed gift bags assembled by #GiftBagsbyRachael."
-  },
-  {
-    id: 38,
-    title: "Yahoo Finance Award Season Gifting Coverage",
-    date: "2016",
-    type: 'short',
-    img: "/pressImgs/yahoo-finance-awards.png",
-    summary: "Yahoo Finance covers brands big and small gifting at award season, featuring Gift Bags by Rachael's work with major events."
+    img: ["/pressImgs/sag-awards-2016-1.webp", 
+      "/pressImgs/sag-awards-2016-2.webp",
+      "/pressImgs/sag-awards-2016-3.webp",
+    ],
+    summary: "Lug Gift bags given out to the celebrity guests at the Four Seasons. BizBash covers what the SAG Awards bash did differently, highlighting the signature overstuffed gift bags assembled by #GiftBagsbyRachael."
   },
   {
     id: 39,
@@ -427,6 +436,14 @@ const pressData = [
     </div>
     `,
     originalUrl: "https://www.forbes.com/sites/dawnchmielewski/2021/04/22/inside-the-200000-oscar-2021-gift-bag-from-a-spa-retreat-to-poetry-for-neanderthals/"
+  },
+  {
+    id: 41,
+    title: "Jason Mraz with Chaser Brand T-Shirt",
+    date: "",
+    type: 'short',
+    img: "/pressImgs/jason-mraz-chaser-brand.webp",
+    summary: "Jason Mraz loving this new Chaser Brand t-shirt."
   },
   // add more here, get from https://giftbagsbyrachael.com/press or https://linktr.ee/giftbagsbyrachael
 ];
