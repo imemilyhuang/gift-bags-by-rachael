@@ -20,14 +20,14 @@ const Footer = () => {
         <Link to="/about">About</Link>
       </div>
       <div className="footer-socials">
-        <Link to="https://www.linkedin.com/in/rachaelhonowitz/" target="_blank" rel=" noreferrer">
-          <FaLinkedin className="social-icon" />
+        <Link to="https://www.tiktok.com/@giftbagsbyrachael?lang=en" target="_blank" rel=" noreferrer">
+          <FaTiktok className="social-icon" />
         </Link>
         <Link to="https://www.instagram.com/giftbagsbyrachael/" target="_blank" rel=" noreferrer">
           <FaInstagram className="social-icon" />
         </Link>
-        <Link to="https://www.tiktok.com/@giftbagsbyrachael?lang=en" target="_blank" rel=" noreferrer">
-          <FaTiktok className="social-icon" />
+        <Link to="https://www.linkedin.com/in/rachaelhonowitz/" target="_blank" rel=" noreferrer">
+          <FaLinkedin className="social-icon" />
         </Link>
         <Link to="mailto:info@giftbagsbyRachael.com" target="_blank" rel=" noreferrer">
           <MdEmail className="social-icon" />

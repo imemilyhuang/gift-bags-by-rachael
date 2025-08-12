@@ -21,12 +21,12 @@ const Home = () => {
         </div>
         <div className='hero-images'>
           <img src="/home/hero/smiling-with-product.png" alt="hero" className='hero-image landscape' />
-          <img src="/home/hero/many-products.jpeg" alt="hero" className='hero-image portrait-1' />
-          <img src="/home/hero/sunglasses.jpeg" alt="hero" className='hero-image portrait-2' />
+          <img src="/home/hero/superbowl-smiling.jpg" alt="hero" className='hero-image portrait-1' />
+          <img src="/home/hero/otterbox-smiling.jpg" alt="hero" className='hero-image portrait-2' />
         </div>
       </div>
 
-      <div className='quote'>
+      {/* <div className='quote'>
         <div className='left-column'>
           <img src='/home/pi-logo.jpeg' />
           <p>The Philadelphia Inquirer</p>
@@ -45,7 +45,7 @@ const Home = () => {
             Read More →
           </a>
         </div>
-      </div>
+      </div> */}
 
       <div className='clientEvents'>
         {/* <div className='logosBox'>

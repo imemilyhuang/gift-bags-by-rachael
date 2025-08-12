@@ -568,8 +568,6 @@
 .social-link:hover {
     transform: translateY(-5px);
     text-decoration: none;
-    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
-    color: white;
 }
 
 .social-icon {
