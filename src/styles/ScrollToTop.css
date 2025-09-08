@@ -7,11 +7,11 @@
 }
 
 .scroll-button {
-    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    background: var(--yellow-highlight-color);
     border: none;
     border-radius: 50%;
-    width: 50px;
-    height: 50px;
+    width: 40px;
+    height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -22,8 +22,7 @@
 }
 
 .scroll-button:hover {
-    background: linear-gradient(135deg, #b8941f 0%, var(--yellow-highlight-color) 100%);
-    transform: translateY(-3px);
+    background: #b8941f;
 }
 
 .scroll-button:active {

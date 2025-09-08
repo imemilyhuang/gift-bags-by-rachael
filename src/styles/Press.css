@@ -284,21 +284,37 @@
 }
 
 /* Press-specific intro sections */
-.coverage-intro, .articles-intro, .social-intro {
+.coverage-intro, .articles-intro {
     text-align: center;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
+}
+
+.social-intro {
+    text-align: center;
 }
 
 .coverage-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 0.6fr 1fr;
     gap: 2rem;
     align-items: center;
+    @media (max-width: 1200px) {
+        grid-template-columns: 0.8fr 1fr;
+    }
+    @media (max-width: 1000px) {
+        grid-template-columns: 1fr 1fr;
+    }
+    @media (max-width: 900px) {
+        grid-template-columns: 1fr;
+    }
 }
+
 
 .coverage-description {
     display: flex;
     flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
     gap: 2rem;
 }
 
@@ -310,8 +326,6 @@
 
 .description-card:hover, .video-container:hover {
     background: white;
-
-    transform: translateY(-3px);
 }
 
 .description-title {
@@ -440,7 +454,7 @@
 /* Press Articles Section */
 .press-articles-section {
     padding: 4rem 2rem;
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    background: #e9ecef;
 }
 
 .articles-grid {
@@ -660,17 +674,13 @@
     border: none;
 }
 
-/* TikTok Section */
-.tiktok-section {
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-    padding: 3rem;
-}
-
 .tiktok-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    gap: 2rem;
     align-items: center;
+    max-width: 800px;
+    justify-self: center;
 }
 
 .tiktok-stats {
@@ -730,7 +740,7 @@
     padding: 1rem 0;
     max-width: 400px;
     width: 100%;
-    height: 600px;
+    height: 500px;
     border: none;
 }
 
@@ -748,11 +758,6 @@
     .stat-item {
         flex-direction: row;
         gap: 1rem;
-    }
-    
-    .coverage-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
     }
     
     .carousel-container {

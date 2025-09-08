@@ -1,7 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { clearAllBodyScrollLocks, disableBodyScroll, enableBodyScroll } from "body-scroll-lock"
-import useWindowDimensions from "../useWindowDimensions"
 import '../styles/Navbar.css';
 import "../styles/index.css";
 
@@ -36,8 +34,6 @@ const Navbar = () => {
         window.addEventListener('scroll', handleScroll);
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
-
-    const { height, width } = useWindowDimensions()
 
     // Always show scrollbar to prevent layout shift
     document.body.style.overflowY = "scroll"

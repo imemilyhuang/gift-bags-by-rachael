@@ -5,6 +5,7 @@ import PressArticle from '../components/press/PressArticle';
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 import pressData from '../components/press/pressData';
 import { useNavigate } from 'react-router-dom';
+import HorizontalScroller from '../components/press/HorizontalScroller';
 
 const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
@@ -146,46 +147,50 @@ const Press = () => {
               on Hollywood's entertainment industry and celebrity culture
             </p>
           </div>
-          <div className='articles-grid'>
-            {
-              pressData.map(data =>
-                data.type==="long" ?
-                <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
-                  <div className='article-image-container'>
-                    <LazyLoadImage
-                      className='article-image' 
-                      src={data.img} 
-                      alt={data.title}
-                    />
-                    {/* <img className='article-image' src={data.img} alt={data.title}/> */}
-                    <div className='article-overlay'>
-                      <span className='read-more-text'>Read Full Article</span>
-                    </div>
-                  </div>
-                  <div className='article-content'>
-                    <div className='article-source'>{data.source}</div>
-                    <h4 className='article-title'>{data.title}</h4>
-                    <p className='article-date'>{data.date}</p>
-                    <p className='article-summary'>{data.summary}</p>
-                  </div>
-                </button> :
+            <HorizontalScroller
+              content={
+                <div className='articles-grid'>
+                  {
+                    pressData.map(data =>
+                      data.type==="long" ?
+                      <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
+                        <div className='article-image-container'>
+                          <LazyLoadImage
+                            className='article-image' 
+                            src={data.img} 
+                            alt={data.title}
+                          />
+                          {/* <img className='article-image' src={data.img} alt={data.title}/> */}
+                          <div className='article-overlay'>
+                            <span className='read-more-text'>Read Full Article</span>
+                          </div>
+                        </div>
+                        <div className='article-content'>
+                          <div className='article-source'>{data.source}</div>
+                          <h4 className='article-title'>{data.title}</h4>
+                          <p className='article-date'>{data.date}</p>
+                          <p className='article-summary'>{data.summary}</p>
+                        </div>
+                      </button> :
 
-                <div key={data.id} className='article-card article-card-short' onClick={() => openFullscreen(data)}>
-                  <div className='article-image-container'>
-                    <img className='article-image article-image-short' src={Array.isArray(data.img) ? data.img[0] : data.img} alt={data.title}/>
-                    <div className='article-overlay'>
-                      <span className='view-image-text'>View Image</span>
-                    </div>
-                  </div>
-                  <div className='article-content'>
-                    <h4 className='article-title'>{data.title}</h4>
-                    <p className='article-date'>{data.date}</p>
-                    <p className='article-summary'>{data.summary}</p>
-                  </div>
+                      <div key={data.id} className='article-card article-card-short' onClick={() => openFullscreen(data)}>
+                        <div className='article-image-container'>
+                          <img className='article-image article-image-short' src={Array.isArray(data.img) ? data.img[0] : data.img} alt={data.title}/>
+                          <div className='article-overlay'>
+                            <span className='view-image-text'>View Image</span>
+                          </div>
+                        </div>
+                        <div className='article-content'>
+                          <h4 className='article-title'>{data.title}</h4>
+                          <p className='article-date'>{data.date}</p>
+                          <p className='article-summary'>{data.summary}</p>
+                        </div>
+                      </div>
+                    )
+                  }
                 </div>
-              )
-            }
-          </div>
+              }
+            />
         </div>
       </div>
 
@@ -250,50 +255,48 @@ const Press = () => {
             </p>
           </div>
           
-          <div className='social-widgets'>
-            {/* <div className='widget-card'>
+          {/* <div className='social-widgets'>
+            <div className='widget-card'>
               <h4 className='widget-title'>Instagram Feed</h4>
               <p className='widget-description'>Latest posts and behind-the-scenes content</p>
               <div className='widget-container'>
                 <InstagramWidget />
               </div>
-            </div> */}
+            </div>
             
-            {/* <div className='widget-card'>
+            <div className='widget-card'>
               <h4 className='widget-title'>Alternative Instagram Feed</h4>
               <p className='widget-description'>Premium feed option with enhanced features</p>
               <div className='widget-container'>
                 <iframe src="//lightwidget.com/widgets/bdfd9bc1bf3e5671ab80d8297cbc9132.html" 
                   allowtransparency="true" className='lightwidget-widget'></iframe>
               </div>
-            </div> */}
-          </div>
+            </div>
+          </div> */}
 
-          <div className='tiktok-section'>
-            <div className='tiktok-content'>
-              <div className='tiktok-stats'>
-                <h3 className='tiktok-title'>TikTok Highlights</h3>
-                <div className='stats-row'>
-                  <div className='stat-box'>
-                    <h1 className='stat-big-number'>34K</h1>
-                    <h4 className='stat-big-label'>FOLLOWERS</h4>
-                  </div>
-                  <div className='stat-box'>
-                    <h1 className='stat-big-number'>911K</h1>
-                    <h4 className='stat-big-label'>LIKES</h4>
-                  </div>
+          <div className='tiktok-content'>
+            <div className='tiktok-stats'>
+              <h3 className='tiktok-title'>TikTok Highlights</h3>
+              <div className='stats-row'>
+                <div className='stat-box'>
+                  <h1 className='stat-big-number'>34K</h1>
+                  <h4 className='stat-big-label'>FOLLOWERS</h4>
                 </div>
-                <p className='tiktok-description'>
-                  Behind-the-scenes content showcasing celebrity gifting experiences and exclusive event access
-                </p>
+                <div className='stat-box'>
+                  <h1 className='stat-big-number'>911K</h1>
+                  <h4 className='stat-big-label'>LIKES</h4>
+                </div>
               </div>
-              <div className='tiktok-embed'>
-                <iframe
-                  src="https://www.tiktok.com/embed/7475867194690194718"
-                  className='tiktok-iframe'
-                  allow="encrypted-media"
-                ></iframe>
-              </div>
+              <p className='tiktok-description'>
+                Behind-the-scenes content showcasing celebrity gifting experiences and exclusive event access
+              </p>
+            </div>
+            <div className='tiktok-embed'>
+              <iframe
+                src="https://www.tiktok.com/embed/7475867194690194718"
+                className='tiktok-iframe'
+                allow="encrypted-media"
+              ></iframe>
             </div>
           </div>
         </div>

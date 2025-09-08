@@ -2,7 +2,7 @@ const pressData = [
   {
     id: 1,
     title: "See What It Looked Like Behind The Scenes At The 2018 ESSENCE Black Women In Hollywood Awards",
-    date: "3/27/2018",
+    date: "March 27, 2018",
     source: "ESSENCE",
     type: 'long',
     img: "/pressImgs/essence.png",
@@ -48,11 +48,11 @@ const pressData = [
   {
     id: 2,
     title: "Montgomery County Native Talks Putting Together Hollywood Gift Bags",
-    date: "3/1/2018",
+    date: "March 1, 2018",
     source: "CBS News",
     type: 'long',
     img: "/pressImgs/cbsnews.png",
-    summary: "A Montgomery County native whose job it is to assemble Hollywood gift bags spoke about what goes into building the extravagant party favors.",
+    summary: "",
     fullText: `
       <div>
         <p><em>PHILADELPHIA (CBS)</em> — Oscar weekend is upon us and the only thing bigger than the Hollywood parties this time of the year is those Hollywood gift bags!</p>
@@ -71,7 +71,7 @@ const pressData = [
   {
     id: 3,
     title: "MONTCO NATIVE BRINGS THE RED-CARPET SWAG",
-    date: "2/28/2018",
+    date: "February 28, 2018",
     source: "Philadelphia Magazine",
     type: 'long',
     img: "/pressImgs/philly-mag.png",
@@ -87,11 +87,11 @@ const pressData = [
   {
     id: 4,
     title: "The 2018 Grammy Awards gift bag is weird, wonderful and worth over $20,000",
-    date: "2/4/2018",
+    date: "February 4, 2018",
     source: "Entertainment Weekly",
     type: 'long',
     img: "/pressImgs/grammys-2018.png",
-    summary: "There might be epic performances from Lady Gaga and Kendrick Lamar to keep all the stars in attendance at the 2018 Grammy Awards entertained but to ensure they remember the night, each of the guests will take home the ultimate gift bag.",
+    summary: "To ensure guests remember the night at the 2018 Grammy Awards, each of the guests will take home the ultimate gift bag.",
     fullText: `
       <div>
         <p>There might be epic performances from Lady Gaga and Kendrick Lamar to keep all the stars in attendance at the 2018 Grammy Awards entertained but to ensure they remember the night, each of the guests will take home the ultimate gift bag.</p>
@@ -104,11 +104,11 @@ const pressData = [
   {
     id: 5,
     title: "LA Confidential Magazine Features Gift Bags by Rachael",
-    date: "2/17/2015",
+    date: "February 17, 2015",
     source: "LA Confidential",
     type: 'long',
     img: "/pressImgs/la-confidential.jpeg",
-    summary: "LA Confidential Magazine publishes a story about Rachael's gift bag business, highlighting her work in Hollywood's luxury gifting scene.",
+    summary: "Highlighting her work in Hollywood's luxury gifting scene.",
     fullText: `
       <div>
         <p>LA Confidential Magazine featured an in-depth story about Rachael Honowitz Cosgrove's gift bag business, showcasing how she has built a reputation as Hollywood's go-to curator for luxury celebrity gift bags.</p>
@@ -121,7 +121,7 @@ const pressData = [
   {
     id: 6,
     title: "Philadelphia Inquirer Style Section Front Cover Feature",
-    date: "2/11/2015",
+    date: "February 11, 2015",
     source: "Philadelphia Inquirer",
     type: 'long',
     img: "/pressImgs/philly-inquirer.png",
@@ -169,7 +169,7 @@ const pressData = [
   },
   {
     id: 11,
-    title: "Official Screen Actors Guild Awards Gift Bag Press",
+    title: "Official SAG Awards Gift Bag Press",
     date: "2017",
     type: 'short',
     img: ["/pressImgs/sag-awards-2017.jpg",
@@ -177,7 +177,7 @@ const pressData = [
       "/pressImgs/sag-awards-2017-3.webp",
       "/pressImgs/sag-awards-2017-4.webp",
     ],
-    summary: "Mario Lopez and Patrick Gomez on the set of Extra! speaking about the official SAG Awards gift bag, featuring Ed O'Neil leaving with his gift bag."
+    summary: "Mario Lopez and Patrick Gomez on the set of Extra! speaking about the official Screen Actors Guild Awards gift bag, featuring Ed O'Neil leaving with his gift bag."
   },
   {
     id: 12,
@@ -206,7 +206,7 @@ const pressData = [
   {
     id: 15,
     title: "Tinder Plus Launch Party",
-    date: "6/17/2015",
+    date: "June 17, 2015",
     type: 'short',
     img: "/pressImgs/tinder-plus-launch.png",
     summary: "Gift bags were a flaming hot hit at the Tinder Plus launch party in Santa Monica, featuring goodies from ADOPTED, GLAMSQUAD, Yogaworks & many more!"
@@ -217,7 +217,7 @@ const pressData = [
     date: "July 2015",
     type: 'short',
     img: "/pressImgs/malibu-beach-house.jpeg",
-    summary: "The Malibu Beach House was a raging success featuring Gevalia's new Iced Almond Milk Coffee with celebrity guests including Orange Is The New Black's cast and Evan Ross."
+    summary: "The event was a raging success featuring Gevalia's new Iced Almond Milk Coffee with celebrity guests including Orange Is The New Black's cast and Evan Ross."
   },
   {
     id: 17,
@@ -243,7 +243,7 @@ const pressData = [
   {
     id: 19,
     title: "International Emmy Awards",
-    date: "11/23/2015",
+    date: "November 23, 2015",
     type: 'short',
     img: "/pressImgs/international-emmys.jpeg",
     summary: "13 Gift Bags by Rachael clients made an appearance in the gift bags at the International Emmy Awards in NYC."
@@ -308,14 +308,14 @@ const pressData = [
   },
   {
     id: 27,
-    title: "Washingtonian Features Mandy Ingber's Yogalosophy Book Tour",
+    title: "Mandy Ingber's Yogalosophy Book Tour",
     date: "2014",
     type: 'short',
     img: ["/pressImgs/washingtonian-yogalosophy.webp",
       "/pressImgs/washingtonian-yogalosophy.webp-2",
       "/pressImgs/washingtonian-yogalosophy.webp-3",
     ],
-    summary: "Washingtonian magazine features Mandy Ingber's Yogalosophy book tour with custom gift bags by Rachael."
+    summary: "The Washingtonian magazine features Mandy Ingber's Yogalosophy book tour with custom gift bags by Rachael."
   },
   {
     id: 28,
@@ -403,11 +403,11 @@ const pressData = [
   {
     id: 39,
     title: "What’s in the Oscars Gift Bags, and Why the Tradition Endures",
-    date: "4/26/2021",
+    date: "April 26, 2021",
     source: "The New York Times",
     type: 'long',
     img: "/pressImgs/nytimes.png",
-    summary: "Friday: Much will be different at this year’s awards, but stars can still lay claim to free liposuction and a getaway to French Polynesia.",
+    summary: "Much will be different at this year’s awards, but stars can still lay claim to free liposuction and a getaway to French Polynesia.",
     fullText: `
     <div>
       <p>Good morning.</p>
@@ -421,7 +421,7 @@ const pressData = [
   {
     id: 40,
     title: "Inside The $205,000 Oscar 2021 Gift Bag: From A Spa Retreat To ‘Poetry For Neanderthals’",
-    date: "4/22/2021",
+    date: "April 22, 2021",
     source: "Forbes",
     type: 'long',
     img: "/pressImgs/forbes.png",
