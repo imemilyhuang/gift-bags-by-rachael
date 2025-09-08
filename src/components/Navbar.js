@@ -94,6 +94,12 @@ const Navbar = () => {
                     >
                         About
                     </Link>
+                    <Link 
+                        to="/contact" 
+                        className={isActiveLink('/contact') ? 'active-link' : ''}
+                    >
+                        Contact
+                    </Link>
                 </div>
                 <div className={`hamburger ${isOpen ? 'open' : ''} ${(!hasBackdropFilter && !hasBackgroundColor) ? 'light' : ''}`} onClick={toggleMenu}>
                     <span className="bar"></span>
@@ -140,6 +146,13 @@ const Navbar = () => {
                         className={isActiveLink('/about') ? 'active-link' : ''}
                     >
                         <h3>About</h3>
+                    </Link>
+                    <Link 
+                        onClick={toggleMenu} 
+                        to="/contact" 
+                        className={isActiveLink('/contact') ? 'active-link' : ''}
+                    >
+                        <h3>Contact</h3>
                     </Link>
                 </div>
             </div>

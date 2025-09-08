@@ -1,8 +1,8 @@
 import React from 'react'
 import ImageCard from './ImageCard';
+import { trackWindowScroll } from 'react-lazy-load-image-component';
 
-const ImagesGrid = () => {
-
+const ImagesGrid = ({ scrollPosition }) => {
   const importAll = (r) => {
     let images = {};
     r.keys().map((item, index) => { images[item.replace('./', '')] = r(item); });
@@ -14,10 +14,10 @@ const ImagesGrid = () => {
   return (
     <div className='grid3 sectionSpacing'>
       {Object.keys(images).map((imageName, index) => (
-        <ImageCard key={index} imageName={imageName.split(".")[0]} source={images[imageName]} />
+        <ImageCard scrollPosition={scrollPosition} key={index} imageName={imageName} source={images[imageName]} />
       ))}
     </div>
   )
 }
 
-export default ImagesGrid
+export default trackWindowScroll(ImagesGrid)

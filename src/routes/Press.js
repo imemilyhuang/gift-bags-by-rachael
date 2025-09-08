@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import '../styles/Press.css'
 import InstagramWidget from '../components/InstagramWidget';
 import PressArticle from '../components/press/PressArticle';
+import { LazyLoadImage } from 'react-lazy-load-image-component';
 import pressData from '../components/press/pressData';
 import { useNavigate } from 'react-router-dom';
 
@@ -88,9 +89,9 @@ const Press = () => {
 
   return (
     <div className='press-page'>
-    <div className='hero-section'>
-      <h2 className='pagetitle'>PRESS</h2>
-    </div>
+      <div className='hero-section'>
+        <h2 className='pagetitle'>PRESS</h2>
+      </div>
 
       <div className='featured-coverage-section'>
         <div className='section-container'>
@@ -151,7 +152,12 @@ const Press = () => {
                 data.type==="long" ?
                 <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
                   <div className='article-image-container'>
-                    <img className='article-image' src={data.img} alt={data.title}/>
+                    <LazyLoadImage
+                      className='article-image' 
+                      src={data.img} 
+                      alt={data.title}
+                    />
+                    {/* <img className='article-image' src={data.img} alt={data.title}/> */}
                     <div className='article-overlay'>
                       <span className='read-more-text'>Read Full Article</span>
                     </div>
@@ -186,7 +192,7 @@ const Press = () => {
       {/* Fullscreen overlay for short press cards */}
       {fullscreenImage && (
         <div className="fullscreen-overlay" onClick={closeFullscreen}>
-          <div className="fullscreen-content">
+          <div>
             <button className="fullscreen-close" onClick={closeFullscreen}>×</button>
             
             {/* Navigation arrows for multiple images */}
@@ -245,13 +251,13 @@ const Press = () => {
           </div>
           
           <div className='social-widgets'>
-            <div className='widget-card'>
+            {/* <div className='widget-card'>
               <h4 className='widget-title'>Instagram Feed</h4>
               <p className='widget-description'>Latest posts and behind-the-scenes content</p>
               <div className='widget-container'>
                 <InstagramWidget />
               </div>
-            </div>
+            </div> */}
             
             {/* <div className='widget-card'>
               <h4 className='widget-title'>Alternative Instagram Feed</h4>

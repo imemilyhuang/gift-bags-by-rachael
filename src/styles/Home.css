@@ -111,152 +111,6 @@
     font-size: clamp(2rem, 5vw, 6rem);
 }
 
-.quote {
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: 4rem;
-    max-width: var(--maxWidth);
-    margin: 0 auto;
-    padding: var(--sectionVerticalPadding) 2rem;
-}
-
-@media (max-width: 768px) {
-    .quote {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        text-align: center;
-    }
-}
-
-.left-column {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 2rem;
-    background-color: var(--light-gray);
-}
-
-.left-column img {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
-    margin-bottom: 1rem;
-}
-
-.left-column p {
-    margin: 0;
-    font-size: 0.9rem;
-    color: #666;
-}
-
-.left-column p:first-of-type {
-    font-weight: 600;
-    color: #333;
-    font-size: 1rem;
-}
-
-.right-column {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
-    gap: 1.5rem;
-    position: relative;
-}
-
-.right-column svg {
-    position: absolute;
-    top: 55px;
-    left: -15px;
-    opacity: 0.3;
-}
-
-.right-column h2 {
-    margin: 0;
-    font-size: clamp(1.5rem, 4vw, 2.5rem);
-    line-height: 1.3;
-}
-
-.right-column h2:first-of-type {
-    font-weight: 300;
-    margin-bottom: -0.5rem;
-}
-
-.right-column button {
-    background-color: var(--yellow-highlight-color);
-    color: white;
-    border: none;
-    padding: 0.8rem 2rem;
-    font-size: 1rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-top: 1rem;
-}
-
-.right-column button:hover {
-    background-color: #b8941f;
-    transform: translateY(-2px);
-}
-
-.read-more-button {
-    display: inline-block;
-    background-color: var(--yellow-highlight-color);
-    color: white !important;
-    border: none;
-    padding: 0.8rem 2rem;
-    font-size: 1rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    text-decoration: none;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-top: 1rem;
-}
-
-.read-more-button:hover {
-    background-color: #b8941f;
-    color: white !important;
-    text-decoration: none;
-}
-
-@media (max-width: 768px) {
-    .right-column {
-        align-items: center;
-        text-align: center;
-    }
-    
-    .right-column svg {
-        position: absolute;
-        top: 15px;
-        left: 0;
-    }
-
-    .left-column {
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-        gap: 1rem;
-        padding: 1rem;
-    }
-
-    .left-column img {
-        width: 60px;
-        height: 60px;
-    }
-}
-
-.quote .bold {
-    text-transform: uppercase;
-}
-
 .clientEvents {
     gap: 2rem;
     padding: var(--sectionVerticalPadding) 2rem;
@@ -324,9 +178,9 @@
     transition: all 0.3s ease;
 }
 
-.event-card:hover .event-image {
+/* .event-card:hover .event-image {
     transform: scale(1.05);
-}
+} */
 
 .event-overlay-home {
     position: absolute;
@@ -341,9 +195,9 @@
     z-index: 10;
 }
 
-.event-card:hover .event-overlay-home {
+/* .event-card:hover .event-overlay-home {
     transform: translateY(0px);
-}
+} */
 
 .event-title-home {
     font-size: 1.4rem;
@@ -408,13 +262,13 @@
 
 .tiktok-content-wrapper {
     display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+    flex-direction: row;
+    gap: 2rem;
     align-items: center;
     justify-content: center;
     width: var(--maxWidth);
     max-width: 100%;
-    padding: 0 2rem;
+    padding: 1rem 2rem;
 }
 
 .social-buttons {

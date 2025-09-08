@@ -1,1 +1,0 @@
-this folder contains some logos we could use for the Events page?

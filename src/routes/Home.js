@@ -1,8 +1,8 @@
 import React from 'react'
 import "../styles/Home.css"
-import "../styles/ScrollGallery.scss"
+import "../styles/ScrollGallery.css"
 import { Link } from 'react-router-dom'
-import ViralTikToks from '../components/GrammyTikTok.js'
+import ViralTikToks from '../components/ViralTikToks.js'
 import { FaQuoteLeft, FaLinkedin, FaInstagram, FaTiktok } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 import ClientsSilder from '../components/clientsHome/ClientsSlider.js'
@@ -25,34 +25,12 @@ const Home = () => {
         </div>
       </div>
 
-      {/* <div className='quote'>
-        <div className='left-column'>
-          <img src='/home/pi-logo.jpeg' />
-          <p>The Philadelphia Inquirer</p>
-          <p>2018</p>
-        </div>
-        <div className='right-column'>
-          <h2 style={{color: 'gray'}}>Rachael Cosgrove is the</h2>
-          <FaQuoteLeft size={50} color='gray' />
-          <h2><span className='bold'>Queen</span> of red-carpet celebrity gifting.</h2>
-          <a 
-            href="https://www.inquirer.com/philly/columnists/elizabeth_wellington/oscar-gift-bags-rachael-honowitz-cosgrove-academy-awards-lafayette-hill-20180228.html" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="read-more-button"
-          >
-            Read More →
-          </a>
-        </div>
-      </div> */}
-
       <div className='clientEvents'>
         {/* <div className='logosBox'>
           {
             eventImages.map(imgName => <img key={imgName} src={`/home/eventLogos/${imgName}`} />)
           }
         </div> */}
-        {/* <img src='/home/eventLogos/collage.png' className='collage' /> */}
         <h1 className='bold'>CLIENTS</h1>
         <p>Gift Bags By Rachael is a trusted industry leader specializing in events, marketing, consulting, high profile brand and product placement, sponsorship opportunities, entertainment marketing, strategic partnerships, media exposure and more.</p>
         <div className='scroll-container'>
@@ -67,8 +45,8 @@ const Home = () => {
         <div className='section-container'>
           <h2 className='section-title'>FEATURED EVENTS</h2>
           <div className='events-intro'>
-            <p className='intro-text'>
-              Exclusive behind-the-scenes moments from our most prestigious celebrity gifting events and red carpet experiences
+            <p className='intro-text' style={{padding: '0 4rem'}}>
+              Featuring exclusive behind-the-scenes moments from our most prestigious celebrity gifting events and red carpet experiences.
             </p>
           </div>
           <div className='events-grid'>

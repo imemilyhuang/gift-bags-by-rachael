@@ -1,17 +1,18 @@
 import { useState } from 'react';
 import "./ImageCard.css"
+import "../../styles/Press.css"
+import { LazyLoadImage } from 'react-lazy-load-image-component';
 
-const ImageCard = ({ imageName, source }) => {
+const ImageCard = ({ imageName, source, scrollPosition }) => {
   const [isFullScreen, setIsFullScreen] = useState(false)
-  const [isHover, setIsHover] = useState(false)
 
   const toggleFullScreen = () => {
     setIsFullScreen(prev => !prev)
   }
 
-  const toggleHover = () => {
-    setIsHover(prev => !prev)
-  }
+  const lastDotIndex = imageName.lastIndexOf('.');
+
+  const processedImageName = imageName.substring(0, lastDotIndex).replaceAll("_", " ")
 
   return (
     <>
@@ -19,29 +20,26 @@ const ImageCard = ({ imageName, source }) => {
         className="image-card"
         onClick={toggleFullScreen}
       >
-        <img 
+        <LazyLoadImage
           className='galleryImg' 
           src={source} 
-          alt={imageName} 
-          onMouseEnter={toggleHover}
-          onMouseLeave={toggleHover}
+          alt={imageName}
+          scrollPosition={scrollPosition}
         />
-        {
-          isHover &&
-          <p className='galleryImgCaption'>{imageName.split(".")[0]}</p>
-        }
+        <p className='galleryImgCaption'>{processedImageName}</p>
       </div>
 
       {isFullScreen && (
         <div className="fullscreen-overlay" onClick={toggleFullScreen}>
-          <div className="fullscreen-image-container">
+          <div>
+          <button className="fullscreen-close">×</button>
             <img 
               src={source} 
               alt={imageName} 
               className="fullscreen-image"
             />
             <div className="fullscreen-caption">
-              <h4>{imageName.split(".")[0]}</h4>
+              <p>{processedImageName}</p>
             </div>
           </div>
         </div>

@@ -92,24 +92,9 @@
     color: var(--yellow-highlight-color);
 }
 
-/* Services Section */
-.services-section {
-    padding: 4rem 2rem;
-    background: #fff;
-}
-
 /* About-specific section title with larger margin */
 .about-section-title {
     margin-bottom: 3rem;
-}
-
-.services-grid {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 2rem;
-    align-items: center;
-    justify-content: center;
 }
 
 .service-card {
@@ -177,17 +162,6 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
-}
-
-.honor-card {
-    background: white;
-    padding: 2rem;
-    text-align: center;
-    transition: transform 0.3s ease;
-}
-
-.honor-card:hover {
-    transform: translateY(-5px);
 }
 
 .honor-logo {
@@ -274,28 +248,6 @@
     margin-bottom: 1rem;
 }
 
-.honor-link {
-    display: inline-block;
-    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
-    color: white;
-    text-decoration: none;
-    padding: 0.8rem 2rem;
-    font-size: 1rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    transition: all 0.3s ease;
-
-    margin-top: 1.5rem;
-}
-
-.honor-link:hover {
-    transform: translateY(-2px);
-
-    color: white;
-    text-decoration: none;
-}
-
 /* Responsive Design */
 @media (max-width: 768px) {
     .hero-content {
@@ -326,10 +278,6 @@
         font-size: 1.5rem;
     }
     
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-    
     .stats-container {
         grid-template-columns: 1fr;
         gap: 1rem;
@@ -352,7 +300,7 @@
 }
 
 @media (max-width: 480px) {
-    .hero-section, .services-section, .honors-section, .stats-section {
+    .hero-section, .honors-section, .stats-section {
         padding: 2rem 1rem;
     }
     

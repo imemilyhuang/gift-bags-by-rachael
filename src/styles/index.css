@@ -252,7 +252,7 @@ p.small {
 
 /* Buttons */
 .btn-primary {
-    background: linear-gradient(135deg, var(--yellow-highlight-color) 0%, #b8941f 100%);
+    background: var(--yellow-highlight-color);
     color: white;
     border: none;
     padding: 1rem 2rem;
@@ -266,7 +266,7 @@ p.small {
 }
 
 .btn-primary:hover {
-    background: linear-gradient(135deg, #b8941f 0%, var(--yellow-highlight-color) 100%);
+    background: #b8941f;
     transform: translateY(-2px);
     color: white;
     text-decoration: none;
@@ -276,13 +276,12 @@ p.small {
     background: linear-gradient(135deg, #333 0%, #555 100%);
     color: white;
     border: none;
-    padding: 0.8rem 2rem;
-    font-size: 1rem;
-    font-weight: 600;
+    padding: 1rem 2rem;
+    font-weight: 500;
     cursor: pointer;
     transition: all 0.3s ease;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
+    letter-spacing: 1px;
     text-decoration: none;
     display: inline-block;
 }

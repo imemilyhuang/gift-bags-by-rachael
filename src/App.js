@@ -9,6 +9,7 @@ import Gallery from "./routes/Gallery";
 import Press from "./routes/Press";
 import About from "./routes/About";
 import ViewPress from "./routes/ViewPress";
+import Contact from "./routes/Contact";
 
 // Custom hook to scroll to top on route changes
 const ScrollToTop = () => {
@@ -32,6 +33,7 @@ function App() {
         <Route path="/gallery" element={<PageWrapper><Gallery /></PageWrapper>} />
         <Route path="/press" element={<PageWrapper><Press /></PageWrapper>} />
         <Route path="/about" element={<PageWrapper><About /></PageWrapper>} />
+        <Route path="/contact" element={<PageWrapper><Contact /></PageWrapper>} />
         <Route path="/press/view" element={<PageWrapper><ViewPress /></PageWrapper>} />
       </Routes>
     </BrowserRouter>

@@ -19,10 +19,11 @@ const ViralTikToks = () => {
 
     const videoStyle = { 
         width: '324px',
-        height: '600px',
+        height: '500px',
     }
 
     return (
+        <>
         <div className='tiktok-content-wrapper'>
             <iframe
                 src="https://www.tiktok.com/embed/7194497308183088427"
@@ -34,6 +35,8 @@ const ViralTikToks = () => {
                 style={videoStyle}
                 allow="encrypted-media"
             ></iframe>
+        </div>
+        <div className='tiktok-content-wrapper'>
             <blockquote 
                 className="instagram-media" 
                 data-instgrm-captioned 
@@ -151,6 +154,7 @@ const ViralTikToks = () => {
                 </div>
             </blockquote>
         </div>
+        </>
     );
 };
 

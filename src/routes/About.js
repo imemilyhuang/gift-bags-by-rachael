@@ -1,5 +1,6 @@
 import React from 'react'
 import '../styles/About.css'
+import { Link } from 'react-router-dom'
 
 const About = () => {
   return (
@@ -17,7 +18,7 @@ const About = () => {
               Gift Bags by Rachael is a "brand connector" and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, Grammys, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
             </p>
             <div className='cta-section'>
-              <button className='about-cta-button btn-primary'>Contact Rachael</button>
+              <Link className='about-cta-button btn-primary' to="/contact">Contact Rachael</Link>
               <p className='cta-text small'>Get your brand in front of the elite!</p>
             </div>
           </div>
@@ -54,97 +55,6 @@ const About = () => {
         </div>
       </div>
 
-      <div className='services-section'>
-        <div className='section-container'>
-          <h2 className='about-section-title section-title'>SERVICES</h2>
-          <div className='services-grid'>
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/gift-bags.jpg' alt="Celebrity Gift Bags" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Celebrity Gift Bags</h3>
-                    <p className='service-description'>Curated luxury gift bags for A-list events and celebrities</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/gift-lounge.jpg' alt="Gift Lounges" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Gift Lounges</h3>
-                    <p className='service-description'>Exclusive gifting experiences at premier events</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/branded-integrations.jpg' alt="Branded Integrations" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Branded Integrations</h3>
-                    <p className='service-description'>Strategic brand placement and partnership opportunities</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/influencer-content.jpg' alt="Influencer Content" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Influencer Content</h3>
-                    <p className='service-description'>Celebrity endorsements and social media amplification</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/event-sponsorship.jpg' alt="Event Sponsorship" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Event Sponsorship</h3>
-                    <p className='service-description'>Strategic sponsorship opportunities at major entertainment events</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/book-launch.jpg' alt="Book Launch Gift Bags" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Book Launch Gift Bags</h3>
-                    <p className='service-description'>Specialized gifting for author events and book launches</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div className='service-card'>
-              <div className='service-image-container'>
-                <img src='/services/premiere-gifts.jpg' alt="Premiere Gift Bags" className='service-image' />
-                <div className='service-overlay'>
-                  <div className='service-content'>
-                    <h3 className='service-title'>Premiere Gift Bags</h3>
-                    <p className='service-description'>VIP gift experiences for movie and TV premieres</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div className='honors-section'>
         <div className='section-container'>
           <h2 className='about-section-title section-title'>HONORS & RECOGNITION</h2>
@@ -163,7 +73,7 @@ const About = () => {
                   href='https://www.linkedin.com/posts/wustl-olin-business-school_washuolin-alumnae-womeninbusiness-ugcPost-7242288249165996032-jmV5' 
                   target='_blank' 
                   rel='noopener noreferrer'
-                  className='honor-link btn-primary'
+                  className='btn-primary'
                 >
                   Learn More →
                 </a>
