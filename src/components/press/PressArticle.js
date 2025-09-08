@@ -7,7 +7,7 @@ const PressArticle = (data) => {
     navigate(-1)
   }
   return (
-    <div className='press-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         
       </div>
