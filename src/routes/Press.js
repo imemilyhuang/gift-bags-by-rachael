@@ -89,7 +89,7 @@ const Press = () => {
   }, [fullscreenImage, currentImageIndex, hasMultipleImages])
 
   return (
-    <div className='press-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>PRESS</h2>
       </div>

@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 const Brands = () => {
 
   return (
-    <div className='brands-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>BRAND PARTNERS</h2>
         <p className='intro-text'>

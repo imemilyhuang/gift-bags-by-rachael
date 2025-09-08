@@ -11,7 +11,7 @@ const ViewPress = () => {
     {
     location.state.data ? 
       <PressArticle {...location.state.data} /> :
-      <p>blub</p>
+      <p>___</p>
     }
     </>
   )

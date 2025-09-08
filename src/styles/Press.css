@@ -261,12 +261,6 @@
     opacity: 1;
 }
 
-/* Press Page Styles */
-.press-page {
-    min-height: 100vh;
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-}
-
 /* Press-specific stats naming to avoid conflicts */
 .press-stats {
     display: flex;

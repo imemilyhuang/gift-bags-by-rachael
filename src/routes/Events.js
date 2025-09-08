@@ -77,7 +77,7 @@ const Events = () => {
   }
 
   return (
-    <div className='events-page'>
+    <div className='minHeight100'>
       <div className='events-hero-section hero-section'>
         <h2 className='pagetitle'>CALENDAR OF EVENTS</h2>
       </div>

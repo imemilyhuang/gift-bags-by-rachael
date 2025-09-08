@@ -11,7 +11,7 @@ const GalleryCarousel = () => {
   const images = importAll(require.context('./other', false, /\.(png|jpe?g|svg|webp)$/))
 
   return (
-    <div className='section sectionSpacing'>
+    <div className='section'>
       <Carousel className='caroselHolder' fade={true} wrap={true}>
 
         {Object.keys(images).map((imageName, index) => (
@@ -23,7 +23,6 @@ const GalleryCarousel = () => {
             </Carousel.Caption>
           </Carousel.Item>
         ))}
-
       </Carousel>
     </div>
   )

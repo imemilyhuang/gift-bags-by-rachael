@@ -9,7 +9,7 @@ import ClientsSilder from '../components/clientsHome/ClientsSlider.js'
 
 const Home = () => {
   return (
-    <div className='home-page'>
+    <div className='minHeight100'>
       <div className='hero'>
         <div className='hero-text'>
           <h3>

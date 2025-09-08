@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect } from "react";
 import { HiChevronLeft, HiChevronRight } from "react-icons/hi";
 import useWindowDimensions from "../../useWindowDimensions";
+import "../../styles/ScrollToTop.css"
 
 const HorizontalScroller = ({content}) => {
   const scrollerRef = useRef(null);

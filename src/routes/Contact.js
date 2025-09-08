@@ -2,7 +2,7 @@ import React from 'react'
 
 const Contact = () => {
   return (
-    <div className='brands-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>CONTACT</h2>
       </div>

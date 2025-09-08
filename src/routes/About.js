@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 const About = () => {
   return (
-    <div className='about-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>ABOUT</h2>
         <div className='hero-content'>

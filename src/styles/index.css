@@ -115,6 +115,10 @@ p.small {
     grid-template-columns: repeat(2, 1fr);
 }
 
+.minHeight100 {
+    min-height: 100vh;
+}
+
 .marginBottom1 {
     margin-bottom: 1rem;
 }
@@ -128,6 +132,18 @@ p.small {
 
 .sectionSpacing {
     margin: var(--sectionVerticalPadding) 0;
+
+    @media (max-width: 800px) {
+        margin: calc(var(--sectionVerticalPadding) * 0.75) 0;
+    }
+
+    @media (max-width: 500px) {
+        margin: calc(var(--sectionVerticalPadding) * 0.5) 0;
+    }
+
+    @media (max-width: 400px) {
+        margin: 0;
+    }
 }
 
 .sectionSpacingBig {

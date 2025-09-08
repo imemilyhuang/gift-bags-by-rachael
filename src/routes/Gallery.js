@@ -5,7 +5,7 @@ import GalleryCarousel from '../components/gallery/GalleryCarousel';
 
 const Gallery = () => {
   return (
-    <div className='gallery-page'>
+    <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>GALLERY</h2>
       </div>

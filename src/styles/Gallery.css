@@ -1,10 +1,3 @@
-/* Gallery Page Styles */
-.gallery-page {
-    min-height: 100vh;
-}
-
-/* Gallery-specific styles */
-
 .gallery-stats {
     display: flex;
     justify-content: space-around;
@@ -87,6 +80,10 @@
     .hero-text {
         padding: 2rem;
     }
+
+    .featured-intro, .gallery-intro {
+        margin-bottom: 1rem;
+    }
     
     .gallery-stats {
         flex-direction: column;
@@ -104,10 +101,6 @@
     
     .carousel-wrapper .carousel-item img {
         height: 40vh;
-    }
-    
-    .images-grid-wrapper {
-        padding: 1rem;
     }
     
     .images-grid-wrapper .grid3 {
@@ -142,5 +135,9 @@
         right: 1rem;
         width: 40px;
         height: 40px;
+    }
+
+    .featured-intro, .gallery-intro {
+        margin-bottom: 0.5rem;
     }
 } 

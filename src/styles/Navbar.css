@@ -97,7 +97,7 @@
 }
 
 /* responsive design */
-@media (max-width: 867px) {
+@media (max-width: 965px) {
     .menu-links {
         display: none;
     }

@@ -1,7 +1,6 @@
 import React from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
-import ScrollToTop from "./ScrollToTop";
 
 const PageWrapper = ({children}) => {
   return (
@@ -13,7 +12,6 @@ const PageWrapper = ({children}) => {
     </div>
     
     <Footer />
-    <ScrollToTop />
     </>
   );
 };
