@@ -166,8 +166,24 @@
 .calendar-event-description {
     font-size: 0.95rem;
     color: #666;
-    line-height: 1.5;
     margin: 0;
+}
+
+.calendar-event-description-link {
+    padding-top: 0.5rem;
+}
+
+.calendar-event-description-link a {
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+    color: #666;
+    text-decoration: none;
+    margin: 0;
+}
+
+.calendar-event-description-link a:hover {
+    color: var(--yellow-highlight-color);
+    text-decoration: none;
 }
 
 .calendar-event-overlay {

@@ -116,6 +116,12 @@ const Events = () => {
                           <div className='calendar-event-details'>
                             <h4 className='calendar-event-title'>{event.title}</h4>
                             <p className='calendar-event-description'>{event.description}</p>
+                            {
+                              event.link &&
+                              <div className='calendar-event-description-link'>
+                                <a target="_blank" rel="noopener noreferrer" href={event.link}>Learn more</a>
+                              </div>
+                            }
                           </div>
                         </div>
                         <div className='calendar-event-overlay'></div>
