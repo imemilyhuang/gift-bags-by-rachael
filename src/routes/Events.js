@@ -23,6 +23,10 @@ const Events = () => {
         description: "Gift bags for the Los Angeles Rams' wives and girlfriends (WAGs)"
       },
       {
+        title: "Atlanta Falcons Roster Party and WAGs Luncheon",
+        description: "Gift bags for the Atlanta Falcons' roster party and wives and girlfriends (WAGs)"
+      },
+      {
         title: "Dancing with the Stars Premiere",
         description: "Gift bags for the premiere of Dancing with the Stars"
       },
