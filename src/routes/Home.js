@@ -52,7 +52,7 @@ const Home = () => {
               <div className='event-image-container'>
                 <img src="/home/featuredEventsImages/grammys.webp" alt="Grammys" className='event-image' />
                 <div className='event-overlay-home'>
-                  <h3 className='event-title-home'>GRAMMYs</h3>
+                  <h3 className='event-title-home'>Grammys</h3>
                   <p className='event-description-home'>Music's biggest night featuring A-list talent</p>
                 </div>
               </div>

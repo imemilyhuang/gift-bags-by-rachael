@@ -9,7 +9,7 @@ const Events = () => {
         description: "Exclusive gift bags for music's biggest stars"
       },
       {
-        title: "Mother's Day In Hollywood Gift Bag",
+        title: "Mother's Day in Hollywood Gift Bag",
         description: "Celebrity gifting and brand partnerships for Mother's Day events"
       }
     ],
@@ -70,7 +70,7 @@ const Events = () => {
     ],
     'NOVEMBER': [
       {
-        title: "Latin GRAMMY's Official Talent Gift Lounge",
+        title: "Latin Grammys Official Talent Gift Lounge",
         description: "Gift bags for the top music talent in Latin music"
       }
     ]

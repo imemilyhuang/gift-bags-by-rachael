@@ -121,9 +121,8 @@ const Press = () => {
               <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
               </p>
               <iframe 
-                src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true&width=500" 
-                width="500" height="281" 
-                style={{border:'none', overflow:'hidden'}} 
+                src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true" 
+                style={{border:'none', overflow:'hidden', aspectRatio: '4/2.25', height: 'min-content', minHeight: "100px"}} 
                 allowFullScreen={true} 
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 className='facebook-video'
