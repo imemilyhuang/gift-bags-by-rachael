@@ -1,7 +1,6 @@
 .contact-info-grid {
     display: grid;
     grid-template-columns: 0.8fr 1fr;
-    gap: 2rem;
     margin: 0 auto;
 }
 
@@ -84,12 +83,12 @@
 }
 
 .info-card {
-    background: #e9ecef;
+    background: #f8f9fa;
     height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 1.5rem 3rem 1.5rem 1.5rem;
+    padding: 1.5rem 3rem;
 }
 
 @media (max-width: 680px) {
