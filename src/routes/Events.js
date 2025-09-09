@@ -54,7 +54,7 @@ const Events = () => {
   const events2026 = {
     'FEBRUARY': [
       {
-        title: "Official Grammy Awards Gift Bag",
+        title: "Official GRAMMYs® Awards Gift Bag",
         description: "Gift bag and lounge for music's biggest night"
       },
       {
