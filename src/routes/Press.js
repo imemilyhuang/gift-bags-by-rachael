@@ -1,11 +1,11 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useCallback } from 'react'
 import '../styles/Press.css'
-import InstagramWidget from '../components/InstagramWidget';
-import PressArticle from '../components/press/PressArticle';
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 import pressData from '../components/press/pressData';
 import { useNavigate } from 'react-router-dom';
 import HorizontalScroller from '../components/press/HorizontalScroller';
+// import InstagramWidget from '../components/InstagramWidget';
+// import PressArticle from '../components/press/PressArticle';
 
 const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
@@ -49,9 +49,9 @@ const Press = () => {
     return fullscreenImage.img
   }
 
-  const hasMultipleImages = () => {
+  const hasMultipleImages = useCallback(() => {
     return fullscreenImage && Array.isArray(fullscreenImage.img) && fullscreenImage.img.length > 1
-  }
+  }, [fullscreenImage])
 
   // Keyboard navigation for fullscreen images
   useEffect(() => {
@@ -103,8 +103,8 @@ const Press = () => {
             <div className='description-card'>
               <h4 className='description-title'>Industry Recognition</h4>
               <p className='description-text'>
-                Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, 
-                SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential.
+                Rachael's luxury gift bags have been featured at top events like Essence Black Women in Hollywood's Luncheon Oscar Week,
+                The SAG Awards, and GRAMMYs, with press coverage in People, Fortune, LA Confidential, and more.
               </p>
             </div>
             <div className='description-card'>
@@ -120,7 +120,7 @@ const Press = () => {
               <h4 className='video-title'>Featured Interview</h4>
               <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
               </p>
-              <iframe 
+              <iframe title='Interview with Jessica Abo'
                 src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true" 
                 style={{border:'none', overflow:'hidden', aspectRatio: '4/2.25', height: 'min-content', minHeight: "100px"}} 
                 allowFullScreen={true} 
@@ -286,7 +286,7 @@ const Press = () => {
               </p>
             </div>
             <div className='tiktok-embed'>
-              <iframe
+              <iframe title='Embedded Tiktok'
                 src="https://www.tiktok.com/embed/7475867194690194718"
                 className='tiktok-iframe'
                 allow="encrypted-media"

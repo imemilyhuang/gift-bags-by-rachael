@@ -3,8 +3,6 @@ import "../styles/Home.css"
 import "../styles/ScrollGallery.css"
 import { Link } from 'react-router-dom'
 import ViralTikToks from '../components/ViralTikToks.js'
-import { FaQuoteLeft, FaLinkedin, FaInstagram, FaTiktok } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
 import ClientsSilder from '../components/clientsHome/ClientsSlider.js'
 
 const Home = () => {
@@ -50,9 +48,9 @@ const Home = () => {
           <div className='events-grid'>
             <div className='event-card'>
               <div className='event-image-container'>
-                <img src="/home/featuredEventsImages/grammys.webp" alt="Grammys" className='event-image' />
+                <img src="/home/featuredEventsImages/grammys.webp" alt="GRAMMYs" className='event-image' />
                 <div className='event-overlay-home'>
-                  <h3 className='event-title-home'>Grammys</h3>
+                  <h3 className='event-title-home'>GRAMMYs</h3>
                   <p className='event-description-home'>Music's biggest night featuring A-list talent</p>
                 </div>
               </div>

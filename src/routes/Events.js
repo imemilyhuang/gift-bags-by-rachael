@@ -30,11 +30,13 @@ const Events = () => {
     'OCTOBER': [
       {
         title: "The Information's WTF Summit",
-        description: "Gift bags for a gathering of bold women leaders in tech, media, and finance"
+        description: "Gift bags for a gathering of bold women leaders in tech, media, and finance",
+        link: 'https://www.theinformation.com/events/wtf-summit-2025'
       },
       {
         title: "FEME's Annual Event",
-        description: "Gift bags for an event connecting top female executives in media and entertainment (FEME) while mentoring emerging talent"
+        description: "Gift bags for an event connecting top female executives in media and entertainment (FEME) while mentoring emerging talent",
+        link: 'https://www.femelosangeles.com/'
       },
     ],
     'DECEMBER': [
@@ -60,7 +62,12 @@ const Events = () => {
       {
         title: "Oscar Nominees Gift Bag",
         description: "Gift bags going to the top Oscar nominees"
-      }
+      },
+      {
+        title: "Everyone Wins Gift Bag",
+        description: "Independent gift bag going to the top 25 Oscar nominees"
+      },
+
     ],
     'APRIL': [
       {
@@ -70,8 +77,8 @@ const Events = () => {
     ],
     'NOVEMBER': [
       {
-        title: "Latin Grammys Official Talent Gift Lounge",
-        description: "Gift bags for the top music talent in Latin music"
+        title: "Latin GRAMMYs® Official Talent Gift Lounge",
+        description: "The Official Backstage Presenter & Performer Gift Lounge for the Latin GRAMMY Awards®"
       }
     ]
   }
