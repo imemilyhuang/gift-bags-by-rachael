@@ -6,10 +6,10 @@ import "../styles/index.css";
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [hasBackdropFilter, setHasBackdropFilter] = useState(false);
-    const [hasBackgroundColor, setHasBackgroundColor] = useState(false);
+    const hasBackgroundColor = false;
     const location = useLocation();
-    const targetElement = document.querySelector("#root");
 
+    // const targetElement = document.querySelector("#root");
     // useEffect(() => {
     //     if(isOpen) {
     //         disableBodyScroll(targetElement)
@@ -25,10 +25,8 @@ const Navbar = () => {
     useEffect(() => {
         const handleScroll = () => {
             const scrollY = window.scrollY;
-            const windowHeight = window.innerHeight;
             
             setHasBackdropFilter(scrollY > 100);
-            // setHasBackgroundColor(scrollY > windowHeight);
         };
     
         window.addEventListener('scroll', handleScroll);
@@ -97,7 +95,7 @@ const Navbar = () => {
                         Contact
                     </Link>
                 </div>
-                <div className={`hamburger ${isOpen ? 'open' : ''} ${(!hasBackdropFilter && !hasBackgroundColor) ? 'light' : ''}`} onClick={toggleMenu}>
+                <div className={`hamburger ${isOpen ? 'open' : ''}`} onClick={toggleMenu}>
                     <span className="bar"></span>
                     <span className="bar"></span>
                     <span className="bar"></span>
