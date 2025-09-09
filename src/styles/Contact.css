@@ -84,7 +84,7 @@
 }
 
 .info-card {
-    background: white;
+    background: #e9ecef;
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -108,5 +108,6 @@
     }
     .info-card {
         padding: 1rem;
+        background: white;
     }
 }
