@@ -14,8 +14,8 @@ const About = () => {
           </div>
           <div className='about-hero-text'>
             <h3 className='about-hero-subtitle hero-subtitle'>Premier Brand Connector</h3>
-            <p className='hero-description'>
-              Gift Bags by Rachael is a "brand connector" and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, Grammys, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
+            <p className='intro-text'>
+              Gift Bags by Rachael is a brand connector and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, Grammys, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
             </p>
             <div className='cta-section'>
               <Link className='about-cta-button btn-primary' to="/contact">Contact Rachael</Link>
@@ -25,11 +25,9 @@ const About = () => {
         </div>
         
         <div className='hero-extended-section'>
-          <div className='hero-extended-content'>
-            <p className='hero-description'>
-              She established many relationships in the magazine, media and entertainment landscape and quickly learned the power that celebrities have to influence consumers. Rachael gets products into the hands of these celebrities, managers, agents and VIPS through her relationships and access to various tastemakers in film, music, tv, health and wellness experts and the overall entertainment industry- and in turn, increases her clients brand awareness while creating lasting impressions. Her work has been featured on CNN, Food & Wine, Money Magazine, ESSENCE, Harper's Bazaar, People Magazine, Fortune Magazine, TIME, Politico, KTLA, Extra! People Style Watch, and more.
-            </p>
-          </div>
+          <p className='intro-text'>
+            She established many relationships in the magazine, media and entertainment landscape and quickly learned the power that celebrities have to influence consumers. Rachael gets products into the hands of these celebrities, managers, agents and VIPS through her relationships and access to various tastemakers in film, music, tv, health and wellness experts and the overall entertainment industry- and in turn, increases her clients brand awareness while creating lasting impressions. Her work has been featured on CNN, Food & Wine, Money Magazine, ESSENCE, Harper's Bazaar, People Magazine, Fortune Magazine, TIME, Politico, KTLA, Extra! People Style Watch, and more.
+          </p>
         </div>
       </div>
 

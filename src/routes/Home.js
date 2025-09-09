@@ -32,7 +32,7 @@ const Home = () => {
           }
         </div> */}
         <h1 className='bold'>CLIENTS</h1>
-        <p>Gift Bags By Rachael is a trusted industry leader specializing in events, marketing, consulting, high profile brand and product placement, sponsorship opportunities, entertainment marketing, strategic partnerships, media exposure and more.</p>
+        <p className='intro-text'>Gift Bags By Rachael is a trusted industry leader specializing in events, marketing, consulting, high profile brand and product placement, sponsorship opportunities, entertainment marketing, strategic partnerships, media exposure and more.</p>
         <div className='scroll-container'>
           <ClientsSilder/>
         </div>
@@ -44,11 +44,9 @@ const Home = () => {
       <div className='featured-events-section'>
         <div className='section-container'>
           <h2 className='section-title'>FEATURED EVENTS</h2>
-          <div className='events-intro'>
-            <p className='intro-text' style={{padding: '0 4rem'}}>
-              Featuring exclusive behind-the-scenes moments from our most prestigious celebrity gifting events and red carpet experiences.
-            </p>
-          </div>
+          <p className='events-intro intro-text'>
+            Featuring exclusive behind-the-scenes moments from our most prestigious celebrity gifting events and red carpet experiences.
+          </p>
           <div className='events-grid'>
             <div className='event-card'>
               <div className='event-image-container'>

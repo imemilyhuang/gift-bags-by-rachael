@@ -30,7 +30,8 @@
 
 /* Events Section */
 .events-section {
-    padding: 3rem 2rem;
+    padding: 2rem;
+    padding-top: 0;
     background: white;
 }
 
@@ -221,10 +222,6 @@
         font-size: 1.5rem;
     }
     
-    .event-card {
-        margin-left: 0.5rem;
-    }
-    
     .event-content {
         flex-direction: column;
         text-align: center;
@@ -252,7 +249,7 @@
 }
 
 @media (max-width: 480px) {
-    .hero-section, .events-section, .clients-section {
+    .events-section, .clients-section {
         padding: 2rem 1rem;
     }
     
@@ -282,10 +279,6 @@
     
     .month-title {
         font-size: 1.3rem;
-    }
-    
-    .event-card {
-        margin-left: 0.25rem;
     }
     
     .event-content {

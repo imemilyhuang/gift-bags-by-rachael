@@ -92,47 +92,42 @@ const Press = () => {
     <div className='minHeight100'>
       <div className='hero-section'>
         <h2 className='pagetitle'>PRESS</h2>
+        {/* <p className='intro-text'>
+          Highlights from major media outlets covering Gift Bags by Rachael's prestigious events and celebrity gifting experiences
+        </p> */}
       </div>
-
-      <div className='featured-coverage-section'>
-        <div className='section-container'>
-          <h2 className='section-title'>FEATURED COVERAGE</h2>
-          <div className='coverage-intro'>
-            <p className='intro-text'>
-              Highlights from major media outlets covering Gift Bags by Rachael's prestigious events and celebrity gifting experiences
-            </p>
-          </div>
-          <div className='coverage-content'>
-            <div className='coverage-description'>
-              <div className='description-card'>
-                <h4 className='description-title'>Industry Recognition</h4>
-                <p className='description-text'>
-                  Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, 
-                  SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential.
-                </p>
-              </div>
-              <div className='description-card'>
-                <h4 className='description-title'>Celebrity Connections</h4>
-                <p className='description-text'>
-                  From Oscar Week at the Four Seasons to the TIME 100 Gala, her #giftbagsbyRachael deliver curated luxury, 
-                  connecting A-list talent with premium brands at entertainment's most prestigious events.
-                </p>
-              </div>
+      
+      <div className='featured-coverage-section section-container'>
+        <div className='coverage-content'>
+          <div className='coverage-description'>
+            <div className='description-card'>
+              <h4 className='description-title'>Industry Recognition</h4>
+              <p className='description-text'>
+                Rachael's luxury gift bags have been featured at top events like the Essence Black Women in Hollywood Awards, 
+                SAG Awards, and Grammys, with press coverage in People, Fortune, and LA Confidential.
+              </p>
             </div>
-            <div className='video-container'>
-              <div className='video-wrapper'>
-                <h4 className='video-title'>Featured Interview</h4>
-                <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
-                </p>
-                <iframe 
-                  src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true&width=500" 
-                  width="500" height="281" 
-                  style={{border:'none', overflow:'hidden'}} 
-                  allowFullScreen={true} 
-                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                  className='facebook-video'
-                ></iframe>
-              </div>
+            <div className='description-card'>
+              <h4 className='description-title'>Celebrity Connections</h4>
+              <p className='description-text'>
+                From Oscar Week at the Four Seasons to the TIME 100 Gala, her #giftbagsbyRachael deliver curated luxury, 
+                connecting A-list talent with premium brands at entertainment's most prestigious events.
+              </p>
+            </div>
+          </div>
+          <div className='video-container'>
+            <div className='video-wrapper'>
+              <h4 className='video-title'>Featured Interview</h4>
+              <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
+              </p>
+              <iframe 
+                src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true&width=500" 
+                width="500" height="281" 
+                style={{border:'none', overflow:'hidden'}} 
+                allowFullScreen={true} 
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                className='facebook-video'
+              ></iframe>
             </div>
           </div>
         </div>

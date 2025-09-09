@@ -31,27 +31,20 @@
     aspect-ratio: 6/4;
     object-fit: cover;
 }
-.red {
-    background-color: rgb(246, 178, 238);
-}
-.blue {
-    background-color: rgb(152, 235, 235);
-}
-.green {
-    background-color: rgb(142, 240, 142);
-}
 
 .imgCaption {
-    left: 0;
+    position: absolute;
     bottom: 0;
     width: 100%;
     height: auto;
-    min-height: 4rem;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 3;
 
     display: flex;
     align-items: center;
     justify-content: center;
-    color: black;
+    color: white;
     text-align: center;
 }
 
@@ -273,7 +266,8 @@
 
 /* Featured Coverage Section */
 .featured-coverage-section {
-    padding: 4rem 2rem;
+    padding: 0 2rem;
+    padding-bottom: 4rem;
     background: white;
 }
 
@@ -340,9 +334,6 @@
 .carousel-container {
     background: #f8f9fa;
     padding: 0.5rem;
-}
-
-.featured-carousel {
 }
 
 .carousel-image {
@@ -816,7 +807,7 @@
 }
 
 @media (max-width: 480px) {
-    .hero-section, .featured-coverage-section, .press-articles-section, .social-media-section {
+    .featured-coverage-section, .press-articles-section, .social-media-section {
         padding: 2rem 1rem;
     }
     

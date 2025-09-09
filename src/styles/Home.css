@@ -17,7 +17,7 @@
     grid-template-columns: 1fr 1.75fr 1fr;
     grid-template-rows: 1fr;
     place-items: center;
-    gap: 1rem;
+    gap: 2rem;
     width: 100%;
 }
 
@@ -46,9 +46,7 @@
 @media (max-width: 768px) {
     .hero-images {
         grid-template-columns: 1fr 1fr;
-        /* grid-template-rows: 250px 200px; */
         max-width: 100%;
-        gap: 0.75rem;
     }
     
     .portrait-1 {
@@ -71,7 +69,11 @@
     .hero-images {
         grid-template-columns: 1fr;
         grid-template-rows: 1fr;
-        gap: 0.5rem;
+        gap: 1rem;
+    }
+
+    .event-grid {
+        gap: 1rem;
     }
 
     .hero-image {
@@ -144,21 +146,53 @@
 }
 
 .events-grid {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     justify-content: center;
     align-items: center;
     gap: 2rem;
     margin-bottom: 3rem;
+    max-width: var(--maxWidth);
+
+    @media (max-width: 1000px) {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+
+        :first-child {
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+        :nth-child(2) {
+            grid-column-start: 3;
+            grid-column-end: 5;
+        }
+        :last-child {
+            grid-column-start: 1;
+            grid-column-end: 5;
+        }
+    }
+
+    @media (max-width: 550px) {
+        grid-template-columns: 1fr;
+        :first-child {
+            grid-column-start: 1;
+            grid-column-end: 2;
+        }
+        :nth-child(2) {
+            grid-column-start: 1;
+            grid-column-end: 2;
+        }
+        :last-child {
+            grid-column-start: 1;
+            grid-column-end: 2;
+        }
+    }
 }
 
 .event-card {
     background: white;
     overflow: hidden;
     position: relative;
-    flex: 0 1 350px;
     min-width: 300px;
-    max-width: 400px;
 }
 
 .event-image-container {
@@ -174,10 +208,6 @@
     transition: all 0.3s ease;
 }
 
-/* .event-card:hover .event-image {
-    transform: scale(1.05);
-} */
-
 .event-overlay-home {
     position: absolute;
     bottom: 0;
@@ -190,10 +220,6 @@
     transition: transform 0.3s ease;
     z-index: 10;
 }
-
-/* .event-card:hover .event-overlay-home {
-    transform: translateY(0px);
-} */
 
 .event-title-home {
     font-size: 1.4rem;
@@ -265,6 +291,10 @@
     width: var(--maxWidth);
     max-width: 100%;
     padding: 1rem 2rem;
+
+    @media (max-width: 800px) {
+        flex-direction: column;
+    }
 }
 
 .social-buttons {
@@ -273,6 +303,10 @@
     gap: 10px;
     justify-content: center;
     align-items: center;
+
+    @media (max-width: 800px) {
+        flex-direction: column;
+    }
 }
 
 /* Legacy styles to preserve - keeping these for any remaining elements */
@@ -384,10 +418,6 @@
         max-width: 100%;
     }
     
-    .event-image-container {
-        height: 250px;
-    }
-    
     .tiktok-description {
         padding: 1.5rem;
     }
@@ -396,6 +426,10 @@
 @media (max-width: 480px) {
     .featured-events-section, .social-media-section {
         padding: 2rem 1rem;
+    }
+
+    .events-intro {
+        margin-bottom: 1rem;
     }
     
     .section-title {

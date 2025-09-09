@@ -8,7 +8,7 @@
 
 /* Featured Section */
 .featured-section {
-    padding: 4rem 2rem;
+    padding: 3rem 2rem;
     background: #f8f9fa;
 }
 
@@ -110,7 +110,7 @@
 }
 
 @media (max-width: 480px) {
-    .hero-section, .featured-section, .gallery-grid-section {
+    .featured-section, .gallery-grid-section {
         padding: 2rem 1rem;
     }
     

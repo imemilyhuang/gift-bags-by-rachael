@@ -116,7 +116,8 @@ p.small {
 }
 
 .minHeight100 {
-    min-height: 100vh;
+    min-height: calc(100vh - 232px);
+    /* 232px is size of footer */
 }
 
 .marginBottom1 {
@@ -165,17 +166,13 @@ p.small {
     cursor: pointer;
 }
 
-/* ===== CONSOLIDATED COMMON STYLES ===== */
-
-/* Page Layout */
-.page-container {
-    min-height: 100vh;
-}
-
 /* Hero Sections */
 .hero-section {
-    padding: 4rem 2rem;
+    padding: 4rem 2rem 2rem 2rem;
     text-align: center;
+    @media (max-width: 480px) {
+        padding: 3rem 1rem 1rem 1rem;
+    }
 }
 
 .pagetitle {
@@ -184,11 +181,6 @@ p.small {
     color: #333;
     margin: 4rem 0;
     letter-spacing: 2px;
-}
-
-.hero-content {
-    max-width: 900px;
-    margin: 0 auto;
 }
 
 .hero-text {
@@ -230,9 +222,16 @@ p.small {
 .intro-text {
     line-height: 1.7;
     color: #555;
-    max-width: 800px;
+    max-width: var(--maxWidth);
     margin: 0 auto;
     font-weight: 300;
+    padding: 0 4rem;
+    @media (max-width: 800px) {
+        padding: 0 2rem;
+    }
+    @media (max-width: 480px) {
+        padding: 0 1rem;
+    }
 }
 
 /* Statistics */
@@ -371,6 +370,7 @@ p.small {
 /* Responsive Design for Common Elements */
 @media (max-width: 768px) {
     .pagetitle {
+        margin: 3rem 0;
         font-size: 2.5rem;
     }
     
@@ -410,6 +410,7 @@ p.small {
 
 @media (max-width: 480px) {
     .pagetitle {
+        margin: 2rem 0;
         font-size: 2rem;
     }
     

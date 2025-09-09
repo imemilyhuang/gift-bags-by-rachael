@@ -3,6 +3,8 @@
     grid-template-columns: 1fr 1.5fr;
     gap: 4rem;
     align-items: center;
+    max-width: calc(var(--maxWidth) * 0.9);
+    margin: 0 auto;
 }
 
 .hero-image-container {
@@ -15,6 +17,7 @@
     height: 500px;
     object-fit: cover;
     display: block;
+    object-position: top;
 }
 
 .hero-overlay {
@@ -41,21 +44,10 @@
 }
 
 .hero-extended-section {
-    margin-top: 3rem;
-    padding-top: 3rem;
-}
-
-.hero-extended-content {
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.hero-extended-content .hero-description {
-    font-size: 1.1rem;
-    line-height: 1.8;
-    color: #555;
-    margin: 0;
+    padding: 3rem 0;
+    max-width: calc(var(--maxWidth) * 0.9);
+    align-self: center;
+    justify-self: center;
 }
 
 /* Stats Section */
@@ -188,7 +180,7 @@
 }
 
 .wash-u-honor {
-    max-width: 1000px;
+    max-width: calc(var(--maxWidth) * 0.9);
     margin: 0 auto;
 }
 
@@ -200,6 +192,13 @@
     padding: 3rem;
 
     align-items: center;
+
+    @media (max-width: 868px) {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+        text-align: center;
+    }
 }
 
 .honor-image {
@@ -210,8 +209,18 @@
 
 .honor-image img {
     height: 400px;
-    max-width: 300px;
+    max-width: 400px;
     object-fit: cover;
+
+    @media (max-width: 968px) {
+        max-width: 300px;
+    }
+
+    @media (max-width: 868px) {
+        max-width: 100%;
+        width: 100%;
+        object-position: top;
+    }
 }
 
 .honor-text {
@@ -259,9 +268,6 @@
     .hero-extended-section {
         margin-top: 2rem;
         padding-top: 2rem;
-    }
-    
-    .hero-extended-content {
         text-align: left;
         padding: 0 1rem;
     }
@@ -279,13 +285,6 @@
         gap: 1rem;
     }
     
-    .honor-content {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-        padding: 2rem;
-        text-align: center;
-    }
-    
     .honor-title {
         font-size: 1.4rem;
     }
@@ -296,12 +295,8 @@
 }
 
 @media (max-width: 480px) {
-    .hero-section, .honors-section, .stats-section {
+    .honors-section, .stats-section {
         padding: 2rem 1rem;
-    }
-    
-    .hero-subtitle {
-        font-size: 1.2rem;
     }
     
     .hero-description {
