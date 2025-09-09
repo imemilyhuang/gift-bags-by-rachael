@@ -1,7 +1,7 @@
 .contact-info-grid {
     display: grid;
     grid-template-columns: 0.8fr 1fr;
-    margin: 0 auto;
+    margin: 0 auto 6rem auto;
 }
 
 .contact-grid {
