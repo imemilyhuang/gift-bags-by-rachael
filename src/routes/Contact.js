@@ -32,7 +32,7 @@ const Contact = () => {
                 </a>
               </div>
             </div>
-            <p className='contact-note'>
+            <p className='intro-text contact-note'>
               If you have a product you would like considered for inclusion in an upcoming event, or if you have an upcoming red carpet that is in need of my services, please feel free to get in touch!
             </p>
           </div>

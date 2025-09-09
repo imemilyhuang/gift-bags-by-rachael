@@ -45,10 +45,14 @@
 }
 
 .contact-details {
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
     @media (max-width: 480px) {
         margin-bottom: 0;
     }
+}
+
+.contact-note {
+    padding: 0;
 }
 
 .contact-item {
