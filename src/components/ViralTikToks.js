@@ -25,12 +25,12 @@ const ViralTikToks = () => {
     return (
         <>
         <div className='tiktok-content-wrapper'>
-            <iframe
+            <iframe title='TikTok Video 1'
                 src="https://www.tiktok.com/embed/7194497308183088427"
                 style={videoStyle}
                 allow="encrypted-media"
             ></iframe>
-            <iframe
+            <iframe title='TikTok Video 2'
                 src="https://www.tiktok.com/embed/7079113621690731819"
                 style={videoStyle}
                 allow="encrypted-media"
@@ -40,12 +40,12 @@ const ViralTikToks = () => {
             <blockquote 
                 className="instagram-media" 
                 data-instgrm-captioned 
-                data-instgrm-permalink="https://www.instagram.com/reel/C2ssKfvSZ5e/?utm_source=ig_embed&amp;utm_campaign=loading" 
+                data-instgrm-permalink="https://www.instagram.com/reel/DRf7La7ks1S/?utm_source=ig_embed&amp;utm_campaign=loading" 
                 data-instgrm-version="14" 
                 style={videoStyle}
             >
                 <div style={{padding:'16px'}}> 
-                    <a href="https://www.instagram.com/reel/C2ssKfvSZ5e/?utm_source=ig_embed&amp;utm_campaign=loading" style={{ background:'#FFFFFF', lineHeight:0, padding:'0 0', textAlign:'center', textDecoration:'none', width:'100%'}} target="_blank" rel="noopener noreferrer"> 
+                    <a href="https://www.instagram.com/reel/DRf7La7ks1S/?utm_source=ig_embed&amp;utm_campaign=loading" style={{ background:'#FFFFFF', lineHeight:0, padding:'0 0', textAlign:'center', textDecoration:'none', width:'100%'}} target="_blank" rel="noopener noreferrer"> 
                         <div style={{ display: 'flex', flexDirection: 'row', alignItems: 'center'}}> 
                             <div style={{backgroundColor: '#F4F4F4', borderRadius: '50%', flexGrow: 0, height: '40px', marginRight: '14px', width: '40px'}}></div> 
                             <div style={{display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'center'}}> 
@@ -91,7 +91,7 @@ const ViralTikToks = () => {
                         </div>
                     </a>
                     <p style={{ color:'#c9c8cd', fontFamily:'Arial,sans-serif', fontSize:'14px', lineHeight:'17px', marginBottom:0, marginTop:'8px', overflow:'hidden', padding:'8px 0 7px', textAlign:'center', textOverflow:'ellipsis', whiteSpace:'nowrap'}}>
-                        <a href="https://www.instagram.com/reel/C2ssKfvSZ5e/?utm_source=ig_embed&amp;utm_campaign=loading" style={{ color:'#c9c8cd', fontFamily:'Arial,sans-serif', fontSize:'14px', fontStyle:'normal', fontWeight:'normal', lineHeight:'17px', textDecoration:'none'}} target="_blank" rel="noopener noreferrer">A post shared by Gift Bags By Rachael (@giftbagsbyrachael)</a>
+                        <a href="https://www.instagram.com/reel/DRf7La7ks1S/?utm_source=ig_embed&amp;utm_campaign=loading" style={{ color:'#c9c8cd', fontFamily:'Arial,sans-serif', fontSize:'14px', fontStyle:'normal', fontWeight:'normal', lineHeight:'17px', textDecoration:'none'}} target="_blank" rel="noopener noreferrer">A post shared by Gift Bags By Rachael (@giftbagsbyrachael)</a>
                     </p>
                 </div>
             </blockquote>
