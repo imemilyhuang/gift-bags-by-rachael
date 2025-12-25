@@ -192,7 +192,7 @@ p.small {
     font-size: 1.8rem;
     color: var(--yellow-highlight-color);
     font-weight: 500;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -385,6 +385,11 @@ p.small {
     .hero-subtitle {
         font-size: 1.4rem;
     }
+
+    .founder-title {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
     
     .stats-container {
         flex-direction: column;
@@ -420,6 +425,11 @@ p.small {
     
     .hero-subtitle {
         font-size: 1.2rem;
+    }
+
+    .founder-title {
+        font-size: 1rem;
+        margin-bottom: 1rem;
     }
     
     .hero-description {

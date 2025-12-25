@@ -26,10 +26,6 @@ const Events = () => {
         title: "Atlanta Falcons Roster Party and WAGs Luncheon",
         description: "Gift bags for the Atlanta Falcons' roster party and wives and girlfriends (WAGs)"
       },
-      {
-        title: "Dancing with the Stars Premiere",
-        description: "Gift bags for the premiere of Dancing with the Stars"
-      },
     ],
     'OCTOBER': [
       {
@@ -43,11 +39,27 @@ const Events = () => {
         link: 'https://www.femelosangeles.com/'
       },
     ],
+    'NOVEMBER': [
+      {
+        title: "Latin GRAMMY Awards®",
+        description: "The Official Backstage Presenter & Performer Gift Lounge for the Latin GRAMMY Awards®",
+        link: 'https://www.latingrammy.com/en/awards/26th-annual-latin-grammy-awards-2025'
+      },
+    ],
     'DECEMBER': [
       {
         title: "Dancing with the Stars Finalists",
         description: "Gift bags going to the finalists on Dancing with the Stars"
-      }
+      },
+      {
+        title: "Denver Nuggets WAGS",
+        description: "Gift bags for the Denver Nuggets' wives and girlfriends (WAGs)"
+      },
+      {
+        title: "The Wrap Power Women Summit",
+        description: "Gift bags for a gathering of women in the entertainment industry, sharing insights and experiences",
+        link: 'https://powerwomensummit2025.splashthat.com/'
+      },
     ]
   }
 
@@ -60,7 +72,12 @@ const Events = () => {
       {
         title: "On Location's Super Bowl Gift Lounge",
         description: "Official hospitality partner of the NFL gift experience"
-      }
+      },
+      {
+        title: "Mraz Foundation DREAM Event",
+        description: "Gift bags for Jason Mraz Foundation's community concert event",
+        link: 'https://artcenter.org/event/jmf_dream1/'
+      },
     ],
     'MARCH': [
       {
