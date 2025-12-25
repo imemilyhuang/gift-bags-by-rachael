@@ -54,7 +54,7 @@ const Events = () => {
   const events2026 = {
     'FEBRUARY': [
       {
-        title: "Official GRAMMYs® Awards Gift Bag",
+        title: "Official GRAMMY Awards® Gift Bag",
         description: "Gift bag and lounge for music's biggest night"
       },
       {
@@ -63,10 +63,6 @@ const Events = () => {
       }
     ],
     'MARCH': [
-      {
-        title: "Oscar Nominees Gift Bag",
-        description: "Gift bags going to the top Oscar nominees"
-      },
       {
         title: "Everyone Wins Gift Bag",
         description: "Independent gift bag going to the top 25 Oscar nominees"
@@ -81,7 +77,7 @@ const Events = () => {
     ],
     'NOVEMBER': [
       {
-        title: "Latin GRAMMYs® Official Talent Gift Lounge",
+        title: "Latin GRAMMY Awards® Official Talent Gift Lounge",
         description: "The Official Backstage Presenter & Performer Gift Lounge for the Latin GRAMMY Awards®"
       }
     ]
@@ -116,6 +112,12 @@ const Events = () => {
                           <div className='calendar-event-details'>
                             <h4 className='calendar-event-title'>{event.title}</h4>
                             <p className='calendar-event-description'>{event.description}</p>
+                            {
+                              event.link &&
+                              <div className='calendar-event-description-link'>
+                                <a target="_blank" rel="noopener noreferrer" href={event.link}>Learn more</a>
+                              </div>
+                            }
                           </div>
                         </div>
                         <div className='calendar-event-overlay'></div>

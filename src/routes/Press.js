@@ -7,6 +7,9 @@ import HorizontalScroller from '../components/press/HorizontalScroller';
 // import InstagramWidget from '../components/InstagramWidget';
 // import PressArticle from '../components/press/PressArticle';
 
+const NY_POST_ARTICLE_URL = "https://nypost.com/2024/02/02/entertainment/grammys-2024-inside-the-insanely-exclusive-pop-star-gift-bag/";
+const NY_POST_ARTICLE_IMAGE = "https://nypost.com/wp-content/uploads/sites/2/2024/02/grammy-gift-bag-everybody-gets-75836803.jpg?resize=2048,1536&quality=75&strip=all";
+
 const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
@@ -117,16 +120,29 @@ const Press = () => {
           </div>
           <div className='video-container'>
             <div className='video-wrapper'>
-              <h4 className='video-title'>Featured Interview</h4>
-              <p className='video-description'>Watch Jessica Abo's interview with Rachael about her celebrity gifting company and major event brand integrations.
-              </p>
-              <iframe title='Interview with Jessica Abo'
-                src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgiftbagsbyrachael%2Fposts%2Fpfbid02Sp5ZSpFRQuj9YXspVoycGJSqqrCaM5MM9CTsVgUqBsWvjz8uqjd1WXcwykm8TUSql&show_text=true" 
-                style={{border:'none', overflow:'hidden', aspectRatio: '4/2.25', height: 'min-content', minHeight: "100px"}} 
-                allowFullScreen={true} 
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                className='facebook-video'
-              ></iframe>
+              <h4 className='description-title'>Featured Coverage</h4>
+              <a 
+                href={NY_POST_ARTICLE_URL}
+                target="_blank" 
+                rel="noopener noreferrer"
+                className='article-preview-card'
+              >
+                <div className='article-preview-image-container'>
+                  <LazyLoadImage
+                    src={NY_POST_ARTICLE_IMAGE}
+                    alt="Grammys 2024 gift bag article"
+                    className='article-preview-image'
+                  />
+                </div>
+                <div className='article-content'>
+                  <div className='article-source'>NEW YORK POST</div>
+                  <h5 className='article-title'>Pop-superstar swag: Inside the exclusive Grammys 2024 gift bag</h5>
+                  <p className='article-date'>February 2, 2024</p>
+                  <div className='article-preview-link'>
+                    Read Full Article →
+                  </div>
+                </div>
+              </a>
             </div>
           </div>
         </div>
@@ -277,7 +293,7 @@ const Press = () => {
                   <h4 className='stat-big-label'>FOLLOWERS</h4>
                 </div>
                 <div className='stat-box'>
-                  <h1 className='stat-big-number'>911K</h1>
+                  <h1 className='stat-big-number'>914K</h1>
                   <h4 className='stat-big-label'>LIKES</h4>
                 </div>
               </div>
