@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback } from 'react'
 import '../styles/Press.css'
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 import pressData from '../components/press/pressData';
-import { useNavigate } from 'react-router-dom';
 import HorizontalScroller from '../components/press/HorizontalScroller';
 // import InstagramWidget from '../components/InstagramWidget';
 // import PressArticle from '../components/press/PressArticle';
@@ -14,10 +13,8 @@ const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
 
-  const navigate = useNavigate()
-
   const navToPage = data => {
-    navigate('view', {state: {data:data}})
+    window.open(data.originalUrl, "_blank")
   }
 
   const openFullscreen = (data) => {
@@ -166,11 +163,10 @@ const Press = () => {
                       <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
                         <div className='article-image-container'>
                           <LazyLoadImage
-                            className='article-image' 
+                            className='article-image article-image-long'
                             src={data.img} 
                             alt={data.title}
                           />
-                          {/* <img className='article-image' src={data.img} alt={data.title}/> */}
                           <div className='article-overlay'>
                             <span className='read-more-text'>Read Full Article</span>
                           </div>
@@ -182,15 +178,19 @@ const Press = () => {
                           <p className='article-summary'>{data.summary}</p>
                         </div>
                       </button> :
-
-                      <div key={data.id} className='article-card article-card-short' onClick={() => openFullscreen(data)}>
+                      <div key={data.id} className='article-card article-card-short' onClick={() => data.type !== 'mixed' && openFullscreen(data)}>
                         <div className='article-image-container'>
                           <img className='article-image article-image-short' src={Array.isArray(data.img) ? data.img[0] : data.img} alt={data.title}/>
                           <div className='article-overlay'>
-                            <span className='view-image-text'>View Image</span>
+                            <button className='view-image-text' onClick={() => openFullscreen(data)}>View Image</button>
+                            {
+                              data.type === 'mixed' &&
+                              <button className='read-more-text' onClick={() => navToPage(data)}>Read Full Article</button>
+                            }
                           </div>
                         </div>
                         <div className='article-content'>
+                          { data.source && <div className='article-source'>{data.source}</div> }
                           <h4 className='article-title'>{data.title}</h4>
                           <p className='article-date'>{data.date}</p>
                           <p className='article-summary'>{data.summary}</p>
