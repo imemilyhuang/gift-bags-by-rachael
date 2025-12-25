@@ -13,9 +13,10 @@ const About = () => {
             <div className='hero-overlay'></div>
           </div>
           <div className='about-hero-text'>
-            <h3 className='about-hero-subtitle hero-subtitle'>Premier Brand Connector</h3>
+            <h3 className='hero-subtitle'>Founder & CGO</h3>
+            <p className='founder-title'>Chief Gifting Officer</p>
             <p className='intro-text'>
-              Gift Bags by Rachael is a brand connector and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, GRAMMYs, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
+              Gift Bags by Rachael is a premier brand connector and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, GRAMMYs, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
             </p>
             <div className='cta-section'>
               <Link className='about-cta-button btn-primary' to="/contact">Contact Rachael</Link>
