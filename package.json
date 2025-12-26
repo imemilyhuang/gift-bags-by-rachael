@@ -10,6 +10,7 @@
     "cra-template": "1.2.0",
     "lucide-react": "^0.539.0",
     "motion": "^12.23.12",
+    "papaparse": "^5.5.3",
     "react": "^19.0.0",
     "react-bootstrap": "^2.10.7",
     "react-dom": "^19.0.0",

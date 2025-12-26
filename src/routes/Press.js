@@ -3,15 +3,89 @@ import '../styles/Press.css'
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 import pressData from '../components/press/pressData';
 import HorizontalScroller from '../components/press/HorizontalScroller';
+import Papa from 'papaparse';
 // import InstagramWidget from '../components/InstagramWidget';
 // import PressArticle from '../components/press/PressArticle';
 
 const NY_POST_ARTICLE_URL = "https://nypost.com/2024/02/02/entertainment/grammys-2024-inside-the-insanely-exclusive-pop-star-gift-bag/";
 const NY_POST_ARTICLE_IMAGE = "https://nypost.com/wp-content/uploads/sites/2/2024/02/grammy-gift-bag-everybody-gets-75836803.jpg?resize=2048,1536&quality=75&strip=all";
 
+// CSV to JavaScript data converter using PapaParse
+const convertCsvToPressData = async () => {
+  try {
+    const response = await fetch('/pressData.csv')
+    const csvText = await response.text()
+    
+    return new Promise((resolve, reject) => {
+      Papa.parse(csvText, {
+        header: true,
+        skipEmptyLines: true,
+        transformHeader: (header) => header.trim(),
+        transform: (value, field) => {
+          // Trim values
+          return value.trim()
+        },
+        complete: (results) => {
+          const pressData = results.data.map(row => {
+            const convertedRow = {}
+            
+            // Convert id to number
+            if (row.id) {
+              convertedRow.id = parseInt(row.id, 10)
+            }
+            
+            // Convert title, date, summary (keep as strings)
+            if (row.title) convertedRow.title = row.title
+            if (row.date) convertedRow.date = row.date
+            if (row.summary) convertedRow.summary = row.summary
+            
+            // Convert source, originalUrl (optional fields)
+            if (row.source) convertedRow.source = row.source
+            if (row.originalUrl) convertedRow.originalUrl = row.originalUrl
+            
+            // Convert type
+            if (row.type) convertedRow.type = row.type
+            
+            // Convert img - handle pipe-separated multiple images
+            if (row.img) {
+              if (row.img.includes(' | ')) {
+                convertedRow.img = row.img.split(' | ').map(img => img.trim()).filter(img => img !== '')
+              } else {
+                convertedRow.img = row.img
+              }
+            }
+            
+            return convertedRow
+          }).filter(row => row.id !== undefined) // Remove rows without id
+          
+          resolve(pressData)
+        },
+        error: (error) => {
+          reject(error)
+        }
+      })
+    })
+  } catch (error) {
+    console.error('Error converting CSV to press data:', error)
+    return []
+  }
+}
+
 const Press = () => {
   const [fullscreenImage, setFullscreenImage] = useState(null)
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
+  const [csvPressData, setCsvPressData] = useState(null)
+
+  // Convert CSV on component mount
+  useEffect(() => {
+    convertCsvToPressData().then(data => {
+      setCsvPressData(data)
+      console.log('Converted press data from CSV:', data)
+    })
+  }, [])
+
+  // Use CSV data if available, otherwise fall back to imported pressData
+  const displayData = csvPressData || pressData
 
   const navToPage = data => {
     window.open(data.originalUrl, "_blank")
@@ -158,7 +232,7 @@ const Press = () => {
               content={
                 <div className='articles-grid'>
                   {
-                    pressData.map(data =>
+                    displayData.map(data =>
                       data.type==="long" ?
                       <button key={data.id} className='article-card article-card-long' onClick={() => navToPage(data)}>
                         <div className='article-image-container'>
@@ -182,7 +256,7 @@ const Press = () => {
                         <div className='article-image-container'>
                           <img className='article-image article-image-short' src={Array.isArray(data.img) ? data.img[0] : data.img} alt={data.title}/>
                           <div className='article-overlay'>
-                            <button className='view-image-text' onClick={() => openFullscreen(data)}>View Image</button>
+                            <button className='view-image-text' onClick={() => openFullscreen(data)}>View Image{Array.isArray(data.img) && data.img.length > 1 ? 's' : ''}</button>
                             {
                               data.type === 'mixed' &&
                               <button className='read-more-text' onClick={() => navToPage(data)}>Read Full Article</button>
@@ -190,7 +264,7 @@ const Press = () => {
                           </div>
                         </div>
                         <div className='article-content'>
-                          { data.source && <div className='article-source'>{data.source}</div> }
+                          { data.source && data.source !== '' && <div className='article-source'>{data.source}</div> }
                           <h4 className='article-title'>{data.title}</h4>
                           <p className='article-date'>{data.date}</p>
                           <p className='article-summary'>{data.summary}</p>
