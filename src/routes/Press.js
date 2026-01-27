@@ -200,14 +200,14 @@ const Press = () => {
               >
                 <div className='article-preview-image-container'>
                   <LazyLoadImage
-                    src={NY_POST_ARTICLE_IMAGE}
+                    src={"/pressImgs/ny-post-headline.png"}
                     alt="Grammys 2024 gift bag article"
                     className='article-preview-image'
                   />
                 </div>
                 <div className='article-content'>
-                  <div className='article-source'>NEW YORK POST</div>
-                  <h5 className='article-title'>Pop-superstar swag: Inside the exclusive Grammys 2024 gift bag</h5>
+                  <img src={"/pressImgs/ny-post-logo.png"} alt="New York Post Logo" className='article-preview-source-logo' />
+                  <h5 className='article-title'>Pop-superstar swag: Inside the exclusive <br/>Grammys 2024 gift bag</h5>
                   <p className='article-date'>February 2, 2024</p>
                   <div className='article-preview-link'>
                     Read Full Article →
