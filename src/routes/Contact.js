@@ -11,6 +11,7 @@ const Contact = () => {
         <img
           className='contact-img'
           src='/contact/superbowl.jpg'
+          alt="Super Bowl event"
         />
         <div className='contact-info-grid'>
           <div className='cta-card'>

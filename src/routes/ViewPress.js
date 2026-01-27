@@ -1,5 +1,4 @@
 import React from 'react'
-import pressData from '../components/press/pressData'
 import { useLocation } from 'react-router-dom'
 import PressArticle from '../components/press/PressArticle'
 

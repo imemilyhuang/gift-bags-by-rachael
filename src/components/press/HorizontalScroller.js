@@ -29,7 +29,7 @@ const HorizontalScroller = ({content}) => {
     return () => el.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const { height, width } = useWindowDimensions()
+  const { width } = useWindowDimensions()
 
   return (
     <div style={{ position: "relative", width: "100%", margin: "0 auto" }}>
