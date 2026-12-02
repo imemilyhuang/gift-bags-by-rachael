@@ -3,7 +3,7 @@ import "./ImageCard.css"
 import "../../styles/Press.css"
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 
-const ImageCard = ({ imageName, source, scrollPosition }) => {
+const ImageCard = ({ imageName, caption, source, scrollPosition }) => {
   const [isFullScreen, setIsFullScreen] = useState(false)
 
   const toggleFullScreen = () => {
@@ -12,7 +12,7 @@ const ImageCard = ({ imageName, source, scrollPosition }) => {
 
   const lastDotIndex = imageName.lastIndexOf('.');
 
-  const processedImageName = imageName.substring(0, lastDotIndex).replaceAll("_", " ")
+  const processedImageName = caption || imageName.substring(0, lastDotIndex).replaceAll("_", " ")
 
   return (
     <>

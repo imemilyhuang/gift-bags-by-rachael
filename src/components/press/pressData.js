@@ -1,5 +1,55 @@
 const pressData = [
   {
+    id: 49,
+    title: "What’s Inside the 2026 Emmys Gift Bags? A Look at $14,000 Worth of Luxurious Items Nominees Take Home",
+    date: "September 14, 2026",
+    source: "People",
+    type: 'long',
+    img: "/pressImgs/people-emmys-2026.jpg",
+    summary: "“Celebrities are just like us. They love free s---, too,” says Rachael Cosgrove, who works to put together the Emmys swag, in People’s look inside the 78th Emmy Awards gift bags and Giving Suite.",
+    originalUrl: "https://people.com/inside-the-2026-emmys-gift-bags-12120549"
+  },
+  {
+    id: 48,
+    title: "Inside the 2026 Emmys Giving Suite: The Wild, Luxe and Unexpected Gifts Stars Get Backstage",
+    date: "September 12, 2026",
+    source: "ALT 98.7 (iHeart)",
+    type: 'long',
+    img: "/pressImgs/alt987-emmys-giving-suite-2026.jpg",
+    summary: "The Official Emmys® Giving Suite supports the Television Academy Foundation, which helps foster the next generation of television professionals.",
+    originalUrl: "https://alt987fm.iheart.com/featured/la-local-news/content/2026-09-12-inside-the-2026-emmys-giving-suite-the-wild-luxe-and-unexpected-gifts-stars-get-backstage/"
+  },
+  {
+    id: 47,
+    title: "Inside the 2026 Emmys gift bags, from smart rings and supplements to luxe hand cream",
+    date: "September 1, 2026",
+    source: "Page Six",
+    type: 'long',
+    img: "/pressImgs/page-six-emmys-2026.jpg",
+    summary: "Hollywood’s biggest television stars are getting more than a gold statuette this year.",
+    originalUrl: "https://pagesix.com/2026/09/01/style/inside-the-2026-emmys-gift-bags-see-what-swag-stars-are-getting/"
+  },
+  {
+    id: 46,
+    title: "Inside Grammys $30K swag bag featuring high-end treatments and dental makeovers",
+    date: "January 28, 2026",
+    source: "The U.S. Sun",
+    type: 'long',
+    img: "/pressImgs/the-sun-grammys-2026.jpg",
+    summary: "Stars who were celebrated on music’s biggest night went home with much more than a golden trophy, as this year’s Grammys swag bag offers the ultimate mix of luxury.",
+    originalUrl: "https://www.the-sun.com/entertainment/15853918/grammys-swag-bag-gifts-treatments-makeovers-performers-presenters/"
+  },
+  {
+    id: 45,
+    title: "Lash Fary previews the gifts the stars are getting at the GRAMMY Awards",
+    date: "2026",
+    source: "KTLA 5",
+    type: 'long',
+    img: "/pressImgs/ktla-grammys-2026.png",
+    summary: "A video preview of the gifts going to presenters and performers at the 2026 GRAMMY Awards.",
+    originalUrl: "https://ktla.com/video/lash-fary-previews-the-gifts-the-stars-are-getting-at-the-grammy-awards/11469529/"
+  },
+  {
     id: 43,
     title: "Power Women Summit 2025: On the Scene With Regina Hall, Rhea Seehorn, Olivia Munn and More | Photos",
     date: "December 4, 2025",

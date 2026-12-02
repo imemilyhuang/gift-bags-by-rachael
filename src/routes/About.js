@@ -79,6 +79,21 @@ const About = () => {
               </div>
             </div>
           </div>
+
+          <div className='charity-section'>
+            <h3 className='charity-heading'>Charitable Involvement</h3>
+            <div className='charity-grid'>
+              <a className='charity-card' href='https://wish.org/la' target='_blank' rel='noopener noreferrer'>
+                <h4 className='charity-name'>Make-A-Wish Foundation</h4>
+                <p className='charity-role'>Gala Committee</p>
+                <span className='charity-link'>Learn More →</span>
+              </a>
+              <a className='charity-card' href='https://www.socialmediasafety.org/' target='_blank' rel='noopener noreferrer'>
+                <h4 className='charity-name'>Organization for Social Media Safety</h4>
+                <span className='charity-link'>Learn More →</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
