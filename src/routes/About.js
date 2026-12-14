@@ -16,7 +16,10 @@ const About = () => {
             <h3 className='hero-subtitle'>Founder & CGO</h3>
             <p className='founder-title'>Chief Gifting Officer</p>
             <p className='intro-text'>
-              Gift Bags by Rachael is a premier brand connector and trusted industry leader with 20+ years of experience in marketing, events, consulting, product placement, sponsorship opportunities, and more. Rachael started her career at PEOPLE Magazine in 2002, in New York City, where she learned from the best in the business and worked on major events like the SAG Awards, GRAMMYs, Sundance, Super Bowl, Emmys, Fashion Week, Country Music Awards, White House Correspondents' Weekend and more.
+              Rachael Cosgrove is the founder of Gift Bags by Rachael, a boutique gifting and brand partnership agency specializing in highly curated gifting experiences for some of the most high-profile events across entertainment, sports, business and philanthropy.
+            </p>
+            <p className='intro-text'>
+              With over 20 years of experience in marketing, events, celebrity gifting, product placement and strategic brand partnerships, Rachael has established herself as a trusted industry expert and connector with an extensive network of relationships across the media and entertainment landscape.
             </p>
             <div className='cta-section'>
               <Link className='about-cta-button btn-primary' to="/contact">Contact Rachael</Link>
@@ -27,7 +30,16 @@ const About = () => {
         
         <div className='hero-extended-section'>
           <p className='intro-text'>
-            She established many relationships in the magazine, media and entertainment landscape and quickly learned the power that celebrities have to influence consumers. Rachael gets products into the hands of these celebrities, managers, agents and VIPS through her relationships and access to various tastemakers in film, music, tv, health and wellness experts and the overall entertainment industry- and in turn, increases her clients brand awareness while creating lasting impressions. Her work has been featured on CNN, Food & Wine, Money Magazine, ESSENCE, Harper's Bazaar, People Magazine, Fortune Magazine, TIME, Politico, KTLA, Extra! People Style Watch, and more.
+            Rachael began her career at PEOPLE Magazine in New York City in 2002, where she worked on some of the industry's most prestigious events, including the GRAMMYs, Emmy Awards, SAG Awards, Super Bowl, Sundance Film Festival, Fashion Week and White House Correspondents' Weekend. It was there that she discovered the power of connecting brands with influential audiences and developed the relationships that would become the foundation of her business.
+          </p>
+          <p className='intro-text'>
+            Today, Rachael partners with both globally recognized and emerging brands, connecting them with celebrities, professional athletes, industry leaders, tastemakers and influential consumers through thoughtfully curated gifting experiences. Her work spans major awards shows, professional sporting events, exclusive VIP lounges, executive summits, charitable galas and bespoke gifting initiatives.
+          </p>
+          <p className='intro-text'>
+            Known for her personalized approach, discerning eye and ability to bring the right brands and audiences together, Rachael goes beyond traditional gifting to create meaningful brand moments that drive awareness, foster authentic connections and leave lasting impressions.
+          </p>
+          <p className='intro-text'>
+            Her work has been featured in and on PEOPLE, CNN, Food & Wine, Fortune, TIME, Harper's BAZAAR, ESSENCE, Money, Politico, The Hollywood Reporter, Page Six, BuzzFeed, KTLA, Extra and more.
           </p>
         </div>
       </div>
